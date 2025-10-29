@@ -100,7 +100,7 @@
     <notes-link|template|template.tm> for new pages
 
     these pages have been created with <hlink|<TeXmacs>|http://www.texmacs.org>
-    and are hosted at <hlink|github|https://github.com/mgubi/webpages>
+    and are hosted at <hlink|github|https://github.com/stochfields/stochfields>
   </small>
 
   \;

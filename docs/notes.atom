@@ -3,7 +3,7 @@
   <title>StochFields</title>
   <link rel="alternate" type="text/html" href="https://stochfields.github.io/"/>
   <link rel="self" type="application/atom+xml" href="https://stochfields.github.io/docs/notes.atom"/>
-  <updated>2026-09-15T15:42:37Z</updated>
+  <updated>2026-09-15T16:16:17Z</updated>
   <author>
     <name>StochFields</name>
     <uri>https://stochfields.github.io/</uri>
@@ -11,31 +11,31 @@
   <id>stochfields.github.io/notes,2026,1</id>
   <icon>https://stochfields.github.io/resources/favicon-32x32.png</icon>
   <entry>
-    <title>Stochastic observables and Wilson--Itô diffusions</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/wilson-ito.html"/>
-    <id>stochfields.github.io/programme/wilson-ito.tm:2026-09-15T15:40:25Z</id>
-    <updated>2026-09-15T15:40:25Z</updated>
-    <published>2026-09-15T15:40:28Z</published>
-    <summary>A resolution-by-resolution language for Euclidean field theory,
-    in which observables are martingales and renormalisation becomes an exact
-    stochastic compensation.</summary>
-  </entry>
-  <entry>
     <title>Stochastic quantisation</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/stochastic-quantisation.html"/>
-    <id>stochfields.github.io/programme/stochastic-quantisation.tm:2026-09-15T15:38:41Z</id>
-    <updated>2026-09-15T15:38:41Z</updated>
-    <published>2026-09-15T15:38:47Z</published>
+    <id>stochfields.github.io/programme/stochastic-quantisation.tm:2026-09-15T16:11:20Z</id>
+    <updated>2026-09-15T16:11:20Z</updated>
+    <published>2026-09-15T16:11:26Z</published>
     <summary>A two-part review of stochastic quantisation. This page develops
     the foundations, constructions, and analytic techniques; a companion page
     gives an annotated review of forty-four recent works.</summary>
   </entry>
   <entry>
+    <title>Annotated review of recent stochastic quantisation</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/stochastic-quantisation-literature.html"/>
+    <id>stochfields.github.io/programme/stochastic-quantisation-literature.tm:2026-09-15T16:11:20Z</id>
+    <updated>2026-09-15T16:11:20Z</updated>
+    <published>2026-09-15T16:11:25Z</published>
+    <summary>A structured review of forty-four works from 2016 to September
+    2026 across scalar, elliptic, gauge, fermionic, hyperbolic, large-N,
+    complex-Langevin, and computational directions.</summary>
+  </entry>
+  <entry>
     <title>From Euclidean random fields to quantum fields</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/qft-euclidean-qft.html"/>
-    <id>stochfields.github.io/programme/qft-euclidean-qft.tm:2026-09-15T15:38:41Z</id>
-    <updated>2026-09-15T15:38:41Z</updated>
-    <published>2026-09-15T15:38:47Z</published>
+    <id>stochfields.github.io/programme/qft-euclidean-qft.tm:2026-09-15T16:11:20Z</id>
+    <updated>2026-09-15T16:11:20Z</updated>
+    <published>2026-09-15T16:11:25Z</published>
     <summary>A guided discussion of Wick rotation, Osterwalder--Schrader
     positivity, Nelson's Markov fields, and Segal's sewing viewpoint, placed
     within the still-open problem of defining quantum field theory. The aim is
@@ -43,39 +43,11 @@
     together -- and where this picture ceases to be literal.</summary>
   </entry>
   <entry>
-    <title>The StochFields programme</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/programme.html"/>
-    <id>stochfields.github.io/programme/programme.tm:2026-09-15T15:38:41Z</id>
-    <updated>2026-09-15T15:38:41Z</updated>
-    <published>2026-09-15T15:38:48Z</published>
-    <summary>A general introduction to the programme, its research strands,
-    and the thematic reviews that develop each topic.</summary>
-  </entry>
-  <entry>
-    <title>People and collaborations</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/people/people.html"/>
-    <id>stochfields.github.io/people/people.tm:2026-09-15T15:38:41Z</id>
-    <updated>2026-09-15T15:38:41Z</updated>
-    <published>2026-09-15T15:38:47Z</published>
-    <summary>Current StochFields researchers, together with the wider
-    collaboration network.</summary>
-  </entry>
-  <entry>
-    <title>Annotated review of recent stochastic quantisation</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/stochastic-quantisation-literature.html"/>
-    <id>stochfields.github.io/programme/stochastic-quantisation-literature.tm:2026-09-15T15:38:40Z</id>
-    <updated>2026-09-15T15:38:40Z</updated>
-    <published>2026-09-15T15:38:48Z</published>
-    <summary>A structured review of forty-four works from 2016 to September
-    2026 across scalar, elliptic, gauge, fermionic, hyperbolic, large-N,
-    complex-Langevin, and computational directions.</summary>
-  </entry>
-  <entry>
     <title>Probabilistic QFT</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/probabilistic-qft.html"/>
-    <id>stochfields.github.io/programme/probabilistic-qft.tm:2026-09-15T15:38:40Z</id>
-    <updated>2026-09-15T15:38:40Z</updated>
-    <published>2026-09-15T15:38:48Z</published>
+    <id>stochfields.github.io/programme/probabilistic-qft.tm:2026-09-15T16:11:20Z</id>
+    <updated>2026-09-15T16:11:20Z</updated>
+    <published>2026-09-15T16:11:25Z</published>
     <summary>A selective map beyond stochastic quantisation: Liouville CFT,
     Toda theory, Liouville quantum gravity, conformal welding, and
     model-specific four-dimensional triviality results.</summary>
@@ -83,10 +55,38 @@
   <entry>
     <title>Bibliography</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/bibliography.html"/>
-    <id>stochfields.github.io/programme/bibliography.tm:2026-09-15T15:38:40Z</id>
-    <updated>2026-09-15T15:38:40Z</updated>
-    <published>2026-09-15T15:38:48Z</published>
+    <id>stochfields.github.io/programme/bibliography.tm:2026-09-15T16:11:20Z</id>
+    <updated>2026-09-15T16:11:20Z</updated>
+    <published>2026-09-15T16:11:26Z</published>
     <summary>Primary papers, books, preprints, and foundational references
     supporting the programme introduction and literature reviews.</summary>
+  </entry>
+  <entry>
+    <title>Stochastic observables and Wilson--Itô diffusions</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/wilson-ito.html"/>
+    <id>stochfields.github.io/programme/wilson-ito.tm:2026-09-15T16:01:13Z</id>
+    <updated>2026-09-15T16:01:13Z</updated>
+    <published>2026-09-15T16:01:18Z</published>
+    <summary>A resolution-by-resolution language for Euclidean field theory,
+    in which observables are martingales and renormalisation becomes an exact
+    stochastic compensation.</summary>
+  </entry>
+  <entry>
+    <title>The StochFields programme</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/programme.html"/>
+    <id>stochfields.github.io/programme/programme.tm:2026-09-15T16:01:13Z</id>
+    <updated>2026-09-15T16:01:13Z</updated>
+    <published>2026-09-15T16:01:18Z</published>
+    <summary>A general introduction to the programme, its research strands,
+    and the thematic reviews that develop each topic.</summary>
+  </entry>
+  <entry>
+    <title>People and collaborations</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/people/people.html"/>
+    <id>stochfields.github.io/people/people.tm:2026-09-15T16:01:13Z</id>
+    <updated>2026-09-15T16:01:13Z</updated>
+    <published>2026-09-15T16:01:18Z</published>
+    <summary>Current StochFields researchers, together with the wider
+    collaboration network.</summary>
   </entry>
 </feed>

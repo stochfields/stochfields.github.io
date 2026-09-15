@@ -22,6 +22,8 @@
 
   <notes-header>
 
+  <html-div-class|sf-wide-banner|<image|../../resources/stochfields-programme-hero.png|48em|||>>
+
   <chapter*|The StochFields programme>
 
   <notes-abstract|A general introduction to the programme, its research

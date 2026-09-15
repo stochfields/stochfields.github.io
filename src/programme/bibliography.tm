@@ -22,6 +22,8 @@
 
   <notes-header>
 
+  <html-div-class|sf-wide-banner|<image|../../resources/stochfields-bibliography-hero.png|48em|||>>
+
   <chapter*|Bibliography>
 
   <notes-abstract|Primary papers, books, preprints, and foundational

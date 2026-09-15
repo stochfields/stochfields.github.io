@@ -392,9 +392,16 @@ def page(
     abstract: str,
     content: str,
     *,
+    hero: str | None = None,
     with_bibliography: bool = False,
 ) -> str:
     bib = "\n\n" + bibliography() if with_bibliography else ""
+    hero_markup = (
+        f"\n\n  <html-div-class|sf-wide-banner|"
+        f"<image|../../resources/{hero}|48em|||>>"
+        if hero
+        else ""
+    )
     return f"""<TeXmacs|2.1.4>
 
 <style|<tuple|notes|notes-meta>>
@@ -402,7 +409,7 @@ def page(
 <\\body>
 {COMMON_PREAMBLE}
 
-  <notes-header>
+  <notes-header>{hero_markup}
 
   <chapter*|{title}>
 
@@ -490,6 +497,7 @@ def main() -> None:
             "The StochFields programme",
             "A general introduction to the programme, its research strands, and the thematic reviews that develop each topic.",
             programme_content,
+            hero="stochfields-programme-hero.png",
             with_bibliography=True,
         ),
     )
@@ -500,6 +508,7 @@ def main() -> None:
             "Stochastic quantisation",
             "A two-part review of stochastic quantisation. This page develops the foundations, constructions, and analytic techniques; a companion page gives an annotated review of forty-four recent works.",
             clean(stochastic_foundations),
+            hero="stochfields-stochastic-quantisation-hero.png",
             with_bibliography=True,
         ),
     )
@@ -510,6 +519,7 @@ def main() -> None:
             "Annotated review of recent stochastic quantisation",
             "A structured review of forty-four works from 2016 to September 2026 across scalar, elliptic, gauge, fermionic, hyperbolic, large-N, complex-Langevin, and computational directions.",
             clean(stochastic_literature),
+            hero="stochfields-stochastic-quantisation-literature-hero.png",
             with_bibliography=True,
         ),
     )
@@ -520,6 +530,7 @@ def main() -> None:
             "Probabilistic QFT",
             "A selective map beyond stochastic quantisation: Liouville CFT, Toda theory, Liouville quantum gravity, conformal welding, and four-dimensional triviality.",
             clean(probabilistic),
+            hero="stochfields-probabilistic-qft-hero.png",
             with_bibliography=True,
         ),
     )
@@ -530,6 +541,7 @@ def main() -> None:
             "People and collaborations",
             "Current StochFields researchers, together with the wider collaboration network.",
             clean(current_project_roster(people) + "\n\n" + PUBLIC_SCOPE_NOTE),
+            hero="stochfields-people-hero.png",
         ),
     )
 
@@ -539,6 +551,7 @@ def main() -> None:
             "Bibliography",
             "Primary papers, books, preprints, and foundational references supporting the programme introduction and literature reviews.",
             "<nocite|*>",
+            hero="stochfields-bibliography-hero.png",
             with_bibliography=True,
         ),
     )

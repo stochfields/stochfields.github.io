@@ -22,6 +22,8 @@
 
   <notes-header>
 
+  <html-div-class|sf-wide-banner|<image|../../resources/stochfields-stochastic-quantisation-literature-hero.png|48em|||>>
+
   <chapter*|Annotated review of recent stochastic quantisation>
 
   <notes-abstract|A structured review of forty-four works from 2016 to

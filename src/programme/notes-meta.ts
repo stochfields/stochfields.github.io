@@ -18,7 +18,13 @@
   <assign|notes-meta-name|programme>
 
   <assign|notes-header-links|<macro|[<hlink|home|<merge|<notes-main-dir>|/main.tm>>]
-  [<hlink|programme|./programme.tm>]>>
+  [<hlink|programme|./programme.tm>]
+  [<hlink|QFT/EQFT|./qft-euclidean-qft.tm>]
+  [<hlink|SQ foundations|./stochastic-quantisation.tm>]
+  [<hlink|SQ literature|./stochastic-quantisation-literature.tm>]
+  [<hlink|Wilson--Ito|./wilson-ito.tm>]
+  [<hlink|probabilistic QFT|./probabilistic-qft.tm>]
+  [<hlink|bibliography|./bibliography.tm>]>>
 </body>
 
 <initial|<\collection>

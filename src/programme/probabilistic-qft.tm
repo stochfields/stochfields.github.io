@@ -22,6 +22,8 @@
 
   <notes-header>
 
+  <html-div-class|sf-wide-banner|<image|../../resources/stochfields-probabilistic-qft-hero.png|48em|||>>
+
   <chapter*|Probabilistic QFT>
 
   <notes-abstract|A selective map beyond stochastic quantisation: Liouville

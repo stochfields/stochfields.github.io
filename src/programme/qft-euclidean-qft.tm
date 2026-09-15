@@ -5,6 +5,8 @@
 <\body>
   <notes-header>
 
+  <html-div-class|sf-wide-banner|<image|../../resources/stochfields-qft-eqft-hero.png|48em|||>>
+
   <chapter*|From Euclidean random fields to quantum fields>
 
   <notes-abstract|A guided discussion of Wick rotation, Osterwalder--Schrader

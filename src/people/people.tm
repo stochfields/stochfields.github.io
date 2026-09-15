@@ -22,6 +22,8 @@
 
   <notes-header>
 
+  <html-div-class|sf-wide-banner|<image|../../resources/stochfields-people-hero.png|48em|||>>
+
   <chapter*|People and collaborations>
 
   <notes-abstract|Current StochFields researchers, together with the wider collaboration network.>

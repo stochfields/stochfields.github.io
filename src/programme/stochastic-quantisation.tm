@@ -22,6 +22,8 @@
 
   <notes-header>
 
+  <html-div-class|sf-wide-banner|<image|../../resources/stochfields-stochastic-quantisation-hero.png|48em|||>>
+
   <chapter*|Stochastic quantisation>
 
   <notes-abstract|A two-part review of stochastic quantisation. This page

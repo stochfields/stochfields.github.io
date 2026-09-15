@@ -27,6 +27,8 @@ PAGE = r"""<TeXmacs|2.1.4>
 
   <notes-header>
 
+  <html-div-class|sf-wide-banner|<image|../../resources/wilson-ito/resolution-observers.png|48em|||>>
+
   <chapter*|Stochastic observables and Wilson--ItOCIRC diffusions>
 
   <notes-abstract|A resolution-by-resolution language for Euclidean field
@@ -44,10 +46,6 @@ PAGE = r"""<TeXmacs|2.1.4>
   family. Readers new to the Euclidean setting may begin with
   <notes-link|QFT and Euclidean QFT|qft-euclidean-qft.tm> and
   <notes-link|stochastic quantisation|stochastic-quantisation.tm>.>
-
-  <html-div-class|sf-wide-banner|<image|../../resources/wilson-ito/resolution-observers.png|48em|||><html-div-class|sf-slide-caption|A
-  field theory is not only its terminal random field: it also carries a flow
-  of local information across resolutions.>>
 
   <html-div-class|sf-wide-lede|The Wilson--ItOCIRC viewpoint combines two
   classical ideas. Wilson asks us to reveal a field scale by scale. ItOCIRC

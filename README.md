@@ -43,7 +43,15 @@ python3 tools/sync-stochastic-review-includes.py
 ```
 
 For small exact substitutions in a complete native `.tm` document, use the
-Cork-preserving patcher in the parent project's `tools/` directory.
+repository's Cork-preserving patcher:
+
+```sh
+python3 tools/patch_texmacs.py src/document.tm \
+  --replace 'old text' 'new text' --dry-run
+```
+
+See `AGENT.md` for the byte-encoding rules and the full editing and
+verification conventions.
 
 ## Wilson--Ito article
 

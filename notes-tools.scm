@@ -14,11 +14,22 @@
 
 (use-modules (ice-9 popen)) ;; for open-input-pipe
 (use-modules (ice-9 rdelim)) ;; for read-line
+(use-modules (text text-drd)) ;; list-tag registration during batch style loading
+(use-modules (bibtex publist))
+
+;; Register the native, DOI/arXiv-aware bibliography style before batch
+;; compilation.  Loading it here is important: bibliography compilation runs
+;; before the individual page styles are evaluated.
+(tm-define (bib-standard-styles)
+  (let ((styles (former)))
+    (if (member "tm-publist" styles)
+        styles
+        (append styles '("tm-publist")))))
 
 ;; TODO:
 ;; * improve conversion of strings (spurious <concat> elements in atom output)
 
-(define notes-url "http://mgubi.github.io/")
+(define notes-url "https://stochfields.github.io/")
 
 (if (not (getenv "NOTES")) 
   (setenv "NOTES" (getenv "PWD")))
@@ -60,7 +71,8 @@
     (lambda (furl)
         (let ((fname (url->string (url-delta (url-append dir "./") furl)))) 
           (not (or (equal? fname "main.tm") 
-                   (equal? fname "list-articles.tm")))))
+                   (equal? fname "list-articles.tm")
+                   (equal? fname "template.tm")))))
     (url->list (url-expand 
             (url-complete (url-append dir (url-wildcard "*.tm")) "fr"))))))
 
@@ -99,15 +111,20 @@
 (define (make-atom-entry mdate cdate file title abs)
     `(entry 
         (!document 
-            (title ,(if (null? title) "(no title)" (car title)))
+            ;; Metadata strings come from TeXmacs documents and therefore use
+            ;; Cork encoding.  Convert only those strings: serialize-tmml also
+            ;; emits structural control bytes which must be left untouched.
+            (title ,(cork->utf8
+                      (if (null? title) "(no title)" (car title))))
             (link (@ (rel "alternate") (type "text/html") (hreflang "en") (href 
                 ,(string-append notes-url "docs/" 
                                 (string-drop-right file 3) ".html" ))))
-            (id ,(string-append "mgubi.github.io/" file ":" 
+            (id ,(string-append "stochfields.github.io/" file ":"
                                 (strftime "%Y-%m-%dT%H:%M:%SZ"  (localtime mdate "UTC"))))
             (updated   ,(strftime "%Y-%m-%dT%H:%M:%SZ"  (localtime mdate "UTC")))
             (published ,(strftime "%Y-%m-%dT%H:%M:%SZ"  (localtime cdate "UTC")))
-            ,@(if (null? abs) '() `((summary ,(car abs)))) 
+            ,@(if (null? abs) '()
+                  `((summary ,(cork->utf8 (car abs)))))
             )))
 
 (define (output-article-feed articles)
@@ -115,22 +132,97 @@
         `(*TOP* (!document 
             (*PI* xml "version=\"1.0\" encoding=\"utf-8\"") 
             (feed (@ (xmlns "http://www.w3.org/2005/Atom") (xml:lang "en")) (!document
-                (title "Notes on TeXmacs")
+                (title "StochFields")
                 (link (@ (rel "alternate") (type "text/html") 
                          (href ,notes-url)))
                 (link (@ (rel "self") (type "application/atom+xml") 
                          (href ,(string-append notes-url "docs/notes.atom"))))
                 (updated ,(strftime "%Y-%m-%dT%H:%M:%SZ"  (gmtime (current-time))))
                 (author (!document
-                    (name "The TeXmacs organisation")
-                    (uri "http://www.texmacs.org")))
-                (id "mgubi.github.io/notes,2023,1")
-                (icon ,(string-append notes-url "misc/blog-icon.ico"))
-                (logo ,(string-append notes-url "misc/texmacs-blog-transparent.png"))
+                    (name "StochFields")
+                    (uri ,notes-url)))
+                (id "stochfields.github.io/notes,2026,1")
+                (icon ,(string-append notes-url "resources/favicon-32x32.png"))
                 ,@(map (lambda (entry) (apply make-atom-entry entry)) articles))))))
         (string-append dest-dir "/notes.atom")))
 
+;; Compile bibliographies with TeXmacs' native database and bibliography
+;; tools.  This keeps the source pages self-contained enough for batch HTML
+;; export: both the rendered bib-list and the citation-number references are
+;; materialized in the .tm document.
+
+(define (notes-node-arguments nodes)
+  (append-map
+    (lambda (node) (map tree->string (tree-children node)))
+    nodes))
+
+(define (notes-all-bib-keys bib-url)
+  (let* ((raw (string-load bib-url))
+         (doc (convert raw "bibtex-document" "texmacs-stree"))
+         (tree-doc (stree->tree doc))
+         (entries (select tree-doc '(:* bib-entry))))
+    (map (lambda (entry) (tree->string (tree-ref entry 1))) entries)))
+
+(define (notes-reference-associations labels n)
+  (if (null? labels) '()
+      (cons `(associate ,(car labels) (tuple ,(number->string n) "?"))
+            (notes-reference-associations (cdr labels) (+ n 1)))))
+
+(define (notes-set-references! doc labels)
+  (let* ((refs (select doc '(:* references)))
+         (collection `(collection ,@(notes-reference-associations labels 1))))
+    (if (null? refs)
+        (tree-insert doc (tree-arity doc) `((references ,collection)))
+        (tree-set! (car refs) 0 (stree->tree collection)))))
+
+(define (notes-save-if-changed doc fname)
+  (let* ((tmp (url-temp))
+         (old (string-load fname)))
+    (tree-export doc tmp "texmacs")
+    (let ((new (string-load tmp)))
+      (when (not (equal? old new)) (string-save new fname)))
+    (system-remove tmp)))
+
+(define (notes-compile-bibliography fname)
+  (let* ((doc (tree-import fname "texmacs"))
+         (bibliographies (select doc '(:* bibliography))))
+    (when (not (null? bibliographies))
+      (for-each
+        (lambda (bib)
+          (let* ((prefix (tree->string (tree-ref bib 0)))
+                 (style (tree->string (tree-ref bib 1)))
+                 (bib-name (tree->string (tree-ref bib 2)))
+                 (bib-url (url-append (url-head (string->url fname)) bib-name))
+                 (cites (notes-node-arguments (select doc '(:* cite))))
+                 (nocites (notes-node-arguments (select doc '(:* nocite))))
+                 (requested (append cites nocites))
+                 (names (if (member "*" requested)
+                            (notes-all-bib-keys bib-url)
+                            (list-remove-duplicates requested)))
+                 (compiled (bib-compile prefix style names bib-url))
+                 (labels (map tree->string
+                              (select compiled '(:* label :%1)))))
+            (display* "TeXmacs] Compiling " (length names)
+                      " references in " fname "\n")
+            (tree-set! bib 3 compiled)
+            (notes-set-references! doc labels)))
+        bibliographies)
+      (notes-save-if-changed doc fname))))
+
+(define (notes-compile-bibliographies)
+  (set-preference "database tool" "on")
+  (for-each
+    (lambda (furl) (notes-compile-bibliography (url->system furl)))
+    (url->list (url-expand
+      (url-complete (url-append src-dir (url-wildcard "*.tm")) "fr")))))
+
 (define (notes-run update?)
+    ;; Keep mathematical content textual and accessible in HTML.  TeXmacs'
+    ;; MathJax exporter works with .html output, unlike the MathML mode which
+    ;; requires .xhtml, and avoids anonymous raster images for formulas.
+    (set-preference "texmacs->html:mathjax" "on")
+    (set-preference "texmacs->html:mathml" "off")
+    (set-preference "texmacs->html:images" "off")
     (display* "Source dir :" src-dir "\n")
     (display* "Dest dir   :" dest-dir "\n")
     (let ((articles (make-article-list src-dir)))
@@ -138,6 +230,8 @@
          (output-article-list-doc articles)
          (display* "* Making article feed\n")
          (output-article-feed articles))
+    (display* "* Compiling bibliographies\n")
+    (notes-compile-bibliographies)
     (display* "* Updating website\n")
     (if update? 
         (begin
@@ -150,4 +244,3 @@
 
 (define (notes-update) (notes-run #t))
 (define (notes-build)  (notes-run #f))
-

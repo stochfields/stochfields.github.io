@@ -1,25 +1,92 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
-  <title>Notes on TeXmacs</title>
-  <link rel="alternate" type="text/html" href="http://mgubi.github.io/"/>
-  <link rel="self" type="application/atom+xml" href="http://mgubi.github.io/docs/notes.atom"/>
-  <updated>2025-10-29T16:43:50Z</updated>
+  <title>StochFields</title>
+  <link rel="alternate" type="text/html" href="https://stochfields.github.io/"/>
+  <link rel="self" type="application/atom+xml" href="https://stochfields.github.io/docs/notes.atom"/>
+  <updated>2026-09-15T14:37:55Z</updated>
   <author>
-    <name>The TeXmacs organisation</name>
-    <uri>http://www.texmacs.org</uri>
+    <name>StochFields</name>
+    <uri>https://stochfields.github.io/</uri>
   </author>
-  <id>mgubi.github.io/notes,2023,1</id>
-  <icon>http://mgubi.github.io/misc/blog-icon.ico</icon>
-  <logo>http://mgubi.github.io/misc/texmacs-blog-transparent.png</logo>
+  <id>stochfields.github.io/notes,2026,1</id>
+  <icon>https://stochfields.github.io/resources/favicon-32x32.png</icon>
   <entry>
-    <title>Template article</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="http://mgubi.github.io/docs/template.html"/>
-    <id>mgubi.github.io/template.tm:2025-10-29T16:27:00Z</id>
-    <updated>2025-10-29T16:27:00Z</updated>
-    <published>2025-10-29T16:23:56Z</published>
-    <summary><concat>This file provides a template for typical notes/articles.
-    You can use the tag <src-macro>notes-abstract</src-macro> to provide a
-    small summary of the content, as exemplified by this very
-    text.</concat></summary>
+    <title>People and collaborations</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/people.html"/>
+    <id>stochfields.github.io/people.tm:2026-09-15T14:37:30Z</id>
+    <updated>2026-09-15T14:37:30Z</updated>
+    <published>2026-09-15T14:37:36Z</published>
+    <summary>Current StochFields researchers, together with the wider
+    collaboration network.</summary>
+  </entry>
+  <entry>
+    <title>Stochastic quantisation</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/stochastic-quantisation.html"/>
+    <id>stochfields.github.io/stochastic-quantisation.tm:2026-09-15T14:36:13Z</id>
+    <updated>2026-09-15T14:36:13Z</updated>
+    <published>2026-09-15T14:36:17Z</published>
+    <summary>A two-part review of stochastic quantisation. This page develops
+    the foundations, constructions, and analytic techniques; a companion page
+    gives an annotated review of forty-four recent works.</summary>
+  </entry>
+  <entry>
+    <title>Stochastic observables and Wilson--Itô diffusions</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/wilson-ito.html"/>
+    <id>stochfields.github.io/wilson-ito.tm:2026-09-15T14:11:32Z</id>
+    <updated>2026-09-15T14:11:32Z</updated>
+    <published>2026-09-15T14:11:38Z</published>
+    <summary>A resolution-by-resolution language for Euclidean field theory,
+    in which observables are martingales and renormalisation becomes an exact
+    stochastic compensation.</summary>
+  </entry>
+  <entry>
+    <title>Annotated review of recent stochastic quantisation</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/stochastic-quantisation-literature.html"/>
+    <id>stochfields.github.io/stochastic-quantisation-literature.tm:2026-09-15T14:11:30Z</id>
+    <updated>2026-09-15T14:11:30Z</updated>
+    <published>2026-09-15T14:11:34Z</published>
+    <summary>A structured review of forty-four works from 2016 to September
+    2026 across scalar, elliptic, gauge, fermionic, hyperbolic, large-N,
+    complex-Langevin, and computational directions.</summary>
+  </entry>
+  <entry>
+    <title>From Euclidean random fields to quantum fields</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/qft-euclidean-qft.html"/>
+    <id>stochfields.github.io/qft-euclidean-qft.tm:2026-09-15T14:11:30Z</id>
+    <updated>2026-09-15T14:11:30Z</updated>
+    <published>2026-09-15T14:11:34Z</published>
+    <summary>A guided discussion of Wick rotation, Osterwalder--Schrader
+    positivity, Nelson's Markov fields, and Segal's sewing viewpoint, placed
+    within the still-open problem of defining quantum field theory. The aim is
+    to explain how probability, locality, geometry, and reconstruction fit
+    together -- and where this picture ceases to be literal.</summary>
+  </entry>
+  <entry>
+    <title>The StochFields programme</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme.html"/>
+    <id>stochfields.github.io/programme.tm:2026-09-15T14:11:29Z</id>
+    <updated>2026-09-15T14:11:29Z</updated>
+    <published>2026-09-15T14:11:34Z</published>
+    <summary>Objectives, research strands, shared methodology, risks, and the
+    practical research agenda.</summary>
+  </entry>
+  <entry>
+    <title>Probabilistic QFT</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/probabilistic-qft.html"/>
+    <id>stochfields.github.io/probabilistic-qft.tm:2026-09-15T14:11:29Z</id>
+    <updated>2026-09-15T14:11:29Z</updated>
+    <published>2026-09-15T14:11:34Z</published>
+    <summary>A selective map beyond stochastic quantisation: Liouville CFT,
+    Toda theory, Liouville quantum gravity, conformal welding, and
+    model-specific four-dimensional triviality results.</summary>
+  </entry>
+  <entry>
+    <title>Bibliography</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/bibliography.html"/>
+    <id>stochfields.github.io/bibliography.tm:2026-09-15T14:11:29Z</id>
+    <updated>2026-09-15T14:11:29Z</updated>
+    <published>2026-09-15T14:11:36Z</published>
+    <summary>Primary papers, books, preprints, and foundational references
+    supporting the programme introduction and literature reviews.</summary>
   </entry>
 </feed>

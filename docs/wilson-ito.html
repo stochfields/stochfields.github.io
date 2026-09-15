@@ -1,0 +1,854 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:x="https://www.texmacs.org/2002/extensions" xmlns:m="http://www.w3.org/1998/Math/MathML">
+  <head>
+    <title>StochFields</title>
+    <meta charset="utf-8" content="TeXmacs 2.1.4" name="generator"></meta>
+    <link href="/resources/notes-base.css" type="text/css" rel="stylesheet"></link>
+    <link href="/resources/favicon-32x32.png" rel="icon"></link>
+    <script src="/resources/highlight.pack.js" language="javascript" defer></script>
+    <script src="/resources/notes-base.js" language="javascript" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" language="javascript"></script>
+  </head>
+  <body>
+    <div class="toggle" style="display: none">
+      <p>
+        
+      </p>
+    </div>
+    <div class="notes-header">
+      <p>
+        [<a href="main.html">home</a>] [<a href="programme.html">programme</a>] [<a href="qft-euclidean-qft.html">QFT/EQFT</a>]
+        [<a href="stochastic-quantisation.html">stochastic quantisation</a>] [<a href="wilson-ito.html">Wilson&ndash;Ito</a>]
+        [<a href="stochastic-quantisation-literature.html">SQ literature</a>] [<a href="probabilistic-qft.html">probabilistic QFT</a>] [<a
+        href="people.html">people</a>] [<a href="bibliography.html">bibliography</a>]<em class="notes-header-name">StochFields</em>
+      </p>
+    </div>
+    <h1 id="auto-1">Stochastic observables and Wilson&ndash;It&ocirc; diffusions<span
+    style="margin-left: 1em"></span></h1>
+    <div class="notes-abstract">
+      A resolution-by-resolution language for Euclidean field theory, in which
+      observables are martingales and renormalisation becomes an exact
+      stochastic compensation.
+    </div>
+    <div class="sf-callout">
+      <b>Audience and notation.</b> This advanced guide assumes conditional
+      expectation, stochastic calculus, and the Gaussian free field. A
+      Wilson&ndash;It&ocirc; diffusion is abbreviated WIDE; RG means
+      renormalisation group; and FBSDE means forward&ndash;backward stochastic
+      differential equation. Resolution \(a\) increases from coarse to fine,
+      \(\mathcal{F}_a\) is the corresponding filtration, \(\mathbb{E}_a
+      [\cdot]\) means conditional expectation given \(\mathcal{F}_a\), and
+      \(A_a\) is the local averaging family. Readers new to the Euclidean
+      setting may begin with <a href="qft-euclidean-qft.html">QFT and Euclidean QFT</a> and <a href="stochastic-quantisation.html">stochastic
+      quantisation</a>.
+    </div>
+    <div class="sf-wide-banner">
+      <img class="image" src="../resources/wilson-ito/resolution-observers.png" width="768"></img>
+      <div class="sf-slide-caption">
+        A field theory is not only its terminal random field: it also carries
+        a flow of local information across resolutions.
+      </div>
+    </div>
+    <div class="sf-wide-lede">
+      The Wilson&ndash;It&ocirc; viewpoint combines two classical ideas.
+      Wilson asks us to reveal a field scale by scale. It&ocirc; asks us to
+      identify the predictable drift, the genuinely new fluctuation, and the
+      compensations that make observables consistent as the resolution
+      changes. The result is a stochastic language for renormalisation that
+      does not take a path-integral density as its starting point.
+    </div>
+    <p>
+      This page follows the explanatory arc of the Sussex talk and the current
+      manuscript by Ismael Bailleul, Ilya Chevyrev, and Massimiliano
+      Gubinelli, dated 24 April 2026 [<a href="#bib-BailleulChevyrevGubinelli2026">1</a>]. That manuscript
+      supersedes the earlier online draft. It proposes Wilson&ndash;It&ocirc;
+      diffusions as one candidate dynamical realisation of a scale-indexed
+      Euclidean theory; it does not claim that every Euclidean field has
+      already been constructed in this form. It also distinguishes a proper
+      WIDE, whose effective coefficients are local observable fields, from an
+      approximate WIDE with nonlocal conditional-expectation coefficients.
+    </p>
+    <div class="sf-message-grid">
+      <div class="sf-message-card">
+        <div class="sf-message-number">
+          01
+        </div>
+        <b>Keep the information flow</b>
+        <br />
+        The terminal law is important, but it hides how local information is
+        revealed and reorganised across scales.
+      </div>
+      <div class="sf-message-card">
+        <div class="sf-message-number">
+          02
+        </div>
+        <b>Observables are martingales</b>
+        <br />
+        A physical observable is a family of compatible predictions, one at
+        every finite resolution.
+      </div>
+      <div class="sf-message-card">
+        <div class="sf-message-number">
+          03
+        </div>
+        <b>Renormalisation is compensation</b>
+        <br />
+        Nonlinear local observables need precisely the counterterms that
+        cancel the drift created by finer fluctuations.
+      </div>
+      <div class="sf-message-card">
+        <div class="sf-message-number">
+          04
+        </div>
+        <b>RG becomes dynamics</b>
+        <br />
+        A local scale diffusion turns Wilsonian coarse-graining into a
+        stochastic evolution with force and innovation.
+      </div>
+    </div>
+    <h2 id="auto-2">From spatial Markov fields to resolution<span style="margin-left: 1em"></span></h2>
+    <p>
+      In one-dimensional stochastic processes, a time slice separates the past
+      from the future. In a local Euclidean field, the analogue is spatial:
+      the boundary of a region screens its interior from its exterior. This is
+      why a Euclidean field is naturally organised by local information
+      \(\mathcal{F} (U)\) attached to regions \(U\).
+    </p>
+    <div class="sf-slide-figure">
+      <img class="image" src="../resources/wilson-ito/markov-process-field.png" width="736"></img>
+      <div class="sf-slide-caption">
+        A time slice for a Markov process and a boundary for a Markov field
+        play the same screening role.
+      </div>
+    </div>
+    <p>
+      Finite observation has a second coordinate: resolution. Write
+      \(\mathcal{F}_a (U)\) for the information visible in \(U\) at resolution
+      \(a\). Increasing \(a\) means seeing finer modes, so the global
+      sigma-algebras form a filtration. The emphasis shifts from a single
+      rough object \(\varphi_{\infty}\) to the whole process \((\varphi_a)_{a
+      > 0}\) that records what is visible at each scale.
+    </p>
+    <div class="sf-callout">
+      <b>Change of viewpoint.</b> Instead of asking only for the law of the
+      limiting field, ask how local predictions change when a measuring device
+      resolves one more layer of fluctuation.
+    </div>
+    <h2 id="auto-3">Stochastic observables are martingales<span style="margin-left: 1em"></span></h2>
+    <p>
+      A stochastic observable is an adapted family \(\mathcal{O}=
+      (\mathcal{O}_a)_{a > 0}\) whose conditional prediction is consistent
+      across resolutions. In the Bailleul&ndash;Chevyrev&ndash;Gubinelli
+      convention, larger \(a\) means finer resolution, and
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle \mathcal{O}_b =\mathbb{E} [\mathcal{O}_a |
+        \mathcal{F}_b], \quad 0 \leqslant b
+\leqslant a.\)
+      </center>
+    </div>
+    <p>
+      Locality is an additional condition, not a consequence of being a
+      martingale. An observable is supported on \(U \subseteq \mathbb{R}^d\)
+      if it admits a germ \(G^{\mathcal{O}}_a (\varphi_a)\) supported on the
+      \(a^{- 1}\)-enlargement of \(U\), for all sufficiently large \(a\), and
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle \mathbb{E} [| \mathcal{O}_a - G^{\mathcal{O}}_a
+        (\varphi_a) |] \longrightarrow
+0 \quad \text{as} \quad a
+        \longrightarrow \infty .\)
+      </center>
+    </div>
+    <p>
+      A local observable field \(x \mapsto \mathcal{O} (x)\) is supported on
+      the singleton \(\{x\}\) at each point. The remainder matters: at finite
+      scale an observable need not be exactly a function of the resolved field
+      in an \(a^{- 1}\)-neighbourhood.
+    </p>
+    <p>
+      The updated framework also distinguishes the chosen observation process
+      from its intrinsic content. The local observables generate physical
+      sigma-algebras \(\mathcal{F}_a^{\operatorname{phys}} (U)\). Two
+      observation processes are \(\mathbb{P}\)-consistent when, after matching
+      their resolution parameters, they generate the same asymptotic local
+      physical information. Thus the coordinates used by an experimenter may
+      change while the theory does not.
+    </p>
+    <h3 id="auto-4">Closed observables and the field observable<span style="margin-left: 1em"></span></h3>
+    <p>
+      Every integrable terminal functional gives a <i>closed</i> observable,
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle \mathcal{O}_a^F =\mathbb{E} [F (\varphi_{\infty}) |
+        \mathcal{F}_a] .\)
+      </center>
+    </div>
+    <p>
+      Closed does not mean local: a functional may depend on the entire
+      terminal field. Conversely, the Wilson&ndash;It&ocirc; field
+      \(\varphi_a\) is generally a semimartingale, not an observable. For a
+      finite terminal scale \(A\), define the tail averaging operator and its
+      compensated field by
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle \mathcal{A}_{A, a} = \int_a^A A_b \frac{\mathrm{d}
+        b}{b}, \quad \Phi_a^A =
+\varphi_a +\mathcal{A}_{A, a} (f_a) .\)
+      </center>
+    </div>
+    <p>
+      Because the effective force is itself a martingale, the current
+      manuscript shows that \((\Phi_a^A)_{0 \leqslant a \leqslant A}\) is an
+      observable with \(\Phi_A^A = \varphi_A\). Passing to \(A = \infty\) is a
+      separate ultraviolet problem: the tail operator can diverge and may
+      require a change of variables or additional estimates.
+    </p>
+    <h3 id="auto-5">Worked example: Gaussian Wick and exponential observables<span
+    style="margin-left: 1em"></span></h3>
+    <p>
+      This example carries the definitions through one complete calculation.
+      Start with a massive Gaussian free field revealed through the scale
+      martingale \(X_a\). Pointwise powers acquire a predictable
+      quadratic-variation drift; subtracting that drift produces Wick powers,
+      which are genuine local martingales. Their separated-point products then
+      have resolution-independent correlations.
+    </p>
+    <p>
+      The current manuscript works out these observables for a massive
+      Gaussian free field scale martingale \(X_a\), with covariance \(G_a (x -
+      y) =\mathbb{E} [X_a (x) X_a (y)]\). Pointwise multiplication does not
+      preserve martingales: It&ocirc;'s formula creates a quadratic-variation
+      drift. The renormalised local fields are the Wick/Hermite martingales
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle \llbracket X_a (x)^n \rrbracket, \quad n \geqslant 1,
+        \quad \llbracket X_a
+(x)^2 \rrbracket = X_a (x)^2 - G_a (0) .\)
+      </center>
+    </div>
+    <p>
+      Although the terminal Gaussian free field is distribution-valued, each
+      finite-resolution point evaluation is smooth and the martingale family
+      defines a local stochastic observable. Away from the diagonal its
+      two-point product is
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle \langle \mathbb{X}^{\llbracket n \rrbracket} (x) \ast
+        \mathbb{X}^{\llbracket n
+\rrbracket} (y) \rangle = n! (G_{\infty} (x -
+        y))^n, \quad x \neq y.\)
+      </center>
+    </div>
+    <p>
+      The exponential local observables are
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle \mathbb{E}_a^r (x) = \exp (\operatorname{rX}_a (x) -
+        \frac{r^2}{2} G_a (0)),
+\quad r \in \mathbb{C},\)
+      </center>
+    </div>
+    <p>
+      and, again for separated points,
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle \langle \mathbb{E}^{r_1} (x) \ast \mathbb{E}^{r_2} (y)
+        \rangle = \exp (r_1 r_2
+G_{\infty} (x - y)) .\)
+      </center>
+    </div>
+    <p>
+      These identities are resolution independent. They also show exactly
+      where a composite-field singularity appears: on the diagonal the
+      correlation may cease to be locally integrable, even though the
+      stochastic observable at a point remains meaningful as a martingale
+      family.
+    </p>
+    <h3 id="auto-6">A Gibbs-weight observable<span style="margin-left: 1em"></span></h3>
+    <p>
+      In the additive gradient case let \(X_a^Q\) be the Gaussian scale field
+      and define the effective potential
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle V_a (\psi) = - \log \mathbb{E} [\exp (- V_{\infty}
+        (\psi + X_{\infty}^Q -
+X_a^Q))] .\)
+      </center>
+    </div>
+    <p>
+      Then the normalised density process
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle Z_a = \frac{\exp (- V_a (X_a^Q))}{\mathbb{E} [\exp (-
+        V_{\infty}
+(X_{\infty}^Q))]} = \frac{\mathbb{E}_a [\exp (-
+        V_{\infty}
+(X_{\infty}^Q))]}{\mathbb{E} [\exp (- V_{\infty}
+        (X_{\infty}^Q))]}\)
+      </center>
+    </div>
+    <p>
+      is a positive martingale. This is the scale-by-scale Radon&ndash;Nikodym
+      density behind the Wilson&ndash;Polchinski flow: the effective potential
+      changes exactly enough to keep the terminal Gibbs weight's conditional
+      expectation fixed. The associated Polchinski FBSDE is an
+      <i>approximate</i> WIDE unless its conditional force is shown to have a
+      local limit.
+    </p>
+    <h3 id="auto-7">Products and a target-valued observable<span style="margin-left: 1em"></span></h3>
+    <p>
+      The naive product of two martingales is generally not a martingale. The
+      updated definition says that \(\mathcal{O}^1\) and \(\mathcal{O}^2\) can
+      be multiplied when there is a unique martingale asymptotic in \(L^1\) to
+      their pointwise product. A sufficient covariation condition gives the
+      concrete compensation
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle (\mathcal{O}^1 \ast \mathcal{O}^2)_a =\mathcal{O}_a^1
+        \mathcal{O}_a^2
++\mathbb{E}_a [\int_a^{\infty} \mathrm{d} \langle
+        \mathcal{O}^1, \mathcal{O}^2
+\rangle] .\)
+      </center>
+    </div>
+    <p>
+      For local observables with disjoint supports, the short-range averaging
+      makes the cross variation vanish at sufficiently fine resolution.
+      Coherent germs satisfying the manuscript's integrability condition
+      therefore give a canonical observable on the union of the supports. This
+      is a factorisation-type structure, not a global algebra of all
+      martingales.
+    </p>
+    <p>
+      A particularly geometric Gaussian example is the renormalised \(U (1)\)
+      observable
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle \mathbb{U}_a^{\beta} (x) = \exp (i \beta X_a (x) +
+        \frac{\beta^2}{2} G_a (0))
+.\)
+      </center>
+    </div>
+    <p>
+      The bare phase \(\exp (i \beta X_a)\) is not a martingale. The
+      counterterm makes it one, but its modulus is the running radius
+      \(\mathcal{R}_a = \exp (\beta^2 G_a (0) / 2)\), rather than one. In this
+      precise sense the renormalised observable takes values in a
+      scale-dependent target circle.
+    </p>
+    <div class="sf-slide-figure">
+      <img class="image" src="../resources/wilson-ito/locality-markov-ope.png" width="736"></img>
+      <div class="sf-slide-caption">
+        Locality places observables in a region; spatial Markov screening
+        isolates the boundary state; shrinking the region leads naturally
+        toward an operator-product expansion.
+      </div>
+    </div>
+    <h2 id="auto-8">The Wilson&ndash;It&ocirc; differential equation<span style="margin-left: 1em"></span></h2>
+    <p>
+      Now treat resolution itself as the time variable of a diffusion. A
+      Wilson&ndash;It&ocirc; differential equation, abbreviated WIDE, has the
+      form
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle \mathrm{d} \varphi_a = A_a (f_a)  \frac{\mathrm{d}
+        a}{a} + A_a^{1 / 2}
+\sigma_a  \frac{\mathrm{d} W_a}{\sqrt{a}} .\)
+      </center>
+    </div>
+    <p>
+      The pieces have direct statistical meanings:
+    </p>
+    <dl>
+      <p>
+        <dt>
+          Resolved field \(\varphi_a\).
+        </dt>
+        <dd>
+          <p>
+            What is visible at resolution \(a\).
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          Effective force \(f_a\).
+        </dt>
+        <dd>
+          <p>
+            The predictable microscopic response to a small <i>relative</i>
+            increase of resolution.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          Innovation \(\mathrm{d} M_a\).
+        </dt>
+        <dd>
+          <p>
+            The conditionally centred new information \(\mathrm{d} M_a =
+            A_a^{1 / 2} \sigma_a \mathrm{d} W_a / \sqrt{a}\). Its quadratic
+            variation is \(\mathrm{d} \langle M \otimes M \rangle_a = A_a^{1 /
+            2} \sigma_a^2 A_a^{1 / 2}
+\mathrm{d} a / a\).
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          Averaging family \(A_a\).
+        </dt>
+        <dd>
+          <p>
+            A symmetric positive local block averaging supported at spatial
+            length \(a^{- 1}\), normalised by \(A_{\infty}
+            =\operatorname{Id}\). It may be adapted and field-dependent and
+            acts on the tangent displacement, rather than block-spinning the
+            field itself.
+          </p>
+        </dd>
+      </p>
+    </dl>
+    <p>
+      The defining constraint is locality: the force and diffusivity must
+      themselves be local observable fields. This is the difficult part, not a
+      decorative assumption. It is where the construction of an interacting
+      Euclidean theory enters.
+    </p>
+    <p>
+      The factors \(\mathrm{d} a / a\) and \(\mathrm{d} W_a / \sqrt{a}\) make
+      the definition covariant under constant rescalings of resolution. In
+      logarithmic scale \(t = \log a\), the equation has the ordinary
+      diffusion form \(\mathrm{d} \hat{\varphi}_t = \hat{A}_t \hat{f}_t
+      \mathrm{d} t + \hat{A}_t^{1 /
+2} \hat{\sigma}_t \mathrm{d} B_t\).
+    </p>
+    <div class="sf-slide-figure">
+      <img class="image" src="../resources/wilson-ito/drift-innovation.png" width="736"></img>
+      <div class="sf-slide-caption">
+        The predictable drift reaches the centre of the conditional cloud; the
+        martingale innovation is the centred fluctuation around it.
+      </div>
+    </div>
+    <div class="sf-wide-principle">
+      <div class="sf-wide-principle-part">
+        <div class="sf-wide-principle-label">
+          Wilson
+        </div>
+        <b>Integrate information scale by scale.</b>
+        <br />
+        Local averaging determines which spatial structures are visible at
+        resolution \(a\).
+      </div>
+      <div class="sf-wide-principle-part">
+        <div class="sf-wide-principle-label">
+          It&ocirc;
+        </div>
+        <b>Enforce exact stochastic compensation.</b>
+        <br />
+        Drift and quadratic variation determine which scale-dependent
+        quantities are genuine observables.
+      </div>
+    </div>
+    <h2 id="auto-9">The observable RG equation<span style="margin-left: 1em"></span></h2>
+    <p>
+      For the WIDE displayed above, the full generator acting on a
+      sufficiently regular scale-dependent functional \(F_a\) is
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle \mathcal{L}_a F = \partial_a F + \frac{1}{a} D F [A_a
+        (f_a)] + \frac{1}{2 a}
+\operatorname{Tr}_{L^2} [A_a^{1 / 2} \sigma_a^2
+        A_a^{1 / 2} D^2 F] .\)
+      </center>
+    </div>
+    <p>
+      Thus a Markovian germ \(G_a (\varphi_a)\) is an exact martingale when
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle \mathcal{L}_a G_a = 0.\)
+      </center>
+    </div>
+    <p>
+      This backward Kolmogorov equation plays the role of an exact
+      renormalisation-group equation at the level of observables: explicit
+      cutoff dependence cancels the drift generated by the newly resolved
+      fluctuations. A general local observable need not equal its germ at
+      finite scale. For a coherent germ its remainder is instead determined,
+      under the stated integrability condition, by
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle R^{\mathcal{O}}_b =\mathbb{E}_b [\int_b^{\infty}
+        \mathcal{L}_c
+G^{\mathcal{O}}_c (\varphi_c) \mathrm{d} c] .\)
+      </center>
+    </div>
+    <p>
+      In the additive gradient setting, a terminal interaction determines an
+      approximate force by backward conditional expectation. The forward
+      diffusion reveals finer field modes; the backward equation transports
+      the interaction toward coarser scales. After the linear endpoint force
+      is absorbed, the propagated covariance gives the Wilson&ndash;Polchinski
+      equation and the same system admits a stochastic-control interpretation.
+      This connects the WIDE language with rigorous variational constructions
+      of Euclidean fields [<a href="#bib-BarashkovGubinelli2020">5</a>, <a href="#bib-BarashkovGubinelli2021">4</a>].
+    </p>
+    <div class="sf-slide-figure">
+      <img class="image" src="../resources/wilson-ito/forward-backward-flow.png" width="752"></img>
+      <div class="sf-slide-caption">
+        Forward: reveal finer modes. Backward: propagate the terminal
+        interaction into an effective force at every intermediate scale.
+      </div>
+    </div>
+    <p>
+      The same generator and martingale calculus also organise finite-scale
+      Dyson&ndash;Schwinger identities and renormalised integration by parts
+      [<a href="#bib-DeVecchiGubinelliTurra2022">3</a>]. It suggests a local-to-global reconstruction
+      principle: a coherent local germ, together with control of its generator
+      defect, determines a full observable.
+    </p>
+    <h2 id="auto-10">Interpreting SPDEs through stochastic observables<span style="margin-left: 1em"></span></h2>
+    <p>
+      The observable language can also be applied to a random distribution
+      produced by an SPDE. Consider, formally,
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle \mathcal{L}u = F (u) + \xi,\)
+      </center>
+    </div>
+    <p>
+      where \(\mathcal{L}\) may be \(\partial_t - \Delta\) and \(\xi\) is
+      space&ndash;time noise. Choose a filtration \((\mathcal{F}_a)_{a > 0}\)
+      which reveals that noise from coarse to fine scales. The first
+      observable associated with the solution is not a pointwise value of the
+      rough field, but its conditional action on a test function \(h\):
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle \mathcal{O}_a^h =\mathbb{E} [\langle u, h \rangle |
+        \mathcal{F}_a] .\)
+      </center>
+    </div>
+    <p>
+      For every \(h\), \((\mathcal{O}_a^h)_a\) is a martingale in resolution.
+      Writing \(u_a =\mathbb{E}_a [u]\) is convenient shorthand for this
+      family of tested identities. Thus a solution may be interpreted through
+      all of its compatible finite-resolution predictions, even when \(u (t,
+      x)\) has no pointwise meaning.
+    </p>
+    <div class="sf-callout">
+      <b>Two evolution parameters.</b> The physical time \(t\) belongs to the
+      space&ndash;time argument of the SPDE. The variable \(a\) is resolution:
+      the martingale property and the Wilsonian information flow are in \(a\),
+      not in physical time.
+    </div>
+    <p>
+      Conditional expectation does not commute with a nonlinear drift:
+      \(\mathbb{E}_a [F (u)] \neq F (u_a)\) in general. The missing
+      information from finer scales is precisely what an effective force must
+      retain. If \(J_a\) is an increasing smoothing family, set \(\xi_a
+      =\mathbb{E}_a [\xi]\) and \(f_a =\mathbb{E}_a [F (u)]\). One is then led
+      formally to the resolution dynamics
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle \mathcal{L} \mathrm{d} \varphi_a = \dot{J}_a f_a
+        \mathrm{d} a + \mathrm{d}
+\xi_a, \quad \varphi_{\infty} = u.\)
+      </center>
+    </div>
+    <p>
+      With \(Q_a =\mathcal{L}^{- 1} J_a (\mathcal{L}^{- 1})^{\ast}\), the same
+      idea has the WIDE-shaped form
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle \mathrm{d} \varphi_a = \dot{Q}_a \mathcal{L}^{\ast}
+        f_a \mathrm{d} a +
+\dot{Q}_a^{1 / 2} \mathrm{d} W_a .\)
+      </center>
+    </div>
+    <p>
+      This separates the resolved configuration, the effective nonlinear
+      force, and the newly revealed Gaussian innovation. For the dynamical
+      \(\Phi^4_d\) equation, for example, the formal cubic drift is replaced
+      by the renormalised composite \(F (u) = - \lambda \llbracket u^3
+      \rrbracket\). Its scale-\(a\) force is \(\mathbb{E}_a [- \lambda
+      \llbracket u^3 \rrbracket]\), not simply \(- \lambda u_a^3\). Wick
+      counterterms and their non-Gaussian analogues are the compensations that
+      make such composite observables consistent as finer noise is exposed.
+    </p>
+    <p>
+      The SPDE case is subtler than a static Euclidean interaction because the
+      terminal datum \(F (u) + \xi\) is itself random. A deterministic
+      Polchinski flow generally does not close. The manuscript therefore
+      points toward a functional backward stochastic equation for a random
+      effective nonlinearity \(F_a\), coupled to the forward resolved field
+      and an additional observable \(R_a\) carrying the effect of future
+      scales:
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle \mathcal{L} \varphi_a = J_a (F_a (\varphi_a) + R_a) +
+        \xi_a .\)
+      </center>
+    </div>
+    <p>
+      In this interpretation, solving the SPDE means constructing a coherent
+      system of local martingale observables: linear tests, renormalised local
+      products, and their correlations, together with a scale process that
+      realises them. Equality of terminal laws alone is not enough when
+      relevant observables are not closed by a terminal random variable. This
+      SPDE extension is presently a programmatic framework rather than a
+      general well-posedness theorem.
+    </p>
+    <h2 id="auto-11">Why this belongs at the centre of StochFields<span style="margin-left: 1em"></span></h2>
+    <p>
+      Wilson&ndash;It&ocirc; diffusions express the central StochFields
+      ambition in a particularly direct way: replace a description based only
+      on a terminal measure by a pathwise mechanism that constructs, couples,
+      and interrogates the field across scales.
+    </p>
+    <div class="sf-connection-grid">
+      <div class="sf-connection-card">
+        <b>Constructive stochastic quantisation</b><br />The scale process is
+        a candidate construction of the field, with locality imposed on its
+        interaction characteristics.
+      </div>
+      <div class="sf-connection-card">
+        <b>Variational methods and RG</b><br />Forward&ndash;backward
+        equations, stochastic control, and Wilson&ndash;Polchinski flow become
+        views of the same scale dynamics.
+      </div>
+      <div class="sf-connection-card">
+        <b>Kolmogorov and intrinsic identities</b><br />Observable martingales
+        produce generator equations, Dyson&ndash;Schwinger identities, and
+        characterisation questions.
+      </div>
+      <div class="sf-connection-card">
+        <b>Geometry and noncommutativity</b><br />Local tangent dynamics
+        offers a route toward gauge fields, manifold-valued fields, and
+        settings where no scalar density is primary.
+      </div>
+    </div>
+    <p>
+      The geometric perspective matters because fields need not live in a
+      fixed vector space. For a gauge theory, the physical variable is a gauge
+      orbit; vertical drift can change representatives without changing
+      gauge-invariant observables. For a sigma model, forces and innovations
+      live in moving tangent spaces and must be compared by parallel
+      transport. The 2026 manuscript makes these ideas more concrete: it gives
+      a gauge-covariant holonomy averaging operator and proves invariance of
+      the gauge-orbit law under vertical drift; it also derives, formally, the
+      leading Ricci term in the two-dimensional sigma-model metric flow and
+      develops Liouville volume, length, and distance observables. These
+      remain compatibility results and programme-level calculations, not
+      general constructive theorems. They sit alongside rigorous gauge-field
+      constructions obtained by stochastic quantisation [<a href="#bib-ChandraChevyrevHairerShen2024">2</a>].
+    </p>
+    <div class="sf-figure-pair">
+      <div class="sf-slide-figure">
+        <img class="image" src="../resources/wilson-ito/gauge-parallel-transport.png" width="576"></img>
+        <div class="sf-slide-caption">
+          Gauge covariance: transport along the orbit separates physical
+          directions from a choice of representative.
+        </div>
+      </div>
+      <div class="sf-slide-figure">
+        <img class="image" src="../resources/wilson-ito/sigma-tangent-space.png" width="576"></img>
+        <div class="sf-slide-caption">
+          Sigma-model geometry: local forces are transported and averaged in
+          the tangent space of the current field.
+        </div>
+      </div>
+    </div>
+    <h2 id="auto-12">What is established, and what remains a programme<span style="margin-left: 1em"></span></h2>
+    <div class="sf-status-grid">
+      <div class="sf-status-card sf-status-rigorous">
+        <div class="sf-status-label">
+          Rigorous anchors
+        </div>
+        <ul>
+          <li>
+            <p>
+              Exact Gaussian point, Wick-power, and exponential observable
+              martingales, including their off-diagonal product correlations.
+            </p>
+          </li>
+          <li>
+            <p>
+              In finite volume, the subcritical Sine&ndash;Gordon
+              effective-force construction gives a bona fide
+              Wilson&ndash;It&ocirc;-type scale diffusion in the sense
+              explained by the current manuscript.
+            </p>
+          </li>
+          <li>
+            <p>
+              Rigorous related forward&ndash;backward and stochastic-control
+              constructions for scalar and fermionic fields. They are
+              important precedents, but are not automatically proper WIDEs
+              when their conditional-expectation coefficients remain nonlocal.
+            </p>
+          </li>
+          <li>
+            <p>
+              Renormalised integration-by-parts identities in concrete
+              Euclidean fields.
+            </p>
+          </li>
+          <li>
+            <p>
+              Rigorous stochastic-quantisation inputs for singular scalar,
+              gauge, and fermionic models.
+            </p>
+          </li>
+        </ul>
+      </div>
+      <div class="sf-status-card sf-status-programmatic">
+        <div class="sf-status-label">
+          Open programme
+        </div>
+        <ul>
+          <li>
+            <p>
+              Construct exact local Wilson&ndash;It&ocirc; dynamics for wider
+              classes of interacting fields.
+            </p>
+          </li>
+          <li>
+            <p>
+              Understand reflection positivity, spatial Markov structure, and
+              uniqueness of compatible scale dynamics.
+            </p>
+          </li>
+          <li>
+            <p>
+              Turn the gauge, nonlinear sigma-model, and compact Liouville
+              calculations into complete constructions beyond their present
+              formal or compatibility-check status.
+            </p>
+          </li>
+          <li>
+            <p>
+              Make the SPDE observable formulation rigorous: identify adapted
+              effective nonlinearities, control the unresolved-scale
+              remainder, and prove locality of the resulting force
+              observables.
+            </p>
+          </li>
+          <li>
+            <p>
+              Solve the inverse problem: reconstruct scale dynamics from a
+              terminal field or a coherent family of observables.
+            </p>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="sf-wide-closing">
+      <b>The main message.</b> A Euclidean field theory is not exhausted by
+      the law at infinite resolution. It also lives in the compatible local
+      predictions, innovations, and identities that connect one resolution to
+      the next.
+    </div>
+    <h2 id="auto-13">Further reading<span style="margin-left: 1em"></span></h2>
+    <p>
+      This exposition uses <i>Stochastic observables and
+      Wilson&ndash;It&ocirc; diffusions</i>, the manuscript by Bailleul,
+      Chevyrev, and Gubinelli dated 24 April 2026 [<a href="#bib-BailleulChevyrevGubinelli2026">1</a>], together
+      with its Sussex talk materials. It supersedes the obsolete 2023 online
+      draft, so that earlier version is deliberately not linked here. For the
+      wider programme, see the <a href="programme.html">StochFields programme</a>, the <a
+      href="stochastic-quantisation.html">stochastic-quantisation foundations</a>, the <a href="stochastic-quantisation-literature.html">annotated SQ
+      literature</a>, and the <a href="probabilistic-qft.html">probabilistic-QFT map</a>.
+    </p>
+    <h2 id="auto-14">Bibliography<span style="margin-left: 1em"></span></h2>
+    <div class="compact-block" style="text-indent: 0em">
+      <font style="font-size: 84.0%"><dl>
+        <p>
+          <dt>
+            <strong>[1]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-BailleulChevyrevGubinelli2026"></a>I.&nbsp;Bailleul, I.&nbsp;Chevyrev, and
+              M.&nbsp;Gubinelli. Stochastic observables and
+              Wilson&ndash;It&ocirc; diffusions. Manuscript, 24 April 2026,
+              2026. 
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[2]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-ChandraChevyrevHairerShen2024"></a>A.&nbsp;Chandra, I.&nbsp;Chevyrev, M.&nbsp;Hairer,
+              and H.&nbsp;Shen. Stochastic quantisation of
+              Yang&ndash;Mills&ndash;Higgs in three dimensions. <i>Inventiones
+              Mathematicae</i>, 237:541&ndash;696, 2024. <a href="https://doi.org/10.1007/s00222-024-01260-2">10.1007/s00222-024-01260-2</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[3]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-DeVecchiGubinelliTurra2022"></a>F.&nbsp;C.&nbsp;De Vecchi, M.&nbsp;Gubinelli, and
+              M.&nbsp;Turra. A singular integration by parts formula for the
+              exponential Euclidean QFT on the plane. 2022. <a href="https://doi.org/10.48550/arXiv.2212.05584">10.48550/arXiv.2212.05584</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[4]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-BarashkovGubinelli2021"></a>N.&nbsp;Barashkov and M.&nbsp;Gubinelli. On the
+              variational method for Euclidean quantum fields in infinite
+              volume. 2021. <a href="https://doi.org/10.48550/arXiv.2112.05562">10.48550/arXiv.2112.05562</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[5]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-BarashkovGubinelli2020"></a>N.&nbsp;Barashkov and M.&nbsp;Gubinelli. A
+              variational method for \(\Phi^4_3\). <i>Duke Mathematical
+              Journal</i>, 169(17):3339&ndash;3415, 2020. <a href="https://doi.org/10.1215/00127094-2020-0029">10.1215/00127094-2020-0029</a>
+            </p>
+          </dd>
+        </p>
+      </dl></font>
+    </div>
+  </body>
+</html>

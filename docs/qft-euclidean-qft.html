@@ -1,0 +1,757 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:x="https://www.texmacs.org/2002/extensions" xmlns:m="http://www.w3.org/1998/Math/MathML">
+  <head>
+    <title>StochFields</title>
+    <meta charset="utf-8" content="TeXmacs 2.1.4" name="generator"></meta>
+    <link href="/resources/notes-base.css" type="text/css" rel="stylesheet"></link>
+    <link href="/resources/favicon-32x32.png" rel="icon"></link>
+    <script src="/resources/highlight.pack.js" language="javascript" defer></script>
+    <script src="/resources/notes-base.js" language="javascript" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" language="javascript"></script>
+  </head>
+  <body>
+    <div class="notes-header">
+      <p>
+        [<a href="main.html">home</a>] [<a href="programme.html">programme</a>] [<a href="qft-euclidean-qft.html">QFT/EQFT</a>]
+        [<a href="stochastic-quantisation.html">stochastic quantisation</a>] [<a href="wilson-ito.html">Wilson&ndash;Ito</a>]
+        [<a href="stochastic-quantisation-literature.html">SQ literature</a>] [<a href="probabilistic-qft.html">probabilistic QFT</a>] [<a
+        href="people.html">people</a>] [<a href="bibliography.html">bibliography</a>]<em class="notes-header-name">StochFields</em>
+      </p>
+    </div>
+    <h1 id="auto-1">From Euclidean random fields to quantum fields<span style="margin-left: 1em"></span></h1>
+    <div class="notes-abstract">
+      A guided discussion of Wick rotation, Osterwalder&ndash;Schrader
+      positivity, Nelson's Markov fields, and Segal's sewing viewpoint, placed
+      within the still-open problem of defining quantum field theory. The aim
+      is to explain how probability, locality, geometry, and reconstruction
+      fit together &ndash; and where this picture ceases to be literal.
+    </div>
+    <div class="sf-callout">
+      <b>Audience and route.</b> This page assumes basic probability and
+      functional analysis, but no prior knowledge of axiomatic quantum field
+      theory. For the constructive dynamics, continue with <a href="stochastic-quantisation.html">stochastic
+      quantisation</a> and then <a href="wilson-ito.html">Wilson&ndash;Ito diffusions</a>.
+    </div>
+    <div class="sf-wide-lede">
+      A Euclidean quantum field is often easier to construct than its
+      Lorentzian counterpart: elliptic operators replace hyperbolic evolution,
+      and fields can sometimes be realised as random distributions. But a
+      probability measure on distributions is not yet a quantum theory.
+      Reflection positivity supplies the Hilbert space and positive energy; a
+      Markov property expresses locality across spatial boundaries; and sewing
+      turns that same boundary locality into composition. This gives a
+      powerful definition-shaped framework for positive bosonic theories, but
+      not a universal definition of QFT.
+    </div>
+    <div class="sf-slide-figure">
+      <img class="image" src="../resources/qft-eqft/wick-os-bridge.svg" width="768"></img>
+      <div class="sf-slide-caption">
+        Two descriptions of one theory. Analytic continuation sends suitable
+        Lorentzian vacuum correlations to Euclidean Schwinger functions;
+        Osterwalder&ndash;Schrader reconstruction returns a Hilbert-space
+        theory when the Euclidean data satisfy the required axioms.
+      </div>
+    </div>
+    <h2 id="auto-2">Two signatures, two useful languages<span style="margin-left: 1em"></span></h2>
+    <p>
+      A relativistic quantum field theory is usually presented through a
+      Hilbert space, a vacuum vector, operator-valued distributions, a unitary
+      action of the Poincar&eacute; group, positive energy, and commutation at
+      spacelike separation. Its correlation functions are boundary values of
+      analytic functions, not ordinary functions of real time [<a href="#bib-Wightman1956">11</a>].
+    </p>
+    <p>
+      In Euclidean signature one studies Schwinger functions or, when a
+      genuine measure exists, a random distribution \(\varphi\) on Euclidean
+      space. Rotations replace boosts and elliptic analysis replaces real-time
+      evolution. The Euclidean picture is especially well suited to Gaussian
+      measures, Gibbs perturbations, stochastic PDEs, and renormalisation.
+    </p>
+    <div class="sf-message-grid">
+      <div class="sf-message-card">
+        <div class="sf-message-number">
+          LORENTZIAN
+        </div>
+        <b>States and observables</b>
+        <br />
+        Probabilities arise from inner products in a Hilbert space; time
+        evolution is unitary.
+      </div>
+      <div class="sf-message-card">
+        <div class="sf-message-number">
+          EUCLIDEAN
+        </div>
+        <b>Random fields and correlations</b>
+        <br />
+        One studies a law on distributions and expectations of products of
+        smeared fields.
+      </div>
+      <div class="sf-message-card">
+        <div class="sf-message-number">
+          THE BRIDGE
+        </div>
+        <b>Analytic continuation</b>
+        <br />
+        Ordered vacuum correlations continue to imaginary time and become
+        Schwinger functions.
+      </div>
+      <div class="sf-message-card">
+        <div class="sf-message-number">
+          THE TEST
+        </div>
+        <b>Osterwalder&ndash;Schrader (OS) axioms</b>
+        <br />
+        Euclidean invariance, symmetry, regularity, and reflection positivity
+        make reconstruction possible.
+      </div>
+    </div>
+    <p>
+      The slogan &ldquo;replace \(t\) by \(- i \tau\)&rdquo; is useful, but it
+      is not a definition. Quantum fields are distributions with
+      singularities, so the continuation must be made in domains where the
+      correlation functions are analytic and their boundary values are
+      controlled. The Osterwalder&ndash;Schrader theorems give precise
+      hypotheses under which this passage can be reversed [<a href="#bib-OsterwalderSchrader1973">7</a>, <a
+      href="#bib-OsterwalderSchrader1975">5</a>].
+    </p>
+    <h2 id="auto-3">Reflection positivity builds the physical Hilbert space<span
+    style="margin-left: 1em"></span></h2>
+    <p>
+      Choose one Euclidean coordinate \(\tau\) to play the role of time, and
+      let \(\theta (\tau, x) = (- \tau, x)\) reflect it at the hyperplane
+      \(\tau = 0\). If \(F\) and \(G\) depend only on the field in the
+      positive-time half-space, define
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle \langle F, G \rangle_{\operatorname{OS}}
+        =\mathbb{E}_{\mu} [\overline{F
+(\theta \varphi)} G (\varphi)] .\)
+      </center>
+    </div>
+    <p>
+      Reflection positivity is the requirement \(\langle F, F
+      \rangle_{\operatorname{OS}} \geqslant 0\). It is surprising because the
+      formula begins with an ordinary Euclidean expectation and ends as a
+      candidate quantum inner product. After quotienting by the zero-length
+      vectors and completing, one obtains the physical Hilbert space. Positive
+      Euclidean-time translations induce a contraction semigroup \(e^{- \tau
+      H}\), hence a non-negative Hamiltonian \(H\). The constant observable
+      gives the vacuum.
+    </p>
+    <div class="sf-slide-figure">
+      <img class="image" src="../resources/qft-eqft/os-positivity.svg" width="768"></img>
+      <div class="sf-slide-caption">
+        Reflection turns a positive-time observable into its mirror partner.
+        Positivity of the resulting pairing is exactly what allows Euclidean
+        expectations to become quantum inner products.
+      </div>
+    </div>
+    <p>
+      Reflection positivity is indispensable, but it is not the whole OS
+      theorem. Euclidean covariance, permutation symmetry, suitable regularity
+      and growth, and usually a clustering condition are also needed. Under
+      these hypotheses, reconstruction produces Wightman distributions with
+      positive energy and relativistic locality. A positive Euclidean measure
+      by itself does not guarantee this outcome.
+    </p>
+    <h2 id="auto-4">The Markov field hidden in local Euclidean models<span style="margin-left: 1em"></span></h2>
+    <p>
+      The second structure is spatial rather than spectral. For an open region
+      \(U\), let \(\mathcal{F} (U)\) denote the information generated by
+      fields smeared inside \(U\). A Markov random field has the screening
+      property: once the field along the boundary is known, the interior and
+      exterior contain no further information about each other. One convenient
+      form is
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle \mathbb{E} [A \mid \mathcal{F}(U^c)] =\mathbb{E} [A
+        \mid \mathcal{F}(\partial
+U)], \quad A \in \mathcal{F} (U) .\)
+      </center>
+    </div>
+    <p>
+      Since continuum fields are distributions, &ldquo;the field on the
+      boundary&rdquo; requires care. It is normally encoded by the germ
+      sigma-algebra obtained from arbitrarily small neighbourhoods of the
+      boundary, or by an appropriate trace when one exists.
+    </p>
+    <p>
+      This is a <i>spatial</i> Markov property. It does not say that
+      correlations have finite range, nor that values at distinct points are
+      independent. Massless fields can have long-range correlations. The claim
+      is instead that a separating hypersurface is a sufficient interface:
+      after conditioning on its germ, information cannot pass directly from
+      the inside to the outside.
+    </p>
+    <h3 id="auto-5">The local specification is the theory<span style="margin-left: 1em"></span></h3>
+    <p>
+      A useful way to make the slogan precise is to replace one formal global
+      path integral by a family of conditional probability kernels
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle K_U (d \varphi_U \mid \psi_{\partial U}), \quad \mu (d
+        \varphi_U \mid
+\mathcal{F}(U^c)) = K_U (d \varphi_U \mid
+        \varphi_{\partial U}) .\)
+      </center>
+    </div>
+    <p>
+      The kernel \(K_U\) says how to sample the field in \(U\) when the
+      boundary datum is fixed. For a local Gibbs model it is suggested
+      formally by
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle K_U (d \varphi_U \mid \psi) \propto \exp (- S_U
+        (\varphi_U ; \psi))
+\mathcal{D} \varphi_U .\)
+      </center>
+    </div>
+    <p>
+      More important than this mnemonic formula are two consistency rules. If
+      \(V \subset U\), resampling \(V\) with \(K_V\) must leave the law
+      \(K_U\) unchanged; symbolically \(K_U K_V = K_U\). If two regions are
+      glued along a common boundary, their conditional kernels are composed by
+      integrating over the common boundary field. These are the continuum
+      analogues of the Dobrushin&ndash;Lanford&ndash;Ruelle consistency
+      equations for Gibbs fields.
+    </p>
+    <div class="sf-slide-figure">
+      <img class="image" src="../resources/qft-eqft/markov-specification.svg" width="768"></img>
+      <div class="sf-slide-caption">
+        A Markov field is not merely a measure with a locality slogan. It is a
+        compatible system of conditional laws for all regions. Restriction,
+        resampling, and gluing have to agree.
+      </div>
+    </div>
+    <p>
+      The Gaussian free field is the model example. If its precision operator
+      is local, such as \(- \Delta + m^2\), then inside a domain it splits
+      into
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle \varphi_U = \varphi_U^0 + \text{harmonic extension of
+        the boundary data},\)
+      </center>
+    </div>
+    <p>
+      where the zero-boundary field \(\varphi_U^0\) is independent of the
+      exterior. Local Gibbs interactions suggest the same domain-by-domain
+      structure: condition on the boundary, then sample the interior with the
+      induced boundary condition. At a continuum limit this statement is a
+      theorem to prove, not an automatic consequence of having a formal local
+      action. Renormalised composite fields, boundary counterterms, and the
+      topology in which cutoffs are removed all matter. In this sense,
+      establishing the Markov specification is part of constructing the
+      theory, not decoration added afterwards.
+    </p>
+    <h2 id="auto-6">Nelson: boundaries screen<span style="margin-left: 1em"></span></h2>
+    <p>
+      Nelson made this point foundational. In his construction of quantum
+      fields from &ldquo;Markoff fields&rdquo; (the spelling used in the
+      original papers), Euclidean locality is formulated as conditional
+      independence across separating hypersurfaces [<a href="#bib-NelsonConstruction1973">9</a>, <a href="#bib-NelsonFree1973">8</a>].
+      For a reflection-invariant field that is Markov across \(\tau = 0\),
+      conditioning on the boundary turns the OS quadratic form schematically
+      into a square,
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle \langle F, F \rangle_{\operatorname{OS}} =\mathbb{E}
+        [| \mathbb{E}[F \mid
+\mathcal{F}_0] |^2] \geqslant 0.\)
+      </center>
+    </div>
+    <p>
+      Thus a Markov property can explain reflection positivity. The
+      implication is not an equivalence: Nelson's full spatial Markov property
+      is stronger, and it has to be established separately for an interacting
+      continuum model. Dimock gives a particularly clear geometric treatment,
+      proving the Nelson property for the massive free field on a compact
+      manifold and using it for reflection positivity and, in two dimensions,
+      sewing [<a href="#bib-Dimock2004">3</a>].
+    </p>
+    <div class="sf-slide-figure">
+      <img class="image" src="../resources/qft-eqft/markov-segal-gluing.svg" width="768"></img>
+      <div class="sf-slide-caption">
+        The same cut has two readings. In probability, the boundary screens
+        inside from outside. In Segal's geometric language, the boundary
+        carries a state space and integration over boundary data composes
+        amplitudes.
+      </div>
+    </div>
+    <h2 id="auto-7">Segal: cutting and gluing is composition<span style="margin-left: 1em"></span></h2>
+    <p>
+      Segal's geometric formulation, especially transparent in two-dimensional
+      conformal field theory, assigns a state space \(\mathcal{H}_{\Sigma}\)
+      to a boundary \(\Sigma\) and an amplitude or operator \(Z (M)\) to a
+      Euclidean bordism \(M\). If two bordisms are glued along their common
+      boundary, then
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle Z (M_2 \circ_{\Sigma} M_1) = Z (M_2) Z (M_1) .\)
+      </center>
+    </div>
+    <p>
+      Probabilistically, this is the tower property of conditional
+      expectation: condition on the boundary field \(\psi\), multiply the two
+      conditional amplitudes, and integrate over \(\psi\). Reflection becomes
+      the adjoint operation, and a Euclidean cylinder of length \(\tau\)
+      becomes the semigroup \(e^{- \tau H}\). Segal's point of view packages
+      locality as a rule for composition [<a href="#bib-Segal1970">10</a>, <a href="#bib-Segal2004">2</a>].
+    </p>
+    <div class="sf-connection-grid">
+      <div class="sf-connection-card">
+        <b>Cut</b><br />Choose a separating hypersurface \(\Sigma\).
+      </div>
+      <div class="sf-connection-card">
+        <b>Condition</b><br />The boundary field is the interface variable.
+      </div>
+      <div class="sf-connection-card">
+        <b>Glue</b><br />Integrate the two conditional kernels over boundary
+        data.
+      </div>
+      <div class="sf-connection-card">
+        <b>Compose</b><br />The resulting amplitudes multiply as operators.
+      </div>
+    </div>
+    <p>
+      This is not a claim that an ordinary QFT is topological. The amplitude
+      can depend on the metric, conformal structure, couplings, and boundary
+      parametrisations. The important principle is locality under cutting and
+      gluing, not independence from geometry.
+    </p>
+    <h2 id="auto-8">Worked example: the free massive scalar field<span style="margin-left: 1em"></span></h2>
+    <p>
+      Let \(\mu\) be the centred Gaussian field on \(\mathbb{R}^d\) with
+      covariance \(C = (- \Delta + m^2)^{- 1}\). In Euclidean time its
+      two-point function can be written
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle C (\tau, x) = \nonconverted{int}_{\mathbb{R}^{d - 1}} 
+        \frac{e^{ip \cdot x}
+e^{- \omega_p}}{2 \omega_p}  \frac{dp}{(2 \pi)^{d
+        - 1}}, \quad \omega_p =
+\sqrt{| p |^2 + m^2} .\)
+      </center>
+    </div>
+    <p>
+      Three features are visible in this one formula. The local precision
+      operator gives the domain Markov property. Reflection replaces a time
+      difference by a sum, producing a positive kernel. Finally, \(e^{-
+      \omega_p \tau}\) is the one-particle Euclidean semigroup; reconstruction
+      identifies the one-particle Hamiltonian as \(\sqrt{- \Delta_x + m^2}\)
+      and then passes to bosonic Fock space. The standard constructive
+      accounts develop this example and its interacting two-dimensional
+      descendants in detail [<a href="#bib-Simon1974">6</a>, <a href="#bib-GlimmJaffe1987">4</a>].
+    </p>
+    <h2 id="auto-9">Why a mathematical definition of QFT is still open<span style="margin-left: 1em"></span></h2>
+    <p>
+      <a href="https://arxiv.org/abs/2203.08053">Dedushenko's survey of seven decades of axiomatics</a> reaches
+      a deliberately sober conclusion: no presently available system covers
+      every object that physicists treat as a quantum field theory [<a href="#bib-Dedushenko2023">1</a>].
+      This does not mean that existing definitions are unsuccessful. Each
+      isolates a different part of the structure with exceptional precision.
+    </p>
+    <div class="sf-message-grid">
+      <div class="sf-message-card">
+        <div class="sf-message-number">
+          WIGHTMAN / OS
+        </div>
+        <b>Fields and correlators</b>
+        <br />
+        Distributional fields, covariance, spectrum, locality, positivity, and
+        analytic reconstruction. Strongest when pointlike fields and
+        flat-space symmetries are available.
+      </div>
+      <div class="sf-message-card">
+        <div class="sf-message-number">
+          ALGEBRAIC QFT
+        </div>
+        <b>Local observables</b>
+        <br />
+        Nets of observable algebras foreground causal locality and can work
+        without choosing fields or a vacuum first. Gauge and topological
+        sectors motivate homotopical refinements.
+      </div>
+      <div class="sf-message-card">
+        <div class="sf-message-number">
+          SEGAL / FUNCTORIAL
+        </div>
+        <b>Boundaries and composition</b>
+        <br />
+        A field theory assigns state spaces and amplitudes compatibly with
+        bordism gluing. Non-compact slices, renormalisation ambiguities,
+        corners, and defects require extra care.
+      </div>
+      <div class="sf-message-card">
+        <div class="sf-message-number">
+          FACTORIZATION / PERTURBATIVE
+        </div>
+        <b>Local observables and OPE</b>
+        <br />
+        Local products, renormalisation, and gauge symmetry can be organised
+        very effectively, often as formal or derived algebraic data rather
+        than a non-perturbative probability measure.
+      </div>
+    </div>
+    <p>
+      It helps first to separate three questions that are often conflated:
+      what data constitute a QFT; which axioms those data must satisfy; and
+      how a non-trivial example is constructed as a renormalised continuum
+      limit. Reconstruction theorems relate some sets of data, but do not
+      construct the interacting models. Constructive and lattice methods build
+      examples or regulators, but the existence of a cutoff model does not by
+      itself produce the intended continuum QFT.
+    </p>
+    <p>
+      The mismatch between definitions is structural. A formulation broad
+      enough to include curved backgrounds may lack a preferred vacuum or
+      Euclidean continuation. A formulation built from Hilbert spaces on
+      boundaries becomes awkward on non-compact slices. Ordinary local nets
+      may miss topological gauge sectors; closed-manifold partition functions
+      can have background-counterterm ambiguities; and extended operators,
+      defects, corners, non-Lorentzian models, and exotic non-local theories
+      stretch the classical axioms in different directions. The problem is
+      therefore not to choose a winner from a list, but to understand how
+      these rigorous interfaces fit together.
+    </p>
+    <h2 id="auto-10">Where the Markov-field viewpoint fits<span style="margin-left: 1em"></span></h2>
+    <p>
+      The Markov viewpoint occupies a particularly coherent Euclidean corner
+      of this landscape. It starts with <i>regional data</i> and asks for
+      compatibility under cutting. In positive bosonic models the data are
+      literal conditional probability kernels. Nelson's construction adds
+      reflection and Euclidean covariance; OS reconstruction then produces a
+      Hilbert space, a vacuum, positive energy, and Lorentzian correlation
+      functions. Segal's language retains the same cut-and-glue architecture
+      after replacing conditional kernels by vectors, operators, or
+      amplitudes.
+    </p>
+    <div class="sf-wide-principle">
+      <div class="sf-wide-principle-part">
+        <div class="sf-wide-principle-label">
+          WHAT IS LITERAL
+        </div>
+        <b>Positive bosonic Euclidean models</b>
+        <br />
+        A probability measure, boundary germ sigma-algebras, conditional
+        independence, compatible local kernels, and &ndash; when separately
+        verified &ndash; reflection positivity.
+      </div>
+      <div class="sf-wide-principle-part">
+        <div class="sf-wide-principle-label">
+          WHAT GENERALISES
+        </div>
+        <b>Broader quantum field theories</b>
+        <br />
+        The durable content is locality through interfaces and coherent
+        gluing. The interface may carry an algebra, a graded or derived
+        object, or a state space rather than an ordinary random boundary
+        value.
+      </div>
+    </div>
+    <p>
+      This distinction prevents two opposite mistakes. It is too weak to say
+      only that a Euclidean action is local: a continuum field theory must
+      actually provide compatible conditional data after renormalisation. It
+      is too strong to demand an honest positive probability measure from
+      every QFT: fermionic integrals, gauge redundancy, theta terms,
+      anomalies, and complex weights require algebraic, graded, quotient, or
+      homotopical replacements.
+    </p>
+    <h3 id="auto-11">A definition-shaped package<span style="margin-left: 1em"></span></h3>
+    <p>
+      For the part of QFT addressed by StochFields, one can organise the
+      desired structure in four layers. This is a research architecture, not a
+      claim of a universal axiom system.
+    </p>
+    <div class="sf-connection-grid">
+      <div class="sf-connection-card">
+        <b>1. Regional field data</b><br />For every Euclidean region, specify
+        random distributions or local observables and their boundary
+        conditions.
+      </div>
+      <div class="sf-connection-card">
+        <b>2. Markov compatibility</b><br />Require restriction, conditioning,
+        resampling, and gluing to agree for nested and adjacent regions.
+      </div>
+      <div class="sf-connection-card">
+        <b>3. Reflection structure</b><br />Choose a time reflection and prove
+        OS positivity, regularity, covariance, and clustering at the continuum
+        level.
+      </div>
+      <div class="sf-connection-card">
+        <b>4. Reconstruction and scale coherence</b><br />Recover the
+        Lorentzian theory while controlling renormalisation, observables, and
+        the compatibility of descriptions across scales.
+      </div>
+    </div>
+    <p>
+      The conceptual chain is therefore
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle \text{local Euclidean data} \longrightarrow
+        \text{Markov specification}
+\longrightarrow \text{OS-positive
+        reflection} \longrightarrow \text{Lorentzian
+reconstruction} .\)
+      </center>
+    </div>
+    <p>
+      Every arrow carries hypotheses, and none should be read as an automatic
+      equivalence. The merit of the chain is that it turns the vague phrase
+      &ldquo;Euclidean path integral&rdquo; into a sequence of mathematical
+      tasks that can be attacked separately.
+    </p>
+    <h2 id="auto-12">What the viewpoint does &ndash; and does not &ndash; claim<span
+    style="margin-left: 1em"></span></h2>
+    <div class="sf-status-grid">
+      <div class="sf-status-card sf-status-rigorous">
+        <div class="sf-status-label">
+          THE STRUCTURAL PICTURE
+        </div>
+        <ul>
+          <li>
+            <p>
+              OS positivity converts Euclidean correlations into a quantum
+              inner product and positive-energy evolution.
+            </p>
+          </li>
+          <li>
+            <p>
+              A domain Markov property makes spatial locality probabilistic.
+            </p>
+          </li>
+          <li>
+            <p>
+              Conditional independence turns cutting and gluing into operator
+              composition.
+            </p>
+          </li>
+          <li>
+            <p>
+              Local Gaussian and Gibbs models are the natural testing ground.
+            </p>
+          </li>
+          <li>
+            <p>
+              Compatible conditional kernels give a concrete meaning to
+              locality before reconstruction.
+            </p>
+          </li>
+        </ul>
+      </div>
+      <div class="sf-status-card sf-status-programmatic">
+        <div class="sf-status-label">
+          QUALIFICATIONS
+        </div>
+        <ul>
+          <li>
+            <p>
+              A positive measure need not be reflection positive.
+            </p>
+          </li>
+          <li>
+            <p>
+              Reflection positivity does not imply the full spatial Markov
+              property.
+            </p>
+          </li>
+          <li>
+            <p>
+              Gauge fixing, fermions, and complex weights require modified
+              notions of positivity or probability.
+            </p>
+          </li>
+          <li>
+            <p>
+              Continuum locality and reconstruction must survive
+              renormalisation and removal of cutoffs.
+            </p>
+          </li>
+          <li>
+            <p>
+              The Markov-measure formulation is one rigorous chart on QFT, not
+              a definition covering every gauge, fermionic, conformal, or
+              exotic theory.
+            </p>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="sf-wide-closing">
+      <b>A practical test for a construction.</b> Ask what data live on a
+      region and its boundary, how those data compose when regions are glued,
+      which positivity statement produces a Hilbert space, and what survives
+      removal of the cutoff. This checklist keeps probabilistic locality,
+      functorial composition, and quantum reconstruction distinct while
+      showing exactly where they have to meet.
+    </div>
+    <h2 id="auto-13">A short reading path<span style="margin-left: 1em"></span></h2>
+    <p>
+      Start with the two Osterwalder&ndash;Schrader papers for reconstruction
+      [<a href="#bib-OsterwalderSchrader1973">7</a>, <a href="#bib-OsterwalderSchrader1975">5</a>]. Read Nelson's two 1973 papers for the
+      Markov-field formulation [<a href="#bib-NelsonConstruction1973">9</a>, <a href="#bib-NelsonFree1973">8</a>], then Dimock
+      for the clean passage from Markov property to reflection positivity and
+      sewing on manifolds [<a href="#bib-Dimock2004">3</a>]. Segal provides the geometric
+      language of boundary state spaces and composition [<a href="#bib-Segal2004">2</a>].
+      Simon and Glimm&ndash;Jaffe are broad constructive references [<a href="#bib-Simon1974">6</a>,
+      <a href="#bib-GlimmJaffe1987">4</a>]. Dedushenko's survey is a concise map of Wightman and OS
+      axioms, constructive and algebraic QFT, factorization algebras,
+      functorial field theory, and the reasons no single framework yet counts
+      as a universal definition [<a href="#bib-Dedushenko2023">1</a>].
+    </p>
+    <p>
+      For the way these structures enter the StochFields programme, continue
+      with the <a href="stochastic-quantisation.html">stochastic-quantisation review</a> and the <a href="wilson-ito.html">Wilson&ndash;Ito
+      guide</a>.
+    </p>
+    <h2 id="auto-14">Bibliography<span style="margin-left: 1em"></span></h2>
+    <div class="compact-block" style="text-indent: 0em">
+      <font style="font-size: 84.0%"><dl>
+        <p>
+          <dt>
+            <strong>[1]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-Dedushenko2023"></a>M.&nbsp;Dedushenko. Snowmass white paper: the quest
+              to define QFT. <i>International Journal of Modern Physics A</i>,
+              38(4&ndash;5):2330002, 2023. <a href="https://doi.org/10.1142/S0217751X23300028">10.1142/S0217751X23300028</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[2]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-Segal2004"></a>G.&nbsp;Segal. The definition of conformal field
+              theory. In U.&nbsp;Tillmann, editor, <i>Topology, Geometry and
+              Quantum Field Theory</i>, volume 308 of <i>London Mathematical
+              Society Lecture Note Series</i>, pages 421&ndash;577. Cambridge
+              University Press, 2004. <a href="https://doi.org/10.1017/CBO9780511526398.019">10.1017/CBO9780511526398.019</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[3]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-Dimock2004"></a>J.&nbsp;Dimock. Markov quantum fields on a manifold.
+              <i>Reviews in Mathematical Physics</i>, 16(2):243&ndash;255,
+              2004. <a href="https://doi.org/10.1142/S0129055X04001947">10.1142/S0129055X04001947</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[4]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-GlimmJaffe1987"></a>J.&nbsp;Glimm and A.&nbsp;Jaffe. <i>Quantum Physics:
+              A Functional Integral Point of View</i>. Springer, 2 edition,
+              1987. <a href="https://doi.org/10.1007/978-1-4612-4728-9">10.1007/978-1-4612-4728-9</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[5]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-OsterwalderSchrader1975"></a>K.&nbsp;Osterwalder and R.&nbsp;Schrader. Axioms for
+              Euclidean Green's functions II. <i>Communications in
+              Mathematical Physics</i>, 42(3):281&ndash;305, 1975. <a href="https://doi.org/10.1007/BF01608978">10.1007/BF01608978</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[6]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-Simon1974"></a>B.&nbsp;Simon. <i>The \(P (\phi)_2\) Euclidean
+              (Quantum) Field Theory</i>. Princeton University Press, 1974. <a
+              href="https://www.jstor.org/stable/j.ctt13x16st"><tt>https://www.jstor.org/stable/j.ctt13x16st</tt></a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[7]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-OsterwalderSchrader1973"></a>K.&nbsp;Osterwalder and R.&nbsp;Schrader. Axioms for
+              Euclidean Green's functions. <i>Communications in Mathematical
+              Physics</i>, 31:83&ndash;112, 1973. <a href="https://doi.org/10.1007/BF01645738">10.1007/BF01645738</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[8]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-NelsonFree1973"></a>E.&nbsp;Nelson. The free Markoff field. <i>Journal of
+              Functional Analysis</i>, 12(2):211&ndash;227, 1973. <a href="https://doi.org/10.1016/0022-1236(73)90025-6">10.1016/0022-1236(73)90025-6</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[9]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-NelsonConstruction1973"></a>E.&nbsp;Nelson. Construction of quantum fields from
+              Markoff fields. <i>Journal of Functional Analysis</i>,
+              12(1):97&ndash;112, 1973. <a href="https://doi.org/10.1016/0022-1236(73)90091-8">10.1016/0022-1236(73)90091-8</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[10]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-Segal1970"></a>I.&nbsp;E.&nbsp;Segal. Construction of non-linear
+              local quantum processes. I. <i>Annals of Mathematics</i>,
+              92(3):462&ndash;481, 1970. <a href="https://doi.org/10.2307/1970628">10.2307/1970628</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[11]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-Wightman1956"></a>A.&nbsp;S.&nbsp;Wightman. Quantum field theory in
+              terms of vacuum expectation values. <i>Physical Review</i>,
+              101(2):860&ndash;866, 1956. <a href="https://doi.org/10.1103/PhysRev.101.860">10.1103/PhysRev.101.860</a>
+            </p>
+          </dd>
+        </p>
+      </dl></font>
+    </div>
+  </body>
+</html>

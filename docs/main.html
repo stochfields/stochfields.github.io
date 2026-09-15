@@ -2,7 +2,7 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:x="https://www.texmacs.org/2002/extensions" xmlns:m="http://www.w3.org/1998/Math/MathML">
   <head>
-    <title>Stochfields</title>
+    <title>StochFields</title>
     <meta charset="utf-8" content="TeXmacs 2.1.4" name="generator"></meta>
     <link href="/resources/notes-base.css" type="text/css" rel="stylesheet"></link>
     <link href="/resources/favicon-32x32.png" rel="icon"></link>
@@ -11,151 +11,210 @@
     <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" language="javascript"></script>
   </head>
   <body>
-    <div class="toggle" style="display: none">
-      <div class="wave-image">
-        <img class="image" src="main-1.png" width="100"></img>
-      </div>
+    <div class="notes-header">
       <p>
-        
+        [<a href="main.html">home</a>] [<a href="programme.html">programme</a>] [<a href="qft-euclidean-qft.html">QFT/EQFT</a>]
+        [<a href="stochastic-quantisation.html">stochastic quantisation</a>] [<a href="wilson-ito.html">Wilson&ndash;Ito</a>]
+        [<a href="stochastic-quantisation-literature.html">SQ literature</a>] [<a href="probabilistic-qft.html">probabilistic QFT</a>] [<a
+        href="people.html">people</a>] [<a href="bibliography.html">bibliography</a>]<em class="notes-header-name">StochFields</em>
       </p>
     </div>
+    <div class="sf-hero">
+      <div class="sf-hero-copy">
+        <div class="sf-kicker">
+          UKRI Horizon Europe Guarantee award &sdot; <a href="https://gtr.ukri.org/projects?ref=EP/Z534328/1">UKRI research
+          record: EP/Z534328/1</a> &sdot; April 2025 &ndash; April 2030
+        </div>
+        <div class="sf-title">
+          Stochastic analysis of quantum fields
+        </div>
+        <div class="sf-lead">
+          StochFields develops a pathwise language for interacting random
+          fields: constructing, comparing, characterising, and computing
+          quantum and statistical fields through stochastic equations.
+        </div>
+      </div>
+      <div class="sf-logo">
+        <img class="image" src="../resources/stochfields-logo-gradient-v4.png" width="288"></img>
+      </div>
+    </div>
+    <div class="notes-abstract">
+      A research programme connecting singular stochastic PDEs, constructive
+      quantum field theory, renormalisation, geometry, noncommutative
+      probability, and computation.
+    </div>
+    <div class="sf-slide-figure">
+      <img class="image" src="../resources/stochfields-quantisation-map.svg" width="672"></img>
+      <div class="sf-slide-caption">
+        The stochastic quantisation map from the 2024 programme slides,
+        retained as vector artwork.
+      </div>
+    </div>
+    <div class="sf-grid">
+      <div class="sf-card">
+        <b>The programme</b><br />Objectives, six connected research strands,
+        methods, risks, and a practical agenda.<br /><a href="programme.html">Explore the
+        programme</a>
+      </div>
+      <div class="sf-card">
+        <b>QFT and Euclidean QFT</b><br />Osterwalder&ndash;Schrader
+        positivity, Nelson's Markov fields, and Segal's sewing view of
+        locality.<br /><a href="qft-euclidean-qft.html">Follow the reconstruction</a>
+      </div>
+      <div class="sf-card">
+        <b>Stochastic quantisation</b><br />A conceptual guide and annotated
+        review of forty-four recent works, organised as foundations and a
+        separately signposted literature map.<br /><a href="stochastic-quantisation.html">Read the
+        foundations</a> &sdot; <a href="stochastic-quantisation-literature.html">Browse recent work</a>
+      </div>
+      <div class="sf-card">
+        <b>Wilson&ndash;Ito diffusions</b><br />Observables as martingales in
+        resolution and renormalisation as stochastic compensation.<br /><a
+        href="wilson-ito.html">Discover the approach</a>
+      </div>
+      <div class="sf-card">
+        <b>Probabilistic QFT</b><br />Liouville CFT, Toda theory, random
+        geometry, conformal welding, and model-specific four-dimensional
+        triviality results.<br /><a href="probabilistic-qft.html">See the wider field</a>
+      </div>
+      <div class="sf-card">
+        <b>People and collaborations</b><br />Researchers and the wider
+        StochFields network.<br /><a href="people.html">Meet the network</a>
+      </div>
+      <div class="sf-card">
+        <b>Bibliography</b><br />The complete source base of more than two
+        hundred records for the programme and its literature reviews.<br /><a
+        href="bibliography.html">Browse references</a>
+      </div>
+    </div>
+    <h2 id="auto-1">From measures to pathwise fields<span style="margin-left: 1em"></span></h2>
     <p>
-      <font color="#800000"><hr></hr></font>
+      Classical constructive field theory often starts from a Gaussian free
+      field and defines an interacting law through a renormalised Gibbs
+      weight. StochFields develops a complementary horizontal viewpoint. We
+      seek a measurable solution map \(\mathcal{I}\) such that
     </p>
     <center>
-      <img class="image" src="main-2.png" width="140.58392"></img>
+      \(\displaystyle \phi =\mathcal{I} (\xi), \qquad \mathcal{I}_{\#}
+      \mathbb{P}_{\xi} = \mu,\)
     </center>
-    <font color="#800000"><font style="font-size: 200.0%"><b><p>
-      Stochastic analysis of quantum fields
-    </p></b></font></font>
-    <table style="width: 100%">
-      <tbody><tr>
-        <td style="width: 50%; padding-left: 0em"><p>
-          <b>People</b>
-        </p><ul>
-          <li>
-            <p>
-              <a href="https://mgubi.github.io/docs/main.html">Massimiliano Gubinelli</a>
-            </p>
-          </li>
-          <li>
-            <p>
-              Tom Klose
-            </p>
-          </li>
-          <li>
-            <p>
-              Ilya Losev
-            </p>
-          </li>
-          <li>
-            <p>
-              Martin Peev
-            </p>
-          </li>
-        </ul></td>
-        <td style="width: 50%; padding-right: 0em"><p>
-          <b>DPhil students</b>
-        </p><ul>
-          <li>
-            <p>
-              Sarah-Jean Meyer
-            </p>
-          </li>
-          <li>
-            <p>
-              Jaka Pelaic
-            </p>
-          </li>
-          <li>
-            <p>
-              Peter Paulovics
-            </p>
-          </li>
-          <li>
-            <p>
-              Andrea Pitrone
-            </p>
-          </li>
-          <li>
-            <p>
-              Da Li
-            </p>
-          </li>
-          <li>
-            <p>
-              Giacomo della Scala
-            </p>
-          </li>
-        </ul></td>
-      </tr></tbody>
-    </table>
     <p>
-      
+      where the source \(\xi\) is Gaussian noise and \(\mu\) is the
+      interacting field. This remains meaningful even when the target and its
+      Gaussian reference are mutually singular. The equation becomes at once a
+      construction, a coupling, and a way to expose symmetry, locality,
+      coercivity, martingales, and observables.
+    </p>
+    <h2 id="auto-2">Six connected research strands<span style="margin-left: 1em"></span></h2>
+    <dl>
+      <p>
+        <dt>
+          Constructive stochastic quantisation (CSQ).
+        </dt>
+        <dd>
+          <p>
+            Scalar, gauge, and elliptic models; global dynamics, invariant
+            laws, correlations, and phase structure.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          Variational methods and renormalisation group (VAR).
+        </dt>
+        <dd>
+          <p>
+            Stochastic control, forward&ndash;backward equations,
+            Hamilton&ndash;Jacobi&ndash;Bellman flows, and Wilsonian scale
+            dynamics.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          Kolmogorov operators (KOL).
+        </dt>
+        <dd>
+          <p>
+            Intrinsic characterisation through singular generators,
+            integration by parts, and Dyson&ndash;Schwinger identities.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          Fermionic quantisation (FER).
+        </dt>
+        <dd>
+          <p>
+            Grassmann variables, noncommutative probability, and mixed
+            boson&ndash;fermion models.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          Complex Langevin (CL).
+        </dt>
+        <dd>
+          <p>
+            Stability and correctness beyond positive Gibbs weights, with
+            mathematically informed diagnostics and computation.
+          </p>
+        </dd>
+      </p>
+      <p>
+        <dt>
+          Noncommutative differential equations (NDE).
+        </dt>
+        <dd>
+          <p>
+            Operator-valued distributions, noncommutative PDEs, quantum spin
+            limits, and routes towards Minkowski fields.
+          </p>
+        </dd>
+      </p>
+    </dl>
+    <h2 id="auto-3">A shared methodological stack<span style="margin-left: 1em"></span></h2>
+    <p>
+      Local singular analysis controls renormalised products and stable
+      solution maps. Coercive estimates and energy methods address the
+      large-field problem. Scale dynamics connect stochastic control to
+      renormalisation. Geometry and algebra preserve gauge, supersymmetric,
+      and fermionic structures. Integration-by-parts identities and couplings
+      turn existence into information about the law, while lattice and
+      mollified models connect analysis to universality and computation.
+    </p>
+    <div class="sf-callout">
+      The programme is organised around shared outputs, not equations alone:
+      approximation and symmetry class, renormalised solution map, global
+      cutoff-uniform estimates, law identification, intrinsic identities,
+      quantitative observables, and universality.
+    </div>
+    <h2 id="auto-4">Research network<span style="margin-left: 1em"></span></h2>
+    <p>
+      The programme brings together its core team, current project
+      researchers, and collaborators across stochastic analysis, constructive
+      QFT, geometry, renormalisation, gauge theory, and noncommutative
+      probability. The people page maintains the precise, dated roster and
+      links to public profiles.
+    </p>
+    <p>
+      <a href="people.html">People and collaborations</a> &sdot; <a href="stochastic-quantisation.html#sq-foundations">Stochastic-quantisation
+      foundations</a> &sdot; <a href="stochastic-quantisation-literature.html">Annotated stochastic-quantisation
+      literature</a> &sdot; <a href="probabilistic-qft.html">Annotated probabilistic-QFT review</a>
     </p>
     <p>
       
     </p>
     <p>
-      <b>Grants</b>
-    </p>
-    <p>
-      <b>UKRI Frontier Research grant &ldquo;StochFields&rdquo;</b>  April
-      2025 &ndash; March 2029 (~2.16M GBP)
-    </p>
-    <p>
-      <b>Simons Collaboration &ldquo;Probabilistic QFT&rdquo;</b> (~400K GBP)
-    </p>
-    <p>
-      
-    </p>
-    <p>
-      We leverage the experience and insights provided by recent developments
-      in the theory of stochastic partial differential equations to explore
-      the mathematical analysis of singular random fields, in particular of
-      Euclidean QFTs, by developing a <i>stochastic analysis</i> adapted to
-      these fields. 
-    </p>
-    <p>
-      By this we mean: an analysis of maps which send convenient source
-      probability measures \(\mu\) to a target measure \(\nu\) which has the
-      structure and properties of an EQFT. 
-    </p>
-    <p>
-      Classical constructive methods are based on various kind of expansions
-      while we aim to extracting the implicit informations contained in some
-      equations via e.g. fix-point arguments, compactness, a-priori estimate,
-      geometric, homogenization and multi-scale methods.
-    </p>
-    <p>
-      The main problems we aim to tackle are: construction of a unified
-      framework, large field problems in Euclidean QFT, role and opportunities
-      of symmetries, intrinsic characterisation of EQFTs, asymptotically free
-      theories, fermionic/bosonic models, stochastic quantisation in Minkowski
-      space.
-    </p>
-    <p>
-      We attack these problems along specific directions: consolidation of the
-      stochastic analytic frameworks, general approaches to the large field
-      problems, analysis of mixed fermion/boson models, analysis of
-      progressively more challenging asymptotically free theories, complex
-      Langevin diffusions, non- commutative PDE theory.
-    </p>
-    <p>
-      
-    </p>
-    <p>
-      <font color="#800000"><hr></hr></font>
+      <hr></hr>
     </p>
     <font style="font-size: 90.0%"><p>
-      a <a href="list-articles.html">list</a> of all the articles &sdot; an <a href="notes.atom">Atom</a> feed
-      &sdot; a <a href="template.html">template</a> for new pages
+      These pages are written in <a href="https://www.texmacs.org">GNU TeXmacs</a> and published as
+      static HTML from their native TeXmacs sources.
     </p><p>
-      these pages have been created with <a href="http://www.texmacs.org">TeXmacs</a> and are hosted
-      at <a href="https://github.com/stochfields/stochfields">github</a>
+      Source material and literature were checked through 14 September 2026.
     </p></font>
-    <p>
-      
-    </p>
   </body>
 </html>

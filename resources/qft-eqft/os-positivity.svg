@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Osterwalder--Schrader reflection positivity</title>
+  <desc id="desc">An observable in positive Euclidean time is reflected across time zero. Their positive pairing is quotiented and completed into a Hilbert space, while time translation gives a semigroup.</desc>
+  <defs>
+    <linearGradient id="upper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9f4f4"/>
+      <stop offset="1" stop-color="#f8fbfb"/>
+    </linearGradient>
+    <linearGradient id="lower" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbf8f3"/>
+      <stop offset="1" stop-color="#f3e9dc"/>
+    </linearGradient>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L9,4 L0,8 Z" fill="#355c78"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="700" rx="20" fill="#f7f9fa"/>
+  <text x="600" y="52" text-anchor="middle" font-family="Linux Biolinum, Arial, sans-serif" font-size="27" font-weight="700" fill="#17324d">Reflection positivity: from a field law to a state space</text>
+
+  <g transform="translate(70 92)">
+    <rect x="0" y="0" width="600" height="245" rx="18" fill="url(#upper)" stroke="#b8d0d2" stroke-width="2"/>
+    <rect x="0" y="245" width="600" height="245" rx="18" fill="url(#lower)" stroke="#d9c9b5" stroke-width="2"/>
+    <line x1="0" y1="245" x2="600" y2="245" stroke="#17324d" stroke-width="4"/>
+    <text x="25" y="32" font-family="Linux Biolinum, Arial, sans-serif" font-size="18" font-weight="700" fill="#2b7a78">positive Euclidean time</text>
+    <text x="25" y="283" font-family="Linux Biolinum, Arial, sans-serif" font-size="18" font-weight="700" fill="#a46f2b">negative Euclidean time</text>
+    <text x="530" y="232" font-family="Linux Libertine, Georgia, serif" font-size="18" fill="#17324d">&#964; = 0</text>
+
+    <g transform="translate(155 82)">
+      <circle cx="80" cy="45" r="55" fill="#ffffff" stroke="#2b7a78" stroke-width="3"/>
+      <path d="M46 49 C62 16 98 19 115 49 C98 78 63 78 46 49" fill="none" stroke="#2b7a78" stroke-width="3"/>
+      <text x="80" y="53" text-anchor="middle" font-family="Linux Biolinum, Arial, sans-serif" font-size="24" font-weight="700" fill="#17324d">F</text>
+    </g>
+    <path d="M235 190 L235 306" stroke="#a46f2b" stroke-width="3" stroke-dasharray="8 7" marker-end="url(#arr)"/>
+    <rect x="252" y="198" width="100" height="34" rx="17" fill="#ffffff" fill-opacity="0.92"/>
+    <text x="302" y="220" text-anchor="middle" font-family="Linux Libertine, Georgia, serif" font-size="18" fill="#64748b">reflect &#952;</text>
+    <g transform="translate(155 329)">
+      <circle cx="80" cy="45" r="55" fill="#ffffff" stroke="#a46f2b" stroke-width="3"/>
+      <path d="M46 41 C62 74 98 71 115 41 C98 12 63 12 46 41" fill="none" stroke="#a46f2b" stroke-width="3"/>
+      <text x="80" y="53" text-anchor="middle" font-family="Linux Biolinum, Arial, sans-serif" font-size="23" font-weight="700" fill="#17324d">&#952;F</text>
+    </g>
+    <path d="M355 102 C455 128 455 361 355 388" fill="none" stroke="#8ba8b9" stroke-width="3"/>
+    <text x="468" y="166" text-anchor="middle" font-family="Linux Libertine, Georgia, serif" font-size="19" fill="#27384c">pair the two halves</text>
+    <text x="468" y="195" text-anchor="middle" font-family="Linux Libertine, Georgia, serif" font-size="18" fill="#64748b">using the Euclidean law &#956;</text>
+  </g>
+
+  <g transform="translate(735 112)">
+    <rect x="0" y="0" width="395" height="112" rx="18" fill="#ffffff" stroke="#b9c9d4" stroke-width="2"/>
+    <text x="197.5" y="45" text-anchor="middle" font-family="Linux Biolinum, Arial, sans-serif" font-size="21" font-weight="700" fill="#17324d">OS quadratic form</text>
+    <text x="197.5" y="80" text-anchor="middle" font-family="Linux Libertine, Georgia, serif" font-size="20" fill="#2b7a78">&#10216;F,F&#10217;OS &#8805; 0</text>
+
+    <path d="M197 112 L197 173" stroke="#355c78" stroke-width="3" marker-end="url(#arr)"/>
+    <rect x="0" y="188" width="395" height="112" rx="18" fill="#eef4f7" stroke="#b9c9d4" stroke-width="2"/>
+    <text x="197.5" y="234" text-anchor="middle" font-family="Linux Biolinum, Arial, sans-serif" font-size="21" font-weight="700" fill="#17324d">quotient null vectors</text>
+    <text x="197.5" y="267" text-anchor="middle" font-family="Linux Libertine, Georgia, serif" font-size="18" fill="#64748b">then complete</text>
+
+    <path d="M197 300 L197 361" stroke="#355c78" stroke-width="3" marker-end="url(#arr)"/>
+    <rect x="0" y="376" width="395" height="112" rx="18" fill="#17324d"/>
+    <text x="197.5" y="422" text-anchor="middle" font-family="Linux Biolinum, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">physical Hilbert space H</text>
+    <text x="197.5" y="456" text-anchor="middle" font-family="Linux Libertine, Georgia, serif" font-size="18" fill="#dce7ee">positive-time shifts: e<tspan baseline-shift="super" font-size="13">-&#964;H</tspan></text>
+  </g>
+
+  <rect x="141" y="622" width="918" height="44" rx="22" fill="#eee5ef" stroke="#d2c5d3"/>
+  <text x="600" y="650" text-anchor="middle" font-family="Linux Biolinum, Arial, sans-serif" font-size="18" fill="#51425d">Reflection is the operation that turns Euclidean locality into quantum positivity</text>
+</svg>

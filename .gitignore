@@ -1,1 +1,7 @@
-.DS_Store 
+.DS_Store
+fonts/
+system/
+users/
+tmp/
+xxx
+docs/*-[0-9]*.png

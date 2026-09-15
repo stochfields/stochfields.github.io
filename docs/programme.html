@@ -1,0 +1,511 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:x="https://www.texmacs.org/2002/extensions" xmlns:m="http://www.w3.org/1998/Math/MathML">
+  <head>
+    <title>StochFields</title>
+    <meta charset="utf-8" content="TeXmacs 2.1.4" name="generator"></meta>
+    <link href="/resources/notes-base.css" type="text/css" rel="stylesheet"></link>
+    <link href="/resources/favicon-32x32.png" rel="icon"></link>
+    <script src="/resources/highlight.pack.js" language="javascript" defer></script>
+    <script src="/resources/notes-base.js" language="javascript" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" language="javascript"></script>
+  </head>
+  <body>
+    <div class="toggle" style="display: none">
+      <p>
+        
+      </p>
+      <p>
+        
+      </p>
+      <p>
+        
+      </p>
+      <p>
+        
+      </p>
+    </div>
+    <div class="notes-header">
+      <p>
+        [<a href="main.html">home</a>] [<a href="programme.html">programme</a>] [<a href="qft-euclidean-qft.html">QFT/EQFT</a>]
+        [<a href="stochastic-quantisation.html">stochastic quantisation</a>] [<a href="wilson-ito.html">Wilson&ndash;Ito</a>]
+        [<a href="stochastic-quantisation-literature.html">SQ literature</a>] [<a href="probabilistic-qft.html">probabilistic QFT</a>] [<a
+        href="people.html">people</a>] [<a href="bibliography.html">bibliography</a>]<em class="notes-header-name">StochFields</em>
+      </p>
+    </div>
+    <h1 id="auto-1">The StochFields programme<span style="margin-left: 1em"></span></h1>
+    <div class="notes-abstract">
+      Objectives, research strands, shared methodology, risks, and the
+      practical research agenda.
+    </div>
+    <h2 id="auto-2">1<span style="margin-left: 1em"></span>Programme orientation<span style="margin-left: 1em"></span></h2>
+    <p>
+      The stochastic-quantisation review uses a reproducible inclusion rule.
+      It covers work from 2016 to 14 September 2026 that does at least one of
+      the following: constructs an Euclidean quantum field theory by a
+      Langevin, elliptic, hyperbolic, scale-indexed, or forward&ndash;backward
+      stochastic equation; proves invariant-measure, universality,
+      large-field, correlation, or characterisation results for such an
+      equation; extends the mechanism to gauge, fermionic, noncommutative, or
+      large-\(N\) fields; or develops a computational generalisation
+      explicitly tied to stochastic quantisation. Older papers are retained
+      where they are essential foundations. Generic singular-SPDE papers with
+      no direct quantisation role are excluded.
+    </p>
+    <p>
+      The companion probabilistic-QFT chapter uses a narrower, milestone-based
+      selection rather than claiming completeness. It includes results that
+      construct interacting Euclidean or conformal fields probabilistically,
+      prove their axioms or exact correlation structure, construct the
+      associated random geometry, or settle a major continuum-limit question.
+      Searches combined arXiv title/abstract queries, author publication
+      lists, journal records, and backwards chaining from current surveys and
+      preprints. Entries are grouped by mathematical role rather than by date.
+      The bibliography gives stable arXiv or DOI links; the annotation
+      separates established theorems from interpretation and identifies
+      important remaining restrictions.
+    </p>
+    <h2 id="auto-3">Programme at a glance<span style="margin-left: 1em"></span></h2>
+    <div class="sf-slide-gallery">
+      <div class="sf-slide-figure">
+        <img class="image" src="../resources/stochfields-research-landscape.svg" width="672"></img>
+        <div class="sf-slide-caption">
+          The research landscape around stochastic analysis of Euclidean
+          quantum fields.
+        </div>
+      </div>
+      <div class="sf-slide-figure">
+        <img class="image" src="../resources/stochfields-ito-map.svg" width="672"></img>
+        <div class="sf-slide-caption">
+          It&ocirc;'s stochastic-analysis paradigm: a universal source of
+          noise mapped to a diffusion process.
+        </div>
+      </div>
+      <div class="sf-slide-figure">
+        <img class="image" src="../resources/stochfields-programme-timeline.svg" width="672"></img>
+        <div class="sf-slide-caption">
+          The programme strands and their original five-year research
+          timeline.
+        </div>
+      </div>
+    </div>
+    <h2 id="auto-4">2<span style="margin-left: 1em"></span>The StochFields programme<span style="margin-left: 1em"></span></h2>
+    <h3 id="auto-5">2.1<span style="margin-left: 1em"></span>The general goal: from measures to pathwise
+    fields<span style="margin-left: 1em"></span></h3>
+    <p>
+      In the classical constructive picture, an interacting Euclidean field is
+      presented &ldquo;vertically&rdquo;: one begins with a Gaussian free
+      field \(\mu_0\) and tries to define a Gibbs perturbation
+    </p>
+    <center>
+      \(\displaystyle \mu (d \phi) = Z^{- 1} \exp \{- V (\phi)\} 
+      \hspace{0.17em} \mu_0  (d \phi),\)
+    </center>
+    <p>
+      after ultraviolet and volume renormalisation. This is powerful, but it
+      is tied to absolute continuity at a regulated level and says
+      comparatively little about a pathwise mechanism relating free and
+      interacting fields.
+    </p>
+    <p>
+      StochFields promotes a complementary, &ldquo;horizontal&rdquo;
+      viewpoint. One seeks a measurable solution map \(\mathcal{I}\), often
+      furnished by an SPDE or a scale-indexed stochastic system, such that
+    </p>
+    <center>
+      \(\displaystyle \phi =\mathcal{I} (\xi), \qquad \mathcal{I}_{\#}
+      \mathbb{P}_{\xi} = \mu,\)
+    </center>
+    <p>
+      where \(\xi\) is Gaussian noise. This representation remains meaningful
+      even when \(\mu\) and its Gaussian reference are mutually singular. The
+      equation simultaneously constructs the field, couples it to its free
+      reference, and exposes mechanisms&mdash;dissipation, coercivity,
+      symmetry, locality, martingales, or optimal control&mdash;that a density
+      formula can hide.
+    </p>
+    <p>
+      The strategic goal is therefore broader than solving individual singular
+      SPDEs. It is to develop an It&ocirc;-style calculus for
+      multidimensional, distribution-valued nonlinear random fields: a
+      framework in which construction, transformation, comparison, and
+      observable identities can all be performed pathwise. Euclidean quantum
+      field theory supplies the sharpest test cases, while the methods are
+      designed to interact with homogenisation, geometric PDE, fibre-bundle
+      geometry, noncommutative probability, renormalisation group, stochastic
+      control, and functional inequalities.
+    </p>
+    <h3 id="auto-6">2.2<span style="margin-left: 1em"></span>Prominent scientific targets<span style="margin-left: 1em"></span></h3>
+    <div style="margin-top: 1em; margin-bottom: 1em">
+      <table style="width: 100%">
+        <tbody><tr>
+          <td style="text-align: center; padding-left: 0em; padding-right: 0em"><center>
+            <font style="font-size: 84.0%"><p>
+              <table style="display: inline-table; vertical-align: middle">
+                <tbody><tr>
+                  <td style="text-align: center; vertical-align: middle; text-align: right; border-left: 0px solid; border-top: 1px solid; border-bottom: 1px solid">Strand</td>
+                  <td style="text-align: center; vertical-align: middle; border-top: 1px solid; border-bottom: 1px solid">Principal objects</td>
+                  <td style="text-align: center; vertical-align: middle; text-align: right; border-top: 1px solid; border-bottom: 1px solid">Prominent targets</td>
+                </tr><tr>
+                  <td style="text-align: center; vertical-align: middle; text-align: right; border-left: 0px solid">CSQ</td>
+                  <td style="text-align: center; vertical-align: middle">Scalar fields; Yang&ndash;Mills and
+                  Yang&ndash;Mills&ndash;Higgs; elliptic quantisation</td>
+                  <td style="text-align: center; vertical-align: middle; text-align: right">Global dynamics and invariant measures;
+                  uniqueness and correlations for \(\Phi^4_3\); phase
+                  structure; gauge-covariant renormalisation; constructive
+                  finite-volume gauge fields; supersymmetric dimensional
+                  reduction.</td>
+                </tr><tr>
+                  <td style="text-align: center; vertical-align: middle; text-align: right; border-left: 0px solid">VAR</td>
+                  <td style="text-align: center; vertical-align: middle">Stochastic control, FBSDEs,
+                  Hamilton&ndash;Jacobi&ndash;Bellman flow, Wilsonian RG</td>
+                  <td style="text-align: center; vertical-align: middle; text-align: right">Infinite-volume and semiclassical limits;
+                  \(\Gamma\)-convergence; weak universality; coercive
+                  representations; variational formulations for gauge fields
+                  and asymptotically free sigma models.</td>
+                </tr><tr>
+                  <td style="text-align: center; vertical-align: middle; text-align: right; border-left: 0px solid">KOL</td>
+                  <td style="text-align: center; vertical-align: middle">Singular generators, integration by parts,
+                  Dyson&ndash;Schwinger identities</td>
+                  <td style="text-align: center; vertical-align: middle; text-align: right">Intrinsic characterisation of interacting
+                  measures; uniqueness from renormalised identities; Markov
+                  uniqueness and Kolmogorov equations for parabolic, fluid,
+                  and dispersive models.</td>
+                </tr><tr>
+                  <td style="text-align: center; vertical-align: middle; text-align: right; border-left: 0px solid">FER</td>
+                  <td style="text-align: center; vertical-align: middle">Grassmann variables; Gross&ndash;Neveu and
+                  Yukawa-type fields; mixed boson&ndash;fermion models</td>
+                  <td style="text-align: center; vertical-align: middle; text-align: right">Fermionic FBSDEs and stochastic quantisation;
+                  nonperturbative bounds and correlation decay; singular
+                  equations with unbounded noncommutative variables.</td>
+                </tr><tr>
+                  <td style="text-align: center; vertical-align: middle; text-align: right; border-left: 0px solid">CL</td>
+                  <td style="text-align: center; vertical-align: middle">Complex Langevin and complexified field
+                  dynamics</td>
+                  <td style="text-align: center; vertical-align: middle; text-align: right">Stability and correctness beyond positive Gibbs
+                  weights; Lyapunov control; diagnostics for wrong
+                  convergence; mathematically informed numerics for the sign
+                  problem.</td>
+                </tr><tr>
+                  <td style="text-align: center; vertical-align: middle; text-align: right; border-left: 0px solid; border-bottom: 1px solid">NDE</td>
+                  <td style="text-align: center; vertical-align: middle; border-bottom: 1px solid">Noncommutative PDE, operator-valued
+                  distributions, Minkowski fields</td>
+                  <td style="text-align: center; vertical-align: middle; text-align: right; border-bottom: 1px solid">Dressing transformations; singular quantum-field
+                  operators; Segal&ndash;Bargmann kernels; weak universality
+                  from quantum spin systems and emergence of canonical
+                  commutation relations.</td>
+                </tr></tbody>
+              </table>
+            </p><p>
+              
+            </p></font>
+          </center></td>
+        </tr><tr>
+          <td style="text-align: center; padding-left: 0em; padding-right: 0em; height: 0.5em"></td>
+        </tr><tr>
+          <td style="text-align: center; padding-left: 0em; padding-right: 0em; padding-left: 1.5em; padding-right: 1.5em"><div class="caption">
+            <font style="font-size: 90.0%"><p>
+              <b>Table 1. </b><a id="auto-7"></a>The six connected work strands and
+              their principal targets.
+            </p></font>
+          </div></td>
+        </tr></tbody>
+      </table>
+    </div>
+    <p>
+      The most visible near-term targets are a robust nonperturbative
+      construction of \(\Phi^4_3\) across its full subcritical fractional
+      range; stochastic Yang&ndash;Mills and Yang&ndash;Mills&ndash;Higgs
+      dynamics that respect gauge symmetry; an intrinsic characterisation of
+      singular Gibbs fields through integration-by-parts identities; fermionic
+      and mixed-field calculi; and correctness theory for complex Langevin.
+      The most ambitious targets&mdash;asymptotic freedom, noncommutative
+      singular PDEs, and constructive access to Minkowski fields&mdash;require
+      the six strands to feed one another rather than mature in isolation.
+    </p>
+    <h3 id="auto-8">2.3<span style="margin-left: 1em"></span>Methodology: a connected stack<span style="margin-left: 1em"></span></h3>
+    <p>
+      <div style="display: inline">
+        <a id="auto-9"></a>
+      </div>
+      <h5>Local singular analysis.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        The analytic base consists of regularity structures, paracontrolled
+        distributions, multiscale flow equations, and problem-specific
+        stochastic objects. The point is not merely to renormalise formal
+        products, but to obtain solution maps stable under approximation and
+        suitable for coupling, symmetry, and global estimates. The
+        breakthroughs of [<a href="#bib-Hairer2014">2</a>] and [<a href="#bib-GubinelliImkellerPerkowski2015">1</a>], together with
+        the Da Prato&ndash;Debussche decomposition [<a href="#bib-DaPratoDebussche2003">3</a>], supply
+        the common language.
+      </div>
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-10"></a>
+      </div>
+      <h5>Large-field control.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        Local subcriticality does not guarantee global dynamics. StochFields
+        emphasises coercive PDE estimates, coming-down-from-infinity bounds,
+        energy methods, invariant-measure arguments, and decompositions that
+        separate rough ultraviolet components from smoother but potentially
+        large remainders. This is the nonperturbative layer: it must control
+        rare large fields without presupposing the field measure one is trying
+        to construct.
+      </div>
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-11"></a>
+      </div>
+      <h5>Scale dynamics and stochastic control.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        The Gaussian free field is exposed progressively along a
+        regularisation scale. Bou&eacute;&ndash;Dupuis formulae turn Laplace
+        transforms into control problems; FBSDEs encode the response to
+        terminal interactions; Wilson&ndash;Polchinski-type flows encode
+        effective interactions and observables. These representations connect
+        renormalisation, optimal transport, large deviations, and coupling
+        theory.
+      </div>
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-12"></a>
+      </div>
+      <h5>Symmetry and geometry.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        Gauge theory requires state spaces on which rough connections, gauge
+        actions, and observables coexist. DeTurck-type gauges make equations
+        parabolic, while covariance in law and uniqueness of
+        symmetry-compatible counterterms permit projection to gauge orbits.
+        Supersymmetry drives dimensional reduction in elliptic quantisation.
+        Noncommutative algebras replace scalar random variables in fermionic
+        sectors.
+      </div>
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-13"></a>
+      </div>
+      <h5>Characterisation and observables.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        Renormalised integration-by-parts formulae, Dyson&ndash;Schwinger
+        equations, Kolmogorov operators, Malliavin derivatives, and coupling
+        estimates turn a construction into information about the law. This
+        layer targets uniqueness, correlation decay, phase transitions,
+        operator products, and universality&mdash;the properties that make a
+        constructed measure a quantum field theory rather than merely an
+        invariant distribution.
+      </div>
+    </p>
+    <p>
+      <div style="display: inline">
+        <a id="auto-14"></a>
+      </div>
+      <h5>Approximation and computation.<span style="margin-left: 1em"></span></h5>
+      <div style="display: inline">
+        Lattice and mollified models remain essential. The methodology seeks
+        convergence uniform enough to identify counterterms and symmetries,
+        while computational work on complex Langevin, diffusion samplers,
+        optimal control, and jump processes tests whether the same structural
+        ideas can defeat slow mixing, topology barriers, or sign problems.
+      </div>
+    </p>
+    <h3 id="auto-15">2.4<span style="margin-left: 1em"></span>Programme logic and risk<span style="margin-left: 1em"></span></h3>
+    <p>
+      The programme can be read as a loop:
+    </p>
+    <center>
+      \(\displaystyle \begin{array}{rl}
+  \text{regularised field} &
+      \longrightarrow \text{renormalised equation}
+  \longrightarrow
+      \text{global control}\\
+  & \longrightarrow \text{law and observables}
+      \longrightarrow
+  \text{intrinsic characterisation/universality}
+      .
+\end{array}\)
+    </center>
+    <p>
+      Failure at any arrow is informative. A locally meaningful equation may
+      blow up; a global process may have an unidentified invariant law; a
+      correct law may not be uniquely characterised; a finite-volume
+      construction may fail to control the thermodynamic limit. The programme
+      addresses this through parallel analytic representations: parabolic,
+      elliptic, hyperbolic, variational, algebraic, and computational routes
+      can cross-check one another.
+    </p>
+    <h2 id="auto-16">3<span style="margin-left: 1em"></span>Synthesis: where StochFields sits in
+    2026<span style="margin-left: 1em"></span></h2>
+    <h3 id="auto-17">3.1<span style="margin-left: 1em"></span>What has consolidated<span style="margin-left: 1em"></span></h3>
+    <p>
+      Three parts of the landscape now look mature enough to serve as
+      infrastructure. First, local subcritical renormalisation has multiple
+      robust implementations: regularity structures, paracontrolled
+      expansions, and multiscale flow equations. Second, several scalar
+      theories now have genuinely constructive stochastic-quantisation
+      treatments reaching infinite volume and field-theoretic properties.
+      Third, gauge covariance is no longer merely formal in low-dimensional
+      Yang&ndash;Mills: appropriate rough orbit spaces and symmetry-compatible
+      counterterms have been constructed.
+    </p>
+    <p>
+      StochFields is well positioned because its original architecture
+      anticipated the next bottlenecks rather than stopping at local
+      well-posedness. The most active recent papers concentrate on exactly its
+      cross-links: coercive large-field estimates after multiscale
+      renormalisation; FBSDE and scale-diffusion formulations; uniqueness
+      through singular identities; gauge-covariant renormalisation; and
+      noncommutative calculi for fermions.
+    </p>
+    <p>
+      The broader probabilistic-QFT comparison adds an important benchmark.
+      Liouville theory now links a GMC path integral to exact structure
+      constants, bootstrap, Segal gluing, and a genuine random metric, while
+      Toda theory is beginning the analogous higher-spin and boundary
+      programme. StochFields attacks different models and uses different
+      dynamics, but the standard of completion is instructive: construction is
+      most persuasive when it is followed by intrinsic identities, axioms,
+      exact or quantitative observables, and compatibility with geometry.
+    </p>
+    <h3 id="auto-18">3.2<span style="margin-left: 1em"></span>Highest-value open problems<span style="margin-left: 1em"></span></h3>
+    <ol>
+      <li>
+        <p>
+          <b>Global three-dimensional gauge dynamics.</b> Local
+          Yang&ndash;Mills&ndash;Higgs quantisation and unique covariant mass
+          renormalisation are established, but a nonperturbative global
+          process and invariant field remain outstanding.
+        </p>
+      </li>
+      <li>
+        <p>
+          <b>Intrinsic uniqueness beyond Gaussian neighbourhoods.</b>
+          Integration-by-parts characterisations currently need a comparison
+          or integrability class. Removing it would let Dyson&ndash;Schwinger
+          identities select phases rather than merely identify nearby fields.
+        </p>
+      </li>
+      <li>
+        <p>
+          <b>Full-range exponential and periodic fields.</b> FBSDE methods
+          have enlarged the sine&ndash;Gordon range, but endpoints and the
+          full integrability regime still demand control of scale equations
+          under local perturbations.
+        </p>
+      </li>
+      <li>
+        <p>
+          <b>Continuum mixed boson&ndash;fermion models.</b> The algebraic and
+          local singular machinery exists; removal of residual cutoffs,
+          globalisation, and asymptotically free regimes are the decisive
+          constructive steps.
+        </p>
+      </li>
+      <li>
+        <p>
+          <b>Correct complex quantisation at scale.</b> Mathematical
+          correctness criteria have sharpened, yet practical certification in
+          realistic lattice systems remains finite and statistical. A fruitful
+          route is to combine Lyapunov control, Schwinger&ndash;Dyson tests,
+          exact reweighting, and learned or nonlocal methods.
+        </p>
+      </li>
+      <li>
+        <p>
+          <b>From Euclidean to real time.</b> Hyperbolic Gibbs dynamics is a
+          controlled intermediate laboratory, but constructive Minkowski
+          fields need operator-valued distributions, spectral structure, and
+          analytic continuation or direct noncommutative evolution in a single
+          stable framework.
+        </p>
+      </li>
+      <li>
+        <p>
+          <b>Interfaces with conformal probability.</b> Liouville and Toda
+          results suggest testing whether Wilson&ndash;It&ocirc;, FBSDE, and
+          singular-generator methods can recover conformal Ward identities,
+          gluing laws, or metric observables rather than only the underlying
+          Euclidean measure.
+        </p>
+      </li>
+    </ol>
+    <h3 id="auto-19">3.3<span style="margin-left: 1em"></span>A practical research agenda<span style="margin-left: 1em"></span></h3>
+    <p>
+      A coherent next phase would organise benchmarks around shared outputs
+      rather than equations alone. For each target model, one should record:
+      (i) the approximation and symmetry class; (ii) the renormalised solution
+      map; (iii) global estimates uniform in cutoff and volume; (iv)
+      invariant-law or trace identification; (v) intrinsic identities; (vi)
+      quantitative observables; and (vii) universality under alternative
+      approximations. This common template makes results from CSQ, VAR, KOL,
+      FER, CL, and NDE directly comparable.
+    </p>
+    <p>
+      The deepest promise of StochFields is the possibility that these are not
+      six separate technologies. Wilson&ndash;It&ocirc; diffusions and FBSDEs
+      can encode renormalisation and observables; integration-by-parts
+      identities can certify the resulting laws; noncommutative regularity
+      structures can extend the local calculus to fermions; coercive estimates
+      can globalise scalar and perhaps gauge equations; and computational
+      control or jump processes can expose new analytic representations. The
+      project succeeds most fully if a field can be constructed, compared,
+      characterised, and computed within one stochastic language.
+    </p>
+    <h2 id="auto-20">Scope and currency<span style="margin-left: 1em"></span></h2>
+    <p>
+      Literature metadata and claims were checked against the linked arXiv
+      abstracts or journal pages through 14 September 2026. The
+      stochastic-quantisation bibliography is complete relative to the stated
+      inclusion rule; the wider probabilistic-QFT selection is a curated map
+      of major recent advances, not an exhaustive census. People information
+      is drawn from the current project roster, with role and research details
+      cross-checked against public professional pages. The annotations are
+      original summaries, not quoted abstracts.
+    </p>
+    <h2 id="auto-21">Bibliography<span style="margin-left: 1em"></span></h2>
+    <div class="compact-block" style="text-indent: 0em">
+      <font style="font-size: 84.0%"><dl>
+        <p>
+          <dt>
+            <strong>[1]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-GubinelliImkellerPerkowski2015"></a>M.&nbsp;Gubinelli, P.&nbsp;Imkeller, and
+              N.&nbsp;Perkowski. Paracontrolled distributions and singular
+              PDEs. <i>Forum of Mathematics, Pi</i>, 3:0, 2015. <a href="https://doi.org/10.1017/fmp.2015.2">10.1017/fmp.2015.2</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[2]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-Hairer2014"></a>M.&nbsp;Hairer. A theory of regularity structures.
+              <i>Inventiones Mathematicae</i>, 198:269&ndash;504, 2014. <a
+              href="https://doi.org/10.1007/s00222-014-0505-4">10.1007/s00222-014-0505-4</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[3]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-DaPratoDebussche2003"></a>G.&nbsp;Da Prato and A.&nbsp;Debussche. Strong
+              solutions to the stochastic quantization equations. <i>The
+              Annals of Probability</i>, 31(4):1900&ndash;1916, 2003. <a href="https://doi.org/10.1214/aop/1068646370">10.1214/aop/1068646370</a>
+            </p>
+          </dd>
+        </p>
+      </dl></font>
+    </div>
+  </body>
+</html>

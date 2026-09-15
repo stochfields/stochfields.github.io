@@ -1,0 +1,705 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:x="https://www.texmacs.org/2002/extensions" xmlns:m="http://www.w3.org/1998/Math/MathML">
+  <head>
+    <title>StochFields</title>
+    <meta charset="utf-8" content="TeXmacs 2.1.4" name="generator"></meta>
+    <link href="/resources/notes-base.css" type="text/css" rel="stylesheet"></link>
+    <link href="/resources/favicon-32x32.png" rel="icon"></link>
+    <script src="/resources/highlight.pack.js" language="javascript" defer></script>
+    <script src="/resources/notes-base.js" language="javascript" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" language="javascript"></script>
+  </head>
+  <body>
+    <div class="toggle" style="display: none">
+      <p>
+        
+      </p>
+      <p>
+        
+      </p>
+      <p>
+        
+      </p>
+      <p>
+        
+      </p>
+    </div>
+    <div class="notes-header">
+      <p>
+        [<a href="main.html">home</a>] [<a href="programme.html">programme</a>] [<a href="qft-euclidean-qft.html">QFT/EQFT</a>]
+        [<a href="stochastic-quantisation.html">stochastic quantisation</a>] [<a href="wilson-ito.html">Wilson&ndash;Ito</a>]
+        [<a href="stochastic-quantisation-literature.html">SQ literature</a>] [<a href="probabilistic-qft.html">probabilistic QFT</a>] [<a
+        href="people.html">people</a>] [<a href="bibliography.html">bibliography</a>]<em class="notes-header-name">StochFields</em>
+      </p>
+    </div>
+    <h1 id="auto-1">Probabilistic QFT<span style="margin-left: 1em"></span></h1>
+    <div class="notes-abstract">
+      A selective map beyond stochastic quantisation: Liouville CFT, Toda
+      theory, Liouville quantum gravity, conformal welding, and model-specific
+      four-dimensional triviality results.
+    </div>
+    <div class="sf-callout">
+      <b>Audience and abbreviations.</b> This annotated map is aimed at
+      readers familiar with probability and basic conformal field theory
+      (CFT). GFF means Gaussian free field; GMC, Gaussian multiplicative
+      chaos; LQG, Liouville quantum gravity; LCFT, Liouville CFT; DOZZ,
+      Dorn&ndash;Otto&ndash;Zamolodchikov&ndash;Zamolodchikov; BPZ,
+      Belavin&ndash;Polyakov&ndash;Zamolodchikov; SLE, Schramm&ndash;Loewner
+      evolution; and CLE, conformal loop ensemble. Each entry states both what
+      a paper proves and what remains outside its scope.
+    </div>
+    <h2 id="auto-2">1<span style="margin-left: 1em"></span>Probabilistic QFT beyond stochastic
+    quantisation<span style="margin-left: 1em"></span></h2>
+    <h3 id="auto-3">1.1<span style="margin-left: 1em"></span>Scope and conceptual map<span style="margin-left: 1em"></span></h3>
+    <p>
+      Here &ldquo;probabilistic QFT&rdquo; means rigorous continuum field
+      theory built with probability, together with random geometry whose law
+      is defined by such a field. This is broader than stochastic
+      quantisation. In Liouville theory, for example, the primary construction
+      begins with a Gaussian free field \(X\), its zero mode, curvature terms,
+      and the Gaussian multiplicative-chaos limit
+    </p>
+    <center>
+      \(\displaystyle M_{\gamma}  (dx) = \lim_{\varepsilon \downarrow 0}
+      \varepsilon^{\gamma^2 / 2}
+e^{\gamma X_{\varepsilon} (x)} 
+      \hspace{0.17em} dx,\)
+    </center>
+    <p>
+      not with a fictitious-time Langevin process. The complementary Langevin
+      construction of Liouville CFT is discussed explicitly in the <a href="stochastic-quantisation-literature.html">annotated
+      stochastic-quantisation review</a>.
+    </p>
+    <p>
+      The recent advances are best understood as a sequence of logically
+      distinct achievements. A probabilistic path integral defines correlation
+      functions; exact structure constants identify them; conformal bootstrap
+      reconstructs higher correlations; Segal axioms control gluing across
+      surfaces; and LQG metrics or welding theorems turn the same
+      log-correlated field into random geometry. None of these implications is
+      automatic, and the annotations below state which layer each paper
+      establishes.
+    </p>
+    <div style="margin-top: 1em; margin-bottom: 1em">
+      <table style="width: 100%">
+        <tbody><tr>
+          <td style="text-align: center; padding-left: 0em; padding-right: 0em"><center>
+            <font style="font-size: 84.0%"><p>
+              <table style="display: inline-table; vertical-align: middle">
+                <tbody><tr>
+                  <td style="text-align: center; vertical-align: middle; text-align: right; border-left: 0px solid; border-top: 1px solid; border-bottom: 1px solid">Layer</td>
+                  <td style="text-align: center; vertical-align: middle; border-top: 1px solid; border-bottom: 1px solid">Mathematical output</td>
+                  <td style="text-align: center; vertical-align: middle; text-align: left; border-top: 1px solid; border-bottom: 1px solid">What it does not by itself provide</td>
+                </tr><tr>
+                  <td style="text-align: center; vertical-align: middle; text-align: right; border-left: 0px solid">Path-integral construction</td>
+                  <td style="text-align: center; vertical-align: middle">Finite correlation functions and partition
+                  functions from GFF/GMC data</td>
+                  <td style="text-align: center; vertical-align: middle; text-align: left">Exact constants, spectral decomposition, or a
+                  metric</td>
+                </tr><tr>
+                  <td style="text-align: center; vertical-align: middle; text-align: right; border-left: 0px solid">Bootstrap and axioms</td>
+                  <td style="text-align: center; vertical-align: middle">Spectrum, structure constants, conformal blocks,
+                  and gluing formulae</td>
+                  <td style="text-align: center; vertical-align: middle; text-align: left">A random-distance geometry or lattice scaling
+                  limit</td>
+                </tr><tr>
+                  <td style="text-align: center; vertical-align: middle; text-align: right; border-left: 0px solid">LQG geometry</td>
+                  <td style="text-align: center; vertical-align: middle">Area, boundary length, metric, welding, and
+                  curve-decorated surfaces</td>
+                  <td style="text-align: center; vertical-align: middle; text-align: left">The full operator algebra of Liouville CFT</td>
+                </tr><tr>
+                  <td style="text-align: center; vertical-align: middle; text-align: right; border-left: 0px solid; border-bottom: 1px solid">Lattice&ndash;continuum limits</td>
+                  <td style="text-align: center; vertical-align: middle; border-bottom: 1px solid">Identification or obstruction for scaling limits
+                  of microscopic models</td>
+                  <td style="text-align: center; vertical-align: middle; text-align: left; border-bottom: 1px solid">A general construction for unrelated
+                  interactions</td>
+                </tr></tbody>
+              </table>
+            </p><p>
+              
+            </p></font>
+          </center></td>
+        </tr><tr>
+          <td style="text-align: center; padding-left: 0em; padding-right: 0em; height: 0.5em"></td>
+        </tr><tr>
+          <td style="text-align: center; padding-left: 0em; padding-right: 0em; padding-left: 1.5em; padding-right: 1.5em"><div class="caption">
+            <font style="font-size: 90.0%"><p>
+              <b>Table 1. </b><a id="auto-4"></a>Four complementary meanings of a
+              rigorous probabilistic construction in QFT and random geometry.
+            </p></font>
+          </div></td>
+        </tr></tbody>
+      </table>
+    </div>
+    <h3 id="auto-5">1.2<span style="margin-left: 1em"></span>Liouville CFT: path integrals, bootstrap,
+    and gluing<span style="margin-left: 1em"></span></h3>
+    <h4 id="auto-6"><div class="left-tab">
+      Two decades of probabilistic Liouville CFT 
+    </div><div class="right-tab">
+      <font style="font-size: 90.0%">[<a href="#bib-RhodesVargas2025">2</a>]</font><span style="margin-left: 1em"></span>
+    </div></h4>
+    <p>
+      <b>Major findings.</b> Rhodes and Vargas synthesise the probabilistic
+      Liouville programme from Gaussian free fields and multiplicative chaos
+      through correlation functions, the DOZZ formula, and conformal bootstrap
+      on Riemann surfaces. The review is especially useful for tracking which
+      physics formulae have become theorems and how analytic, geometric, and
+      representation-theoretic inputs fit together.
+    </p>
+    <p>
+      <b>Why it matters; limits and next questions.</b> This is a field map
+      rather than a new construction theorem, so it should be read alongside
+      the primary papers below. Its retrospective also exposes the remaining
+      frontier: boundary theories, higher-rank Toda models, coupling to
+      conformal matter, random moduli, and direct links from discrete random
+      surfaces are less complete than the closed-surface scalar theory.
+    </p>
+    <h4 id="auto-7"><div class="left-tab">
+      The DOZZ formula from probability 
+    </div><div class="right-tab">
+      <font style="font-size: 90.0%">[<a href="#bib-KupiainenRhodesVargas2020">15</a>]</font><span style="margin-left: 1em"></span>
+    </div></h4>
+    <p>
+      <b>Major findings.</b> Kupiainen, Rhodes, and Vargas prove that the
+      three-point structure constant obtained from the probabilistic Liouville
+      path integral equals the explicit
+      Dorn&ndash;Otto&ndash;Zamolodchikov&ndash;Zamolodchikov formula. The
+      proof converts BPZ and shift relations into an exact integrability
+      statement for Gaussian multiplicative chaos.
+    </p>
+    <p>
+      <b>Why it matters; limits and next questions.</b> The theorem fixes the
+      basic numerical input of Liouville bootstrap and is one of the clearest
+      examples of probability proving a nonperturbative QFT formula. It
+      concerns the scalar closed-surface theory and three-point data;
+      reconstruction of general correlations, gluing, boundaries, and
+      higher-spin analogues require additional results rather than following
+      formally.
+    </p>
+    <h4 id="auto-8"><div class="left-tab">
+      A mathematical conformal bootstrap for Liouville theory 
+    </div><div class="right-tab">
+      <font style="font-size: 90.0%">[<a href="#bib-GuillarmouKupiainenRhodesVargas2020">16</a>]</font><span style="margin-left: 1em"></span>
+    </div></h4>
+    <p>
+      <b>Major findings.</b> Guillarmou, Kupiainen, Rhodes, and Vargas prove
+      the conformal-bootstrap representation for Liouville correlation
+      functions throughout \(\gamma \in (0, 2)\). Their argument constructs
+      Virasoro highest-weight modules probabilistically and uses spectral
+      analysis of the Liouville Hamiltonian to decompose correlations into
+      three-point constants and conformal blocks.
+    </p>
+    <p>
+      <b>Why it matters; limits and next questions.</b> This result passes
+      from exact local data to higher correlation functions and supplies a
+      rigorous noncompact CFT example of the physics bootstrap. The theorem is
+      specific to the Liouville spectrum and its exactly known structure
+      constants; it is not a black-box bootstrap proof for arbitrary CFTs,
+      boundary conditions, or Toda \(W\)-algebras.
+    </p>
+    <h4 id="auto-9"><div class="left-tab">
+      Segal axioms and higher-genus Liouville bootstrap 
+    </div><div class="right-tab">
+      <font style="font-size: 90.0%">[<a href="#bib-GuillarmouKupiainenRhodesVargas2021">12</a>]</font><span style="margin-left: 1em"></span>
+    </div></h4>
+    <p>
+      <b>Major findings.</b> The authors give a probabilistic realisation of
+      Segal's functorial CFT axioms for Liouville theory. Gluing amplitudes
+      along boundary circles yields pant-decomposition formulae in which
+      conformal blocks depend holomorphically on moduli and the spectral
+      measure is built from the DOZZ structure constants.
+    </p>
+    <p>
+      <b>Why it matters; limits and next questions.</b> The advance is
+      architectural: the path integral, Hamiltonian spectrum, Virasoro
+      representation theory, and geometry of Riemann surfaces become one
+      compatible theory. It does not eliminate analytic work near degenerating
+      surfaces, and the corresponding theory with physical boundaries and
+      corners needs new amplitudes and a boundary spectral analysis.
+    </p>
+    <h4 id="auto-10"><div class="left-tab">
+      Segal amplitudes for Liouville surfaces with boundary 
+    </div><div class="right-tab">
+      <font style="font-size: 90.0%">[<a href="#bib-GuillarmouRhodesWu2024">4</a>]</font><span style="margin-left: 1em"></span>
+    </div></h4>
+    <p>
+      <b>Major findings.</b> Guillarmou, Rhodes, and Wu construct Liouville
+      Segal amplitudes on surfaces with corners and prove their gluing
+      property. They analyse the half-annulus semigroup and its generator,
+      providing the framework needed for the spectral decomposition in the
+      boundary-bootstrap programme.
+    </p>
+    <p>
+      <b>Why it matters; limits and next questions.</b> The paper is Part I of
+      that programme, and the distinction matters: it establishes the boundary
+      axiomatics and analytic machinery, not in isolation the entire boundary
+      spectral theorem advertised for a companion work. Its treatment
+      nevertheless opens controlled access to boundary conformal blocks,
+      mapping-class-group representations, and random-moduli questions.
+    </p>
+    <h3 id="auto-11">1.3<span style="margin-left: 1em"></span>Toda theory and higher-spin symmetry<span
+    style="margin-left: 1em"></span></h3>
+    <h4 id="auto-12"><div class="left-tab">
+      Probabilistic construction of Toda CFT 
+    </div><div class="right-tab">
+      <font style="font-size: 90.0%">[<a href="#bib-CercleRhodesVargas2021">13</a>]</font><span style="margin-left: 1em"></span>
+    </div></h4>
+    <p>
+      <b>Major findings.</b> Cercl&eacute;, Rhodes, and Vargas construct Toda
+      conformal field theories associated with complex simple Lie algebras by
+      a vector-valued GFF and a family of Gaussian multiplicative-chaos
+      interactions. They establish finiteness under Seiberg-type bounds and
+      recover the expected Weyl-anomaly transformation under conformal changes
+      of background metric.
+    </p>
+    <p>
+      <b>Why it matters; limits and next questions.</b> Toda theory tests
+      whether probabilistic CFT can move beyond a scalar field and Virasoro
+      symmetry to higher-rank fields and \(W\)-algebras. The construction
+      provides the path integral, but exact structure constants and a full
+      higher-spin bootstrap remain much less complete than in Liouville
+      theory.
+    </p>
+    <h4 id="auto-13"><div class="left-tab">
+      Boundary Toda from the path integral 
+    </div><div class="right-tab">
+      <font style="font-size: 90.0%">[<a href="#bib-CercleHuguenin2024">7</a>]</font><span style="margin-left: 1em"></span>
+    </div></h4>
+    <p>
+      <b>Major findings.</b> Cercl&eacute; and Huguenin construct Toda
+      theories on compact hyperbolic Riemann surfaces with and without
+      boundary using GFF and GMC methods. Nontrivial outer automorphisms of
+      the Lie algebra lead to distinct boundary conditions, including Neumann-
+      and Cardy-type models, and make Cardy's doubling principle precise in
+      this probabilistic setting.
+    </p>
+    <p>
+      <b>Why it matters; limits and next questions.</b> This extends
+      constructive conformal probability simultaneously in geometry, rank, and
+      boundary structure. It is a definition-and-existence result rather than
+      a completed boundary bootstrap: identifying all boundary states,
+      structure constants, and sewing constraints requires further spectral
+      and representation-theoretic work.
+    </p>
+    <h4 id="auto-14"><div class="left-tab">
+      Boundary Toda Ward identities 
+    </div><div class="right-tab">
+      <font style="font-size: 90.0%">[<a href="#bib-CercleHuguenin2024Ward">6</a>]</font><span style="margin-left: 1em"></span>
+    </div></h4>
+    <p>
+      <b>Major findings.</b> For \(\mathfrak{sl}_3\) boundary Toda theory,
+      Cercl&eacute; and Huguenin rigorously define descendant fields and prove
+      local and global Ward identities for both the stress&ndash;energy tensor
+      and the higher-spin current. This establishes that the probabilistically
+      constructed boundary theory retains the expected \(W\)-symmetry.
+    </p>
+    <p>
+      <b>Why it matters; limits and next questions.</b> The result answers a
+      structural question that is absent in scalar Liouville theory: boundary
+      conditions can interact nontrivially with higher-spin symmetry. Part I
+      stops at Ward identities; singular vectors and BPZ-type differential
+      equations are separate achievements, and neither alone supplies closed
+      formulae for all boundary structure constants.
+    </p>
+    <h4 id="auto-15"><div class="left-tab">
+      Boundary Toda singular vectors and BPZ equations 
+    </div><div class="right-tab">
+      <font style="font-size: 90.0%">[<a href="#bib-CercleHuguenin2025BPZ">3</a>]</font><span style="margin-left: 1em"></span>
+    </div></h4>
+    <p>
+      <b>Major findings.</b> The second paper in the series computes singular
+      vectors in \(\mathfrak{sl}_3\) boundary Toda and turns them into higher
+      equations of motion for correlation functions. Under additional
+      assumptions, these identities become BPZ-type differential equations,
+      including equations not previously available in the physics literature.
+    </p>
+    <p>
+      <b>Why it matters; limits and next questions.</b> This is a concrete
+      step toward exact solvability and higher-spin bootstrap, but the
+      conditional wording is essential: the BPZ conclusions rely on extra
+      assumptions, and the paper does not yet derive the complete boundary
+      structure constants. The pair of papers shows how probabilistic
+      definitions can support genuinely new algebraic information rather than
+      only justify existing formulae.
+    </p>
+    <h3 id="auto-16">1.4<span style="margin-left: 1em"></span>Liouville quantum gravity as random metric
+    geometry<span style="margin-left: 1em"></span></h3>
+    <h4 id="auto-17"><div class="left-tab">
+      Existence and uniqueness of the subcritical LQG metric 
+    </div><div class="right-tab">
+      <font style="font-size: 90.0%">[<a href="#bib-GwynneMiller2021">11</a>]</font><span style="margin-left: 1em"></span>
+    </div></h4>
+    <p>
+      <b>Major findings.</b> Gwynne and Miller construct, for every \(\gamma
+      \in (0, 2)\), the unique LQG metric satisfying locality, Weyl scaling,
+      and coordinate-change axioms. They identify it as the unique scaling
+      limit of Liouville first-passage percolation and recover the previously
+      constructed \(\sqrt{8 / 3}\)-LQG metric as a special case.
+    </p>
+    <p>
+      <b>Why it matters; limits and next questions.</b> This turns the formal
+      tensor \(e^{\gamma h}  (dx^2 + dy^2)\) into an actual random distance
+      function, complementing the older GMC area measure. The conjectural
+      identification with graph-distance limits of general weighted planar
+      maps is not part of the theorem, and quantitative metric exponents
+      remain unknown for most \(\gamma\).
+    </p>
+    <h4 id="auto-18"><div class="left-tab">
+      Critical and supercritical LQG metrics 
+    </div><div class="right-tab">
+      <font style="font-size: 90.0%">[<a href="#bib-DingGwynne2024">5</a>]</font><span style="margin-left: 1em"></span>
+    </div></h4>
+    <p>
+      <b>Major findings.</b> Ding and Gwynne prove uniqueness of LQG metrics
+      for matter central charge \(\textbf{c}_{\text{M}} \in [1, 25)\),
+      covering the critical case and a supercritical regime. The metrics arise
+      from Liouville first-passage percolation and are uniquely characterised
+      by axioms, extending the subcritical metric theory to the full range
+      \(\textbf{c}_{\text{M}} < 25\).
+    </p>
+    <p>
+      <b>Why it matters; limits and next questions.</b> The supercritical
+      geometry is qualitatively different and should not be described as an
+      ordinary \(\gamma \in (0, 2)\) metric: the usual real coupling is
+      replaced by the central-charge parametrisation and singular points
+      appear. The result establishes existence and uniqueness, not a complete
+      description of topology, geodesics, dimensions, or planar-map limits in
+      that regime.
+    </p>
+    <h4 id="auto-19"><div class="left-tab">
+      Liouville CFT and the quantum zipper 
+    </div><div class="right-tab">
+      <font style="font-size: 90.0%">[<a href="#bib-Ang2023">10</a>]</font><span style="margin-left: 1em"></span>
+    </div></h4>
+    <p>
+      <b>Major findings.</b> Ang gives explicit LCFT descriptions of LQG
+      surfaces decorated by SLE at stopping times of the welding dynamics and
+      proves boundary BPZ equations for Liouville correlation functions. The
+      work links conformal welding, SLE martingales, and CFT identities within
+      one probabilistic construction.
+    </p>
+    <p>
+      <b>Why it matters; limits and next questions.</b> The paper is a bridge
+      between operator-style Liouville information and random-curve geometry,
+      not merely another welding theorem. Its statements concern specified
+      LQG/SLE surface types and stopping rules; extension to a complete
+      boundary LCFT and closure under all relevant welding operations requires
+      additional work.
+    </p>
+    <h4 id="auto-20"><div class="left-tab">
+      Critical LQG decorated by \(\text{CLE}_4\) 
+    </div><div class="right-tab">
+      <font style="font-size: 90.0%">[<a href="#bib-AngGwynne2023">9</a>]</font><span style="margin-left: 1em"></span>
+    </div></h4>
+    <p>
+      <b>Major findings.</b> Ang and Gwynne show that the regions cut out by
+      an independent \(\text{CLE}_4\) on a critical \(\gamma = 2\) LQG disk
+      are conditionally independent critical LQG disks given their quantum
+      boundary lengths. Those lengths are described by the jumps of a \(3 /
+      2\)-stable process.
+    </p>
+    <p>
+      <b>Why it matters; limits and next questions.</b> The theorem extends
+      the mating and decomposition picture to the critical endpoint using
+      limits from subcritical LQG. It provides input for supercritical
+      couplings, but it is a statement about a particular curve-decorated
+      disk; it does not by itself classify critical LQG metrics or prove
+      scaling limits for all critical planar-map models.
+    </p>
+    <h4 id="auto-21"><div class="left-tab">
+      Radial conformal welding in LQG 
+    </div><div class="right-tab">
+      <font style="font-size: 90.0%">[<a href="#bib-AngYu2024">8</a>]</font><span style="margin-left: 1em"></span>
+    </div></h4>
+    <p>
+      <b>Major findings.</b> Ang and Yu weld the two sides of a canonical
+      three-pointed LQG surface and identify the interface as a radial SLE
+      curve described by imaginary geometry. This adds a radial topology to
+      the set of LQG welding configurations whose interface law is rigorously
+      known.
+    </p>
+    <p>
+      <b>Why it matters; limits and next questions.</b> The result enlarges
+      the dictionary between quantum surfaces and SLE, with consequences for
+      random planar maps and Liouville solvability. It remains
+      geometry-specific: changing marked points, force points, boundary
+      weights, or topology can require a new welding theorem rather than a
+      direct parameter substitution.
+    </p>
+    <h4 id="auto-22"><div class="left-tab">
+      Simultaneous conformal covariance of the LQG metric 
+    </div><div class="right-tab">
+      <font style="font-size: 90.0%">[<a href="#bib-Devlin2026">1</a>]</font><span style="margin-left: 1em"></span>
+    </div></h4>
+    <p>
+      <b>Major findings.</b> Devlin proves that the coordinate-change formula
+      for the LQG distance holds almost surely for all conformal maps
+      simultaneously, matching the corresponding all-maps statement for LQG
+      area. The result makes precise the description of a quantum surface as
+      an equivalence class carrying both area and distance.
+    </p>
+    <p>
+      <b>Why it matters; limits and next questions.</b> The theorem closes a
+      subtle quantifier gap: validity for each deterministic conformal map
+      does not automatically give one event on which every map works. It
+      strengthens the intrinsic geometric formulation of LQG but does not
+      change the open problems on metric dimensions, universality from
+      discrete maps, or fine geodesic structure.
+    </p>
+    <p>
+      The preceding sections concern positive constructions: fields,
+      amplitudes, metrics, and decorated surfaces are built and identified. A
+      balanced map of probabilistic QFT must also record obstruction theorems,
+      which determine when a proposed interacting continuum limit becomes
+      Gaussian.
+    </p>
+    <h3 id="auto-23">1.5<span style="margin-left: 1em"></span>A continuum-limit constraint at the upper
+    critical dimension<span style="margin-left: 1em"></span></h3>
+    <h4 id="auto-24"><div class="left-tab">
+      Marginal triviality of four-dimensional Ising and \(\phi^4\) 
+    </div><div class="right-tab">
+      <font style="font-size: 90.0%">[<a href="#bib-AizenmanDuminilCopin2021">14</a>]</font><span style="margin-left: 1em"></span>
+    </div></h4>
+    <p>
+      <b>Major findings.</b> Aizenman and Duminil-Copin prove that scaling
+      limits of spin fluctuations for critical or near-critical
+      nearest-neighbour four-dimensional Ising-type models are Gaussian, with
+      an analogous result for lattice-regularised \(\lambda \phi^4\) fields as
+      volume diverges and lattice spacing vanishes. Random-current
+      representations and a logarithmically improved tree-diagram bound
+      quantify the failure of connected four-point functions to survive the
+      limit.
+    </p>
+    <p>
+      <b>Why it matters; limits and next questions.</b> This is a
+      probabilistic QFT result of a different kind: it proves a
+      non-construction statement for the simplest positive scalar interaction
+      at its upper critical dimension. Its hypotheses are ferromagnetic and
+      model-specific, so it does not establish triviality for every
+      four-dimensional QFT; it does sharply constrain what a stochastic or
+      constructive continuum \(\phi^4_4\) programme can produce.
+    </p>
+    <h2 id="auto-25">2<span style="margin-left: 1em"></span>What this map shows<span style="margin-left: 1em"></span></h2>
+    <p>
+      Probabilistic QFT now connects several kinds of theorem that should not
+      be conflated. Path-integral constructions establish fields and
+      correlations; bootstrap and Segal axioms identify algebraic and gluing
+      structures; LQG turns a log-correlated field into area, length, metric,
+      and welding geometry; and lattice-limit results can either identify a
+      continuum theory or prove that a proposed interaction disappears. The
+      productive questions lie in the interfaces between these layers, not in
+      treating any one construction as a complete definition of QFT.
+    </p>
+    <p>
+      For reconstruction and locality, see <a href="qft-euclidean-qft.html">QFT and Euclidean QFT</a>.
+      For equation-based constructions, continue with the <a href="stochastic-quantisation.html">stochastic-quantisation
+      foundations</a> and its <a href="stochastic-quantisation-literature.html">annotated recent literature</a>.
+    </p>
+    <p>
+      
+    </p>
+    <h2 id="auto-26">Bibliography<span style="margin-left: 1em"></span></h2>
+    <div class="compact-block" style="text-indent: 0em">
+      <font style="font-size: 84.0%"><dl>
+        <p>
+          <dt>
+            <strong>[1]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-Devlin2026"></a>C.&nbsp;Devlin VI. The coordinate change formula for
+              the Liouville quantum gravity metric holds for all conformal
+              maps simultaneously. 2026. <a href="https://doi.org/10.48550/arXiv.2603.04640">10.48550/arXiv.2603.04640</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[2]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-RhodesVargas2025"></a>R.&nbsp;Rhodes and V.&nbsp;Vargas. Two decades of
+              probabilistic approach to Liouville conformal field theory.
+              2025. Proceedings of the ICM 2026. <a href="https://doi.org/10.48550/arXiv.2509.21053">10.48550/arXiv.2509.21053</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[3]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-CercleHuguenin2025BPZ"></a>B.&nbsp;Cercl&eacute; and N.&nbsp;Huguenin.
+              Higher-spin symmetry in the \(\mathfrak{sl}_3\) boundary Toda
+              conformal field theory II: singular vectors and BPZ equations.
+              2025. <a href="https://doi.org/10.48550/arXiv.2503.20548">10.48550/arXiv.2503.20548</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[4]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-GuillarmouRhodesWu2024"></a>C.&nbsp;Guillarmou, R.&nbsp;Rhodes, and B.&nbsp;Wu.
+              Conformal bootstrap for surfaces with boundary in Liouville CFT.
+              part 1: Segal axioms. 2024. <a href="https://doi.org/10.48550/arXiv.2408.13133">10.48550/arXiv.2408.13133</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[5]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-DingGwynne2024"></a>J.&nbsp;Ding and E.&nbsp;Gwynne. Uniqueness of the
+              critical and supercritical Liouville quantum gravity metrics.
+              <i>Probability and Mathematical Physics</i>, 5(1):1&ndash;54,
+              2024. <a href="https://doi.org/10.2140/pmp.2024.5.1">10.2140/pmp.2024.5.1</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[6]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-CercleHuguenin2024Ward"></a>B.&nbsp;Cercl&eacute; and N.&nbsp;Huguenin.
+              Higher-spin symmetry in the \(\mathfrak{sl}_3\) boundary Toda
+              conformal field theory I: Ward identities. 2024. Revised 2025.
+              <a href="https://doi.org/10.48550/arXiv.2412.13874">10.48550/arXiv.2412.13874</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[7]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-CercleHuguenin2024"></a>B.&nbsp;Cercl&eacute; and N.&nbsp;Huguenin. Boundary
+              Toda conformal field theory from the path integral. 2024.
+              Revised 2025. <a href="https://doi.org/10.48550/arXiv.2402.02888">10.48550/arXiv.2402.02888</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[8]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-AngYu2024"></a>M.&nbsp;Ang and P.&nbsp;Yu. Radial conformal welding
+              in Liouville quantum gravity. 2024. Revised 2026. <a href="https://doi.org/10.48550/arXiv.2411.19810">10.48550/arXiv.2411.19810</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[9]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-AngGwynne2023"></a>M.&nbsp;Ang and E.&nbsp;Gwynne. Critical Liouville
+              quantum gravity and \(\text{CLE}_4\). 2023. Revised 2024; to
+              appear in Annales de l'Institut Henri Poincar&eacute;. <a href="https://doi.org/10.48550/arXiv.2308.11835">10.48550/arXiv.2308.11835</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[10]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-Ang2023"></a>M.&nbsp;Ang. Liouville conformal field theory and the
+              quantum zipper. 2023. To appear in the Annals of Probability;
+              revised 2024. <a href="https://doi.org/10.48550/arXiv.2301.13200">10.48550/arXiv.2301.13200</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[11]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-GwynneMiller2021"></a>E.&nbsp;Gwynne and J.&nbsp;Miller. Existence and
+              uniqueness of the Liouville quantum gravity metric for \(\gamma
+              \in (0, 2)\). <i>Inventiones Mathematicae</i>,
+              223:213&ndash;333, 2021. <a href="https://doi.org/10.1007/s00222-020-00991-6">10.1007/s00222-020-00991-6</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[12]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-GuillarmouKupiainenRhodesVargas2021"></a>C.&nbsp;Guillarmou, A.&nbsp;Kupiainen,
+              R.&nbsp;Rhodes, and V.&nbsp;Vargas. Segal's axioms and bootstrap
+              for Liouville theory. 2021. Revised 2025. <a href="https://doi.org/10.48550/arXiv.2112.14859">10.48550/arXiv.2112.14859</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[13]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-CercleRhodesVargas2021"></a>B.&nbsp;Cercl&eacute;, R.&nbsp;Rhodes, and
+              V.&nbsp;Vargas. Probabilistic construction of Toda conformal
+              field theories. 2021. Revised 2022. <a href="https://doi.org/10.48550/arXiv.2102.11219">10.48550/arXiv.2102.11219</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[14]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-AizenmanDuminilCopin2021"></a>M.&nbsp;Aizenman and H.&nbsp;Duminil-Copin. Marginal
+              triviality of the scaling limits of critical 4d Ising and
+              \(\phi^4_4\) models. <i>Annals of Mathematics</i>,
+              194(1):163&ndash;235, 2021. <a href="https://doi.org/10.4007/annals.2021.194.1.3">10.4007/annals.2021.194.1.3</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[15]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-KupiainenRhodesVargas2020"></a>A.&nbsp;Kupiainen, R.&nbsp;Rhodes, and
+              V.&nbsp;Vargas. Integrability of Liouville theory: proof of the
+              DOZZ formula. <i>Annals of Mathematics</i>, 191(1):81&ndash;166,
+              2020. <a href="https://doi.org/10.4007/annals.2020.191.1.2">10.4007/annals.2020.191.1.2</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[16]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-GuillarmouKupiainenRhodesVargas2020"></a>C.&nbsp;Guillarmou, A.&nbsp;Kupiainen,
+              R.&nbsp;Rhodes, and V.&nbsp;Vargas. Conformal bootstrap in
+              Liouville theory. 2020. <a href="https://doi.org/10.48550/arXiv.2005.11530">10.48550/arXiv.2005.11530</a>
+            </p>
+          </dd>
+        </p>
+      </dl></font>
+    </div>
+  </body>
+</html>

@@ -130,7 +130,7 @@
 
   <assign|notes-store|<macro|body|target|<hlink|<arg|body>|<merge|<notes-main-dir>|/../store/|<arg|target>>>>>
 
-  <assign|notes-header-name|stochfields\|pages>
+  <assign|notes-header-name|StochFields>
 
   <assign|notes-header-image|<image|/resources/texmacs-blog-transparent.png|20pt|||>>
 

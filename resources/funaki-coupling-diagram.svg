@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-labelledby="title description">
+  <title id="title">Separated regions in Funaki's stochastic-quantisation coupling</title>
+  <desc id="description">Two inner regions A1 and A2 lie inside larger regions B1 and B2, separated by distance d.</desc>
+  <defs>
+    <linearGradient id="left-fill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d7e7ef"/>
+      <stop offset="1" stop-color="#eef5f7"/>
+    </linearGradient>
+    <linearGradient id="right-fill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6d4c0"/>
+      <stop offset="1" stop-color="#fbefe6"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#20364f"/>
+    </marker>
+  </defs>
+
+  <path d="M82 75 C150 20 300 28 354 91 C401 146 376 265 307 311 C240 355 102 324 58 254 C20 194 31 117 82 75 Z"
+        fill="url(#left-fill)" stroke="#20364f" stroke-width="4"/>
+  <path d="M548 91 C607 31 759 20 826 75 C877 117 881 205 842 267 C798 336 657 354 592 307 C526 259 500 141 548 91 Z"
+        fill="url(#right-fill)" stroke="#20364f" stroke-width="4"/>
+
+  <path d="M112 139 C151 108 238 105 274 140 C306 171 289 238 246 260 C200 284 121 264 99 222 C82 189 87 159 112 139 Z"
+        fill="#8eb8ca" stroke="#20364f" stroke-width="3"/>
+  <path d="M626 143 C662 107 751 107 791 139 C818 161 816 205 795 235 C767 273 687 280 643 253 C606 230 595 174 626 143 Z"
+        fill="#e6a17b" stroke="#20364f" stroke-width="3"/>
+
+  <line x1="370" y1="181" x2="530" y2="181" stroke="#20364f" stroke-width="4"
+        marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="450" y="160" text-anchor="middle" font-family="serif" font-size="30" font-style="italic" fill="#20364f">d</text>
+
+  <g font-family="serif" font-size="30" fill="#20364f">
+    <text x="89" y="79">B<tspan baseline-shift="sub" font-size="20">1</tspan></text>
+    <text x="174" y="198">A<tspan baseline-shift="sub" font-size="20">1</tspan></text>
+    <text x="789" y="79">B<tspan baseline-shift="sub" font-size="20">2</tspan></text>
+    <text x="704" y="200">A<tspan baseline-shift="sub" font-size="20">2</tspan></text>
+  </g>
+</svg>

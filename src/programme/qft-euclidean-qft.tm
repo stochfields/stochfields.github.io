@@ -1,6 +1,6 @@
 <TeXmacs|2.1.4>
 
-<style|<tuple|notes|html-font-size|stochfields>>
+<style|<tuple|notes|html-font-size|notes-meta>>
 
 <\body>
   <notes-header>
@@ -29,7 +29,7 @@
   This gives a powerful definition-shaped framework for positive bosonic
   theories, but not a universal definition of QFT.>
 
-  <html-div-class|sf-slide-figure|<image|../resources/qft-eqft/wick-os-bridge.svg|48em|||><html-div-class|sf-slide-caption|Two
+  <html-div-class|sf-slide-figure|<image|../../resources/qft-eqft/wick-os-bridge.svg|48em|||><html-div-class|sf-slide-caption|Two
   descriptions of one theory. Analytic continuation sends suitable Lorentzian
   vacuum correlations to Euclidean Schwinger functions; Osterwalder--Schrader
   reconstruction returns a Hilbert-space theory when the Euclidean data
@@ -90,7 +90,7 @@
   contraction semigroup <math|e<rsup|-\<tau\>H>>, hence a non-negative
   Hamiltonian <math|H>. The constant observable gives the vacuum.
 
-  <html-div-class|sf-slide-figure|<image|../resources/qft-eqft/os-positivity.svg|48em|||><html-div-class|sf-slide-caption|Reflection
+  <html-div-class|sf-slide-figure|<image|../../resources/qft-eqft/os-positivity.svg|48em|||><html-div-class|sf-slide-caption|Reflection
   turns a positive-time observable into its mirror partner. Positivity of the
   resulting pairing is exactly what allows Euclidean expectations to become
   quantum inner products.>>
@@ -158,7 +158,7 @@
   the common boundary field. These are the continuum analogues of the
   Dobrushin--Lanford--Ruelle consistency equations for Gibbs fields.
 
-  <html-div-class|sf-slide-figure|<image|../resources/qft-eqft/markov-specification.svg|48em|||><html-div-class|sf-slide-caption|A
+  <html-div-class|sf-slide-figure|<image|../../resources/qft-eqft/markov-specification.svg|48em|||><html-div-class|sf-slide-caption|A
   Markov field is not merely a measure with a locality slogan. It is a
   compatible system of conditional laws for all regions. Restriction,
   resampling, and gluing have to agree.>>
@@ -205,7 +205,7 @@
   property for the massive free field on a compact manifold and using it for
   reflection positivity and, in two dimensions, sewing <cite|Dimock2004>.
 
-  <html-div-class|sf-slide-figure|<image|../resources/qft-eqft/markov-segal-gluing.svg|48em|||><html-div-class|sf-slide-caption|The
+  <html-div-class|sf-slide-figure|<image|../../resources/qft-eqft/markov-segal-gluing.svg|48em|||><html-div-class|sf-slide-caption|The
   same cut has two readings. In probability, the boundary screens inside from
   outside. In Segal's geometric language, the boundary carries a state space
   and integration over boundary data composes amplitudes.>>

@@ -22,28 +22,13 @@
   stochastic quantisation map from the 2024 programme slides, retained as
   vector artwork.>>
 
-  <html-div-class|sf-grid|<html-div-class|sf-card|<with|font-series|bold|The
-  programme><new-line>Objectives, six connected research strands, methods,
-  risks, and a practical agenda.<new-line><notes-link|Explore the
-  programme|programme.tm>><html-div-class|sf-card|<with|font-series|bold|QFT
-  and Euclidean QFT><new-line>Osterwalder--Schrader positivity, Nelson's Markov
-  fields, and Segal's sewing view of locality.<new-line><notes-link|Follow the
-  reconstruction|qft-euclidean-qft.tm>><html-div-class|sf-card|<with|font-series|bold|Stochastic
-  quantisation><new-line>A conceptual guide and annotated review of
-  forty-four recent works, organised as foundations and a separately
-  signposted literature map.<new-line><notes-link|Read the
-  foundations|stochastic-quantisation.tm> \<cdot\>
-  <notes-link|Browse recent work|stochastic-quantisation-literature.tm>><html-div-class|sf-card|<with|font-series|bold|Wilson--Ito
-  diffusions><new-line>Observables as martingales in resolution and
-  renormalisation as stochastic compensation.<new-line><notes-link|Discover
-  the approach|wilson-ito.tm>><html-div-class|sf-card|<with|font-series|bold|Probabilistic
-  QFT><new-line>Liouville CFT, Toda theory, random geometry, conformal welding,
-  and model-specific four-dimensional triviality results.<new-line><notes-link|See the wider
-  field|probabilistic-qft.tm>><html-div-class|sf-card|<with|font-series|bold|People
-  and collaborations><new-line>Researchers and the wider StochFields
-  network.<new-line><notes-link|Meet the network|people.tm>><html-div-class|sf-card|<with|font-series|bold|Bibliography><new-line>The
-  complete source base of more than two hundred records for the programme and its literature
-  reviews.<new-line><notes-link|Browse references|bibliography.tm>>>
+  <html-div-class|sf-grid|<html-div-class|sf-card|<with|font-series|bold|Programme
+  and research topics><new-line>The programme overview, six connected research
+  strands, and gateways to the thematic reviews and bibliography.<new-line><notes-link|Explore
+  the programme and topics|programme/programme.tm>><html-div-class|sf-card|<with|font-series|bold|People
+  and collaborations><new-line>Current project researchers, core
+  collaborators, and links to their public profiles.<new-line><notes-link|Meet
+  the network|people/people.tm>>>
 
   <section*|From measures to pathwise fields>
 
@@ -110,10 +95,8 @@
   renormalisation, gauge theory, and noncommutative probability. The people
   page maintains the precise, dated roster and links to public profiles.
 
-  <notes-link|People and collaborations|people.tm> \<cdot\>
-  <hlink|Stochastic-quantisation foundations|stochastic-quantisation.tm#sq-foundations>
-  \<cdot\> <notes-link|Annotated stochastic-quantisation literature|stochastic-quantisation-literature.tm>
-  \<cdot\> <notes-link|Annotated probabilistic-QFT review|probabilistic-qft.tm>
+  <notes-link|Programme and research topics|programme/programme.tm> \<cdot\>
+  <notes-link|People and collaborations|people/people.tm>
 
   \;
 

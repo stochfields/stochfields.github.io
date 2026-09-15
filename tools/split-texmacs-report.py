@@ -193,13 +193,36 @@ COMMON_PREAMBLE = r"""  <\hide-preamble>
   </hide-preamble>"""
 
 
+PROGRAMME_GATEWAY = r"""<section*|Research topics>
+
+This page is the programme hub. It gives the common scientific framework
+below and leads to the more detailed topic pages.
+
+<html-div-class|sf-grid|<html-div-class|sf-card|<with|font-series|bold|QFT
+and Euclidean QFT><new-line>Wick rotation, Osterwalder--Schrader positivity,
+Markov fields, and Segal's sewing viewpoint.<new-line><notes-link|Read the
+QFT/EQFT overview|qft-euclidean-qft.tm>><html-div-class|sf-card|<with|font-series|bold|Stochastic
+quantisation><new-line>Foundations, constructions, analytic methods, and an
+annotated survey of recent developments.<new-line><notes-link|Read the
+foundations|stochastic-quantisation.tm> \<cdot\> <notes-link|Browse the
+literature review|stochastic-quantisation-literature.tm>><html-div-class|sf-card|<with|font-series|bold|Wilson--Ito
+diffusions><new-line>Observables as martingales in resolution and
+renormalisation as stochastic compensation.<new-line><notes-link|Discover
+the approach|wilson-ito.tm>><html-div-class|sf-card|<with|font-series|bold|Probabilistic
+QFT><new-line>Liouville and Toda conformal field theory, random geometry,
+welding, and continuum-limit results.<new-line><notes-link|See the wider
+field|probabilistic-qft.tm>><html-div-class|sf-card|<with|font-series|bold|Bibliography><new-line>The
+shared source base supporting the programme and all thematic
+reviews.<new-line><notes-link|Browse references|bibliography.tm>>>"""
+
+
 PROGRAMME_ILLUSTRATION = r"""<section*|Programme at a glance>
 
-<html-div-class|sf-slide-gallery|<html-div-class|sf-slide-figure|<image|../resources/stochfields-research-landscape.svg|42em|||><html-div-class|sf-slide-caption|The
+<html-div-class|sf-slide-gallery|<html-div-class|sf-slide-figure|<image|../../resources/stochfields-research-landscape.svg|42em|||><html-div-class|sf-slide-caption|The
 research landscape around stochastic analysis of Euclidean quantum
-fields.>><html-div-class|sf-slide-figure|<image|../resources/stochfields-ito-map.svg|42em|||><html-div-class|sf-slide-caption|It""" + chr(0xF4) + r"""'s
+fields.>><html-div-class|sf-slide-figure|<image|../../resources/stochfields-ito-map.svg|42em|||><html-div-class|sf-slide-caption|It""" + chr(0xF4) + r"""'s
 stochastic-analysis paradigm: a universal source of noise mapped to a
-diffusion process.>><html-div-class|sf-slide-figure|<image|../resources/stochfields-programme-timeline.svg|42em|||><html-div-class|sf-slide-caption|The
+diffusion process.>><html-div-class|sf-slide-figure|<image|../../resources/stochfields-programme-timeline.svg|42em|||><html-div-class|sf-slide-caption|The
 programme strands and their original five-year research timeline.>>>"""
 
 
@@ -374,7 +397,7 @@ def page(
     bib = "\n\n" + bibliography() if with_bibliography else ""
     return f"""<TeXmacs|2.1.4>
 
-<style|<tuple|notes|stochfields>>
+<style|<tuple|notes|notes-meta>>
 
 <\\body>
 {COMMON_PREAMBLE}
@@ -413,7 +436,10 @@ def main() -> None:
     imported = Path(sys.argv[1])
     destination = Path(sys.argv[2])
     report = imported.read_bytes().decode("latin-1")
-    destination.mkdir(parents=True, exist_ok=True)
+    programme_destination = destination / "programme"
+    people_destination = destination / "people"
+    programme_destination.mkdir(parents=True, exist_ok=True)
+    people_destination.mkdir(parents=True, exist_ok=True)
 
     orientation_source = between(
         report,
@@ -423,7 +449,7 @@ def main() -> None:
     review_method = orientation_source[orientation_source.index(
         "The stochastic-quantisation review uses"
     ):]
-    orientation = "<section|Programme orientation>\n\n" + review_method
+    orientation = "<section|Review scope and method>\n\n" + review_method
     programme = between(
         report,
         "<section|The StochFields programme>",
@@ -451,6 +477,7 @@ def main() -> None:
         "<section*|Source and currency note>",
     )
     programme_content = clean("\n\n".join((
+        PROGRAMME_GATEWAY,
         orientation,
         PROGRAMME_ILLUSTRATION,
         programme,
@@ -458,17 +485,17 @@ def main() -> None:
         PUBLIC_SCOPE_NOTE,
     )))
     write(
-        destination / "programme.tm",
+        programme_destination / "programme.tm",
         page(
             "The StochFields programme",
-            "Objectives, research strands, shared methodology, risks, and the practical research agenda.",
+            "A general introduction to the programme, its research strands, and the thematic reviews that develop each topic.",
             programme_content,
             with_bibliography=True,
         ),
     )
 
     write(
-        destination / "stochastic-quantisation.tm",
+        programme_destination / "stochastic-quantisation.tm",
         page(
             "Stochastic quantisation",
             "A two-part review of stochastic quantisation. This page develops the foundations, constructions, and analytic techniques; a companion page gives an annotated review of forty-four recent works.",
@@ -478,7 +505,7 @@ def main() -> None:
     )
 
     write(
-        destination / "stochastic-quantisation-literature.tm",
+        programme_destination / "stochastic-quantisation-literature.tm",
         page(
             "Annotated review of recent stochastic quantisation",
             "A structured review of forty-four works from 2016 to September 2026 across scalar, elliptic, gauge, fermionic, hyperbolic, large-N, complex-Langevin, and computational directions.",
@@ -488,7 +515,7 @@ def main() -> None:
     )
 
     write(
-        destination / "probabilistic-qft.tm",
+        programme_destination / "probabilistic-qft.tm",
         page(
             "Probabilistic QFT",
             "A selective map beyond stochastic quantisation: Liouville CFT, Toda theory, Liouville quantum gravity, conformal welding, and four-dimensional triviality.",
@@ -498,7 +525,7 @@ def main() -> None:
     )
 
     write(
-        destination / "people.tm",
+        people_destination / "people.tm",
         page(
             "People and collaborations",
             "Current StochFields researchers, together with the wider collaboration network.",
@@ -507,7 +534,7 @@ def main() -> None:
     )
 
     write(
-        destination / "bibliography.tm",
+        programme_destination / "bibliography.tm",
         page(
             "Bibliography",
             "Primary papers, books, preprints, and foundational references supporting the programme introduction and literature reviews.",

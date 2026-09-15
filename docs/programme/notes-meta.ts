@@ -1,0 +1,25 @@
+<TeXmacs|2.1.4>
+
+<style|source>
+
+<\body>
+  <use-package|html-font-size>
+
+  <assign|full-screen-mode|false>
+
+  <assign|I|I>
+
+  <assign|html-title|StochFields>
+
+  <assign|notes-header-name|StochFields>
+
+  <assign|notes-main-dir|..>
+
+  <assign|notes-meta-name|programme>
+
+  <assign|notes-header-links|<macro|[<hlink|home|<merge|<notes-main-dir>|/main.tm>>]
+  [<hlink|programme|./programme.tm>]>>
+</body>
+
+<initial|<\collection>
+</collection>>

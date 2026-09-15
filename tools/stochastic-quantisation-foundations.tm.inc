@@ -1618,7 +1618,10 @@ equations.
   SPDE as a function of the noise. Next, consider the geometrical situation
   depicted in the following diagram.
 
-  <html-div-class|sf-slide-figure|<image|../resources/funaki-coupling-diagram.svg|42em|||><html-div-class|sf-slide-caption|Funaki coupling: the regions <math|A<rsub|1>> and <math|A<rsub|2>> lie inside <math|B<rsub|1>> and <math|B<rsub|2>>, separated by a distance <math|d>.>>
+  <html-div-class|sf-slide-figure|<image|../../resources/funaki-coupling-diagram.svg|42em|||><html-div-class|sf-slide-caption|Funaki
+  coupling: the regions <math|A<rsub|1>> and <math|A<rsub|2>> lie inside
+  <math|B<rsub|1>> and <math|B<rsub|2>>, separated by a distance
+  <math|d>.>>
 
   Consider three white noises <math|\<xi\>,\<xi\><rsub|1>,\<xi\><rsub|2>>
   such that <math|\<xi\>=\<xi\><rsub|i>> in the region <math|B<rsub|i>>,

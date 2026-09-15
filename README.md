@@ -3,6 +3,24 @@
 The site is authored in GNU TeXmacs and published as static HTML.  Native
 sources live in `src/`; generated pages live in `docs/`.
 
+The source tree is also the navigation hierarchy:
+
+```text
+src/
+├── main.tm
+├── programme/
+│   ├── notes-meta.ts
+│   ├── programme.tm
+│   └── thematic reviews and bibliography
+└── people/
+    ├── notes-meta.ts
+    └── people.tm
+```
+
+TeXmacs mirrors these folders under `docs/`. Each branch loads its local
+`notes-meta.ts` package, which supplies `notes-main-dir` and the branch-level
+header links.
+
 ## Build
 
 Install TeXmacs, then run:
@@ -15,8 +33,8 @@ Install TeXmacs, then run:
 of the usual macOS locations, set `TEXMACS_BIN` to its executable.
 
 The bibliography follows TeXmacs' BibTeX model: pages use native `<cite>` and
-`<nocite>` tags, the database is `src/stochfields-review.bib`, and references
-are rendered with the native `tm-publist` style.  Preprints use standard
+`<nocite>` tags, the database is `src/programme/stochfields-review.bib`, and
+references are rendered with the native `tm-publist` style.  Preprints use standard
 BibTeX `@misc` records rather than BibLaTeX-only `@online` records, so TeXmacs
 can compile all entries and add stable DOI or arXiv links.
 
@@ -46,7 +64,7 @@ For small exact substitutions in a complete native `.tm` document, use the
 repository's Cork-preserving patcher:
 
 ```sh
-python3 tools/patch_texmacs.py src/document.tm \
+python3 tools/patch_texmacs.py src/programme/document.tm \
   --replace 'old text' 'new text' --dry-run
 ```
 

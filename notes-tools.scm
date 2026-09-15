@@ -37,6 +37,16 @@
 (define src-dir (url->string (url-expand "$NOTES/src")))
 (define dest-dir (url->string (url-expand "$NOTES/docs")))
 
+;; Match TeXmacs documents recursively.  The source directory is also the
+;; site hierarchy, so root-only wildcards would omit branch pages from the
+;; article index, Atom feed, and bibliography compilation pass.
+(define (notes-texmacs-files dir)
+  (url->list
+    (url-expand
+      (url-complete
+        (url-append (url-append dir (url-any)) (url-wildcard "*.tm"))
+        "fr"))))
+
 ;; git does not preserve modification time for files so we need to retrieve it from the 
 ;; commit log. Note we need the "author time", not the "commit time" (in git parlance)
 ;; However there is a problem: if the file is not yet commited we get a wrong answer.
@@ -73,8 +83,7 @@
           (not (or (equal? fname "main.tm") 
                    (equal? fname "list-articles.tm")
                    (equal? fname "template.tm")))))
-    (url->list (url-expand 
-            (url-complete (url-append dir (url-wildcard "*.tm")) "fr"))))))
+    (notes-texmacs-files dir))))
 
 (define (make-article-list-entry mdate cdate file title abs)
     `(notes-entry ,file 
@@ -213,8 +222,7 @@
   (set-preference "database tool" "on")
   (for-each
     (lambda (furl) (notes-compile-bibliography (url->system furl)))
-    (url->list (url-expand
-      (url-complete (url-append src-dir (url-wildcard "*.tm")) "fr")))))
+    (notes-texmacs-files src-dir)))
 
 (define (notes-run update?)
     ;; Keep mathematical content textual and accessible in HTML.  TeXmacs'

@@ -12,7 +12,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SRC = ROOT / "src"
+PROGRAMME = ROOT / "src" / "programme"
 TOOLS = ROOT / "tools"
 
 
@@ -34,12 +34,12 @@ def extract(path: Path, start_marker: bytes, end_marker: bytes) -> bytes:
 
 def main() -> None:
     foundations = extract(
-        SRC / "stochastic-quantisation.tm",
+        PROGRAMME / "stochastic-quantisation.tm",
         b"  <section|Part I: Foundations, constructions, and techniques>",
         b"  <new-page>",
     )
     literature = extract(
-        SRC / "stochastic-quantisation-literature.tm",
+        PROGRAMME / "stochastic-quantisation-literature.tm",
         b"  <section|Part II: Annotated review of recent work>",
         b"  <new-page>",
     )

@@ -1,6 +1,6 @@
 <TeXmacs|2.1.4>
 
-<style|<tuple|notes|html-font-size|stochfields>>
+<style|<tuple|notes|html-font-size|notes-meta>>
 
 <\body>
   <\hide-preamble>
@@ -27,7 +27,7 @@
   and Euclidean QFT|qft-euclidean-qft.tm> and <notes-link|stochastic
   quantisation|stochastic-quantisation.tm>.>
 
-  <html-div-class|sf-wide-banner|<image|../resources/wilson-ito/resolution-observers.png|48em|||><html-div-class|sf-slide-caption|A
+  <html-div-class|sf-wide-banner|<image|../../resources/wilson-ito/resolution-observers.png|48em|||><html-div-class|sf-slide-caption|A
   field theory is not only its terminal random field: it also carries a flow
   of local information across resolutions.>>
 
@@ -68,7 +68,7 @@
   Euclidean field is naturally organised by local information
   <math|\<cal-F\><around|(|U|)>> attached to regions <math|U>.
 
-  <html-div-class|sf-slide-figure|<image|../resources/wilson-ito/markov-process-field.png|46em|||><html-div-class|sf-slide-caption|A
+  <html-div-class|sf-slide-figure|<image|../../resources/wilson-ito/markov-process-field.png|46em|||><html-div-class|sf-slide-caption|A
   time slice for a Markov process and a boundary for a Markov field play the
   same screening role.>>
 
@@ -263,7 +263,7 @@
   rather than one. In this precise sense the renormalised observable takes
   values in a scale-dependent target circle.
 
-  <html-div-class|sf-slide-figure|<image|../resources/wilson-ito/locality-markov-ope.png|46em|||><html-div-class|sf-slide-caption|Locality
+  <html-div-class|sf-slide-figure|<image|../../resources/wilson-ito/locality-markov-ope.png|46em|||><html-div-class|sf-slide-caption|Locality
   places observables in a region; spatial Markov screening isolates the
   boundary state; shrinking the region leads naturally toward an
   operator-product expansion.>>
@@ -313,7 +313,7 @@
   form <math|\<mathd\><wide|\<varphi\>|^><rsub|t>=<wide|A|^><rsub|t><wide|f|^><rsub|t>\<mathd\>t
   +<wide|A|^><rsub|t><rsup|1/2><wide|\<sigma\>|^><rsub|t>\<mathd\>B<rsub|t>>.
 
-  <html-div-class|sf-slide-figure|<image|../resources/wilson-ito/drift-innovation.png|46em|||><html-div-class|sf-slide-caption|The
+  <html-div-class|sf-slide-figure|<image|../../resources/wilson-ito/drift-innovation.png|46em|||><html-div-class|sf-slide-caption|The
   predictable drift reaches the centre of the conditional cloud; the
   martingale innovation is the centred fluctuation around it.>>
 
@@ -365,7 +365,7 @@
   connects the WIDE language with rigorous variational constructions of
   Euclidean fields <cite|BarashkovGubinelli2020|BarashkovGubinelli2021>.
 
-  <html-div-class|sf-slide-figure|<image|../resources/wilson-ito/forward-backward-flow.png|47em|||><html-div-class|sf-slide-caption|Forward:
+  <html-div-class|sf-slide-figure|<image|../../resources/wilson-ito/forward-backward-flow.png|47em|||><html-div-class|sf-slide-caption|Forward:
   reveal finer modes. Backward: propagate the terminal interaction into an
   effective force at every intermediate scale.>>
 
@@ -496,9 +496,9 @@
   alongside rigorous gauge-field constructions obtained by stochastic
   quantisation <cite|ChandraChevyrevHairerShen2024>.
 
-  <html-div-class|sf-figure-pair|<html-div-class|sf-slide-figure|<image|../resources/wilson-ito/gauge-parallel-transport.png|36em|||><html-div-class|sf-slide-caption|Gauge
+  <html-div-class|sf-figure-pair|<html-div-class|sf-slide-figure|<image|../../resources/wilson-ito/gauge-parallel-transport.png|36em|||><html-div-class|sf-slide-caption|Gauge
   covariance: transport along the orbit separates physical directions from a
-  choice of representative.>><html-div-class|sf-slide-figure|<image|../resources/wilson-ito/sigma-tangent-space.png|36em|||><html-div-class|sf-slide-caption|Sigma-model
+  choice of representative.>><html-div-class|sf-slide-figure|<image|../../resources/wilson-ito/sigma-tangent-space.png|36em|||><html-div-class|sf-slide-caption|Sigma-model
   geometry: local forces are transported and averaged in the tangent space of
   the current field.>>>
 

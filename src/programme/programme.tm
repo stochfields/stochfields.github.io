@@ -1,6 +1,6 @@
 <TeXmacs|2.1.4>
 
-<style|<tuple|notes|stochfields>>
+<style|<tuple|notes|notes-meta>>
 
 <\body>
   <\hide-preamble>
@@ -24,10 +24,33 @@
 
   <chapter*|The StochFields programme>
 
-  <notes-abstract|Objectives, research strands, shared methodology, risks,
-  and the practical research agenda.>
+  <notes-abstract|A general introduction to the programme, its research
+  strands, and the thematic reviews that develop each topic.>
 
-  <section|Programme orientation>
+  <section*|Research topics>
+
+  This page is the programme hub. It gives the common scientific framework
+  below and leads to the more detailed topic pages.
+
+  <html-div-class|sf-grid|<html-div-class|sf-card|<with|font-series|bold|QFT
+  and Euclidean QFT><new-line>Wick rotation, Osterwalder--Schrader
+  positivity, Markov fields, and Segal's sewing
+  viewpoint.<new-line><notes-link|Read the QFT/EQFT
+  overview|qft-euclidean-qft.tm>><html-div-class|sf-card|<with|font-series|bold|Stochastic
+  quantisation><new-line>Foundations, constructions, analytic methods, and an
+  annotated survey of recent developments.<new-line><notes-link|Read the
+  foundations|stochastic-quantisation.tm> \<cdot\> <notes-link|Browse the
+  literature review|stochastic-quantisation-literature.tm>><html-div-class|sf-card|<with|font-series|bold|Wilson--Ito
+  diffusions><new-line>Observables as martingales in resolution and
+  renormalisation as stochastic compensation.<new-line><notes-link|Discover
+  the approach|wilson-ito.tm>><html-div-class|sf-card|<with|font-series|bold|Probabilistic
+  QFT><new-line>Liouville and Toda conformal field theory, random geometry,
+  welding, and continuum-limit results.<new-line><notes-link|See the wider
+  field|probabilistic-qft.tm>><html-div-class|sf-card|<with|font-series|bold|Bibliography><new-line>The
+  shared source base supporting the programme and all thematic
+  reviews.<new-line><notes-link|Browse references|bibliography.tm>>>
+
+  <section|Review scope and method>
 
   The stochastic-quantisation review uses a reproducible inclusion rule. It
   covers work from 2016 to 14 September 2026 that does at least one of the
@@ -54,11 +77,11 @@
 
   <section*|Programme at a glance>
 
-  <html-div-class|sf-slide-gallery|<html-div-class|sf-slide-figure|<image|../resources/stochfields-research-landscape.svg|42em|||><html-div-class|sf-slide-caption|The
+  <html-div-class|sf-slide-gallery|<html-div-class|sf-slide-figure|<image|../../resources/stochfields-research-landscape.svg|42em|||><html-div-class|sf-slide-caption|The
   research landscape around stochastic analysis of Euclidean quantum
-  fields.>><html-div-class|sf-slide-figure|<image|../resources/stochfields-ito-map.svg|42em|||><html-div-class|sf-slide-caption|Itô's
+  fields.>><html-div-class|sf-slide-figure|<image|../../resources/stochfields-ito-map.svg|42em|||><html-div-class|sf-slide-caption|Itô's
   stochastic-analysis paradigm: a universal source of noise mapped to a
-  diffusion process.>><html-div-class|sf-slide-figure|<image|../resources/stochfields-programme-timeline.svg|42em|||><html-div-class|sf-slide-caption|The
+  diffusion process.>><html-div-class|sf-slide-figure|<image|../../resources/stochfields-programme-timeline.svg|42em|||><html-div-class|sf-slide-caption|The
   programme strands and their original five-year research timeline.>>>
 
   <section|The StochFields programme>

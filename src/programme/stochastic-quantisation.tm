@@ -1,6 +1,6 @@
 <TeXmacs|2.1.4>
 
-<style|<tuple|notes|stochfields>>
+<style|<tuple|notes|notes-meta>>
 
 <\body>
   <\hide-preamble>
@@ -1665,7 +1665,7 @@
     SPDE as a function of the noise. Next, consider the geometrical situation
     depicted in the following diagram.
 
-    <html-div-class|sf-slide-figure|<image|../resources/funaki-coupling-diagram.svg|42em|||><html-div-class|sf-slide-caption|Funaki
+    <html-div-class|sf-slide-figure|<image|../../resources/funaki-coupling-diagram.svg|42em|||><html-div-class|sf-slide-caption|Funaki
     coupling: the regions <math|A<rsub|1>> and <math|A<rsub|2>> lie inside
     <math|B<rsub|1>> and <math|B<rsub|2>>, separated by a distance
     <math|d>.>>

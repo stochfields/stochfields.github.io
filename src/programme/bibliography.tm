@@ -1,6 +1,6 @@
 <TeXmacs|2.1.4>
 
-<style|<tuple|notes|stochfields>>
+<style|<tuple|notes|notes-meta>>
 
 <\body>
   <\hide-preamble>

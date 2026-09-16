@@ -584,153 +584,157 @@
     observables and Wilson--Itô diffusions. <newblock>Manuscript, 24 April
     2026, 2026.<newblock> <newblock>
 
-    <bibitem*|7><bib-year-section|2025><label|bib-MandlEtAl2025>M.<nbsp>Mandl,
+    <bibitem*|7><bib-year-section|2025><label|bib-OhOkamotoTolomeo2021>T.<nbsp>Oh,
+    M.<nbsp>Okamoto<localize|, and >L.<nbsp>Tolomeo.
+    <newblock><with|font-shape|italic|Stochastic Quantization of the
+    <math|\<Phi\><rsup|3><rsub|3>>-Model>,
+    <localize|volume><nbsp>16<localize| of ><with|font-shape|italic|Memoirs
+    of the European Mathematical Society>. <newblock>EMS Press,
+    2025.<newblock> <newblock><hlink|10.4171/MEMS/16|https://doi.org/10.4171/MEMS/16>
+
+    <bibitem*|8><label|bib-MandlEtAl2025>M.<nbsp>Mandl,
     E.<nbsp>Seiler<localize|, and >D.<nbsp>Sexty. <newblock>Necessary and
     sufficient conditions for correctness of complex langevin.
     <newblock><with|font-shape|italic|Journal of Physics A: Mathematical and
     Theoretical>, 58:495202, 2025.<newblock>
     <newblock><hlink|10.1088/1751-8121/ae2245|https://doi.org/10.1088/1751-8121/ae2245>
 
-    <bibitem*|8><label|bib-KusuokaNagoji2025>S.<nbsp>Kusuoka<localize| and
+    <bibitem*|9><label|bib-KusuokaNagoji2025>S.<nbsp>Kusuoka<localize| and
     >H.<nbsp>Nagoji. <newblock>Stochastic quantization of the weighted
     exponential QFT. <newblock>2025.<newblock>
     <newblock><hlink|10.48550/arXiv.2512.18927|https://doi.org/10.48550/arXiv.2512.18927>
 
-    <bibitem*|9><label|bib-DeVecchiFrestaGubinelli2025>F.<nbsp>C.<nbsp>De
+    <bibitem*|10><label|bib-DeVecchiFrestaGubinelli2025>F.<nbsp>C.<nbsp>De
     Vecchi, L.<nbsp>Fresta<localize|, and >M.<nbsp>Gubinelli. <newblock>A
     stochastic analysis of subcritical Euclidean fermionic field theories.
     <newblock><with|font-shape|italic|The Annals of Probability>, 53,
     2025.<newblock> <newblock><hlink|10.48550/arXiv.2210.15047|https://doi.org/10.48550/arXiv.2210.15047>
 
-    <bibitem*|10><label|bib-DeVecchiFrestaGordinaGubinelli2025>F.<nbsp>C.<nbsp>De
+    <bibitem*|11><label|bib-DeVecchiFrestaGordinaGubinelli2025>F.<nbsp>C.<nbsp>De
     Vecchi, L.<nbsp>Fresta, M.<nbsp>Gordina<localize|, and
     >M.<nbsp>Gubinelli. <newblock>Non-commutative <math|L<rsup|p>> spaces and
     grassmann stochastic analysis. <newblock><with|font-shape|italic|Probability
     Theory and Related Fields>, 2025.<newblock>
     <newblock><hlink|10.48550/arXiv.2305.08497|https://doi.org/10.48550/arXiv.2305.08497>
 
-    <bibitem*|11><label|bib-ChevyrevGubinelli2025>I.<nbsp>Chevyrev<localize|
+    <bibitem*|12><label|bib-ChevyrevGubinelli2025>I.<nbsp>Chevyrev<localize|
     and >M.<nbsp>Gubinelli. <newblock>The large field problem in coercive
     singular PDEs. <newblock>2025.<newblock>
     <newblock><hlink|10.48550/arXiv.2510.20716|https://doi.org/10.48550/arXiv.2510.20716>
 
-    <bibitem*|12><label|bib-ChandraHairerPeev2025>A.<nbsp>Chandra,
+    <bibitem*|13><label|bib-ChandraHairerPeev2025>A.<nbsp>Chandra,
     M.<nbsp>Hairer<localize|, and >M.<nbsp>Peev. <newblock>Noncommutative
     regularity structures. <newblock>2025.<newblock>
     <newblock><hlink|10.48550/arXiv.2509.07948|https://doi.org/10.48550/arXiv.2509.07948>
 
-    <bibitem*|13><bib-year-section|2024><label|bib-WangAartsZhou2024>L.<nbsp>Wang,
+    <bibitem*|14><bib-year-section|2024><label|bib-WangAartsZhou2024>L.<nbsp>Wang,
     G.<nbsp>Aarts<localize|, and >K.<nbsp>Zhou. <newblock>Diffusion models as
     stochastic quantization in lattice field theory.
     <newblock><with|font-shape|italic|Journal of High Energy Physics>,
     2024(5):60, 2024.<newblock> <newblock><hlink|10.1007/JHEP05(2024)060|https://doi.org/10.1007/JHEP05(2024)060>
 
-    <bibitem*|14><label|bib-SeilerSextyStamatescu2024>E.<nbsp>Seiler,
+    <bibitem*|15><label|bib-SeilerSextyStamatescu2024>E.<nbsp>Seiler,
     D.<nbsp>Sexty<localize|, and >I.-O.<nbsp>Stamatescu. <newblock>Complex
     langevin: correctness criteria, boundary terms, and spectrum.
     <newblock><with|font-shape|italic|Physical Review D>, 109:14509,
     2024.<newblock> <newblock><hlink|10.1103/PhysRevD.109.014509|https://doi.org/10.1103/PhysRevD.109.014509>
 
-    <bibitem*|15><label|bib-KloseMayorcas2024>T.<nbsp>Klose<localize| and
+    <bibitem*|16><label|bib-KloseMayorcas2024>T.<nbsp>Klose<localize| and
     >A.<nbsp>Mayorcas. <newblock>Large deviations of the
     <math|\<Phi\><rsup|4><rsub|3>> measure via stochastic quantisation.
     <newblock>2024. <newblock>Revised 2025.<newblock>
     <newblock><hlink|10.48550/arXiv.2402.00975|https://doi.org/10.48550/arXiv.2402.00975>
 
-    <bibitem*|16><label|bib-GubinelliMeyer2024>M.<nbsp>Gubinelli<localize|
+    <bibitem*|17><label|bib-GubinelliMeyer2024>M.<nbsp>Gubinelli<localize|
     and >S.-J.<nbsp>Meyer. <newblock>The FBSDE approach to sine\UGordon up to
     <math|6*\<pi\>>. <newblock>2024. <newblock>Revised 2026.<newblock>
     <newblock><hlink|10.48550/arXiv.2401.13648|https://doi.org/10.48550/arXiv.2401.13648>
 
-    <bibitem*|17><label|bib-GubinelliKochOh2024>M.<nbsp>Gubinelli,
+    <bibitem*|18><label|bib-GubinelliKochOh2024>M.<nbsp>Gubinelli,
     H.<nbsp>Koch<localize|, and >T.<nbsp>Oh. <newblock>Paracontrolled
     approach to the three-dimensional stochastic nonlinear wave equation with
     quadratic nonlinearity. <newblock><with|font-shape|italic|Journal of the
     European Mathematical Society>, 26(3):817\U874, 2024.<newblock>
     <newblock><hlink|10.4171/JEMS/1294|https://doi.org/10.4171/JEMS/1294>
 
-    <bibitem*|18><label|bib-GubinelliHofmanovaRana2024>M.<nbsp>Gubinelli,
+    <bibitem*|19><label|bib-GubinelliHofmanovaRana2024>M.<nbsp>Gubinelli,
     M.<nbsp>Hofmanová<localize|, and >N.<nbsp>Rana. <newblock>Decay of
     correlations in stochastic quantization: the exponential Euclidean field
     in two dimensions. <newblock>2024. <newblock>Accepted version.<newblock>
     <newblock><hlink|10.48550/arXiv.2305.12017|https://doi.org/10.48550/arXiv.2305.12017>
 
-    <bibitem*|19><label|bib-GubinelliHairerOhZine2024>M.<nbsp>Gubinelli,
+    <bibitem*|20><label|bib-GubinelliHairerOhZine2024>M.<nbsp>Gubinelli,
     M.<nbsp>Hairer, T.<nbsp>Oh<localize|, and >Y.<nbsp>Zine. <newblock>A
     simple construction of the sine\UGordon model via stochastic
     quantisation. <newblock>2024.<newblock>
     <newblock><hlink|10.48550/arXiv.2412.16404|https://doi.org/10.48550/arXiv.2412.16404>
 
-    <bibitem*|20><label|bib-EulryMouzardRobert2024>A.<nbsp>Eulry,
+    <bibitem*|21><label|bib-EulryMouzardRobert2024>A.<nbsp>Eulry,
     A.<nbsp>Mouzard<localize|, and >T.<nbsp>Robert. <newblock>Anderson
     stochastic quantization equation. <newblock>2024.<newblock>
     <newblock><hlink|10.48550/arXiv.2401.12742|https://doi.org/10.48550/arXiv.2401.12742>
 
-    <bibitem*|21><label|bib-ChandraChevyrevHairerShen2024>A.<nbsp>Chandra,
+    <bibitem*|22><label|bib-ChandraChevyrevHairerShen2024>A.<nbsp>Chandra,
     I.<nbsp>Chevyrev, M.<nbsp>Hairer<localize|, and >H.<nbsp>Shen.
     <newblock>Stochastic quantisation of Yang--Mills--Higgs in three
     dimensions. <newblock><with|font-shape|italic|Inventiones Mathematicae>,
     237:541\U696, 2024.<newblock> <newblock><hlink|10.1007/s00222-024-01260-2|https://doi.org/10.1007/s00222-024-01260-2>
 
-    <bibitem*|22><bib-year-section|2023><label|bib-DuchGubinelliRinaldi2023>P.<nbsp>Duch,
+    <bibitem*|23><bib-year-section|2023><label|bib-DuchGubinelliRinaldi2023>P.<nbsp>Duch,
     M.<nbsp>Gubinelli<localize|, and >P.<nbsp>Rinaldi. <newblock>Parabolic
     stochastic quantisation of the fractional <math|\<Phi\><rsup|4><rsub|3>>
     model in the full subcritical regime. <newblock>2023. <newblock>ArXiv
     version 4, 2025.<newblock> <newblock><hlink|10.48550/arXiv.2303.18112|https://doi.org/10.48550/arXiv.2303.18112>
 
-    <bibitem*|23><label|bib-ChevyrevShen2023>I.<nbsp>Chevyrev<localize| and
+    <bibitem*|24><label|bib-ChevyrevShen2023>I.<nbsp>Chevyrev<localize| and
     >H.<nbsp>Shen. <newblock>Invariant measure and universality of the
     two-dimensional Yang--Mills langevin dynamic. <newblock>2023.<newblock>
     <newblock><hlink|10.48550/arXiv.2302.12160|https://doi.org/10.48550/arXiv.2302.12160>
 
-    <bibitem*|24><label|bib-ChandraHairerPeev2023>A.<nbsp>Chandra,
+    <bibitem*|25><label|bib-ChandraHairerPeev2023>A.<nbsp>Chandra,
     M.<nbsp>Hairer<localize|, and >M.<nbsp>Peev. <newblock>A dynamical
     Yukawa<rsub|<math|2>> model. <newblock>2023. <newblock>Revised
     2024.<newblock> <newblock><hlink|10.48550/arXiv.2305.07388|https://doi.org/10.48550/arXiv.2305.07388>
 
-    <bibitem*|25><label|bib-BringmannCao2023>B.<nbsp>Bringmann<localize| and
+    <bibitem*|26><label|bib-BringmannCao2023>B.<nbsp>Bringmann<localize| and
     >S.<nbsp>Cao. <newblock>A paracontrolled approach to the two-dimensional
     stochastic Yang--Mills equation. <newblock>2023. <newblock>Revised 2025;
     to appear in Memoirs of the AMS.<newblock>
     <newblock><hlink|10.48550/arXiv.2305.07197|https://doi.org/10.48550/arXiv.2305.07197>
 
-    <bibitem*|26><bib-year-section|2022><label|bib-Zine2022>Y.<nbsp>Zine.
+    <bibitem*|27><label|bib-BarashkovGubinelli2021>N.<nbsp>Barashkov<localize|
+    and >M.<nbsp>Gubinelli. <newblock>On the variational method for Euclidean
+    quantum fields in infinite volume. <newblock><with|font-shape|italic|Probability
+    and Mathematical Physics>, 4(4):761\U801, 2023.<newblock>
+    <newblock><hlink|10.2140/pmp.2023.4.761|https://doi.org/10.2140/pmp.2023.4.761>
+
+    <bibitem*|28><bib-year-section|2022><label|bib-Zine2022>Y.<nbsp>Zine.
     <newblock>Smoluchowski\UKramers approximation for singular stochastic
     wave equations in two dimensions. <newblock>2022.<newblock>
     <newblock><hlink|10.48550/arXiv.2206.08717|https://doi.org/10.48550/arXiv.2206.08717>
 
-    <bibitem*|27><label|bib-Shen2022LargeNSurvey>H.<nbsp>Shen. <newblock>A
+    <bibitem*|29><label|bib-Shen2022LargeNSurvey>H.<nbsp>Shen. <newblock>A
     stochastic PDE approach to large <math|N> problems in quantum field
     theory: a survey. <newblock>2022.<newblock>
     <newblock><hlink|10.48550/arXiv.2208.02381|https://doi.org/10.48550/arXiv.2208.02381>
 
-    <bibitem*|28><label|bib-DeVecchiGubinelliTurra2022>F.<nbsp>C.<nbsp>De
+    <bibitem*|30><label|bib-DeVecchiGubinelliTurra2022>F.<nbsp>C.<nbsp>De
     Vecchi, M.<nbsp>Gubinelli<localize|, and >M.<nbsp>Turra. <newblock>A
     singular integration by parts formula for the exponential Euclidean QFT
     on the plane. <newblock>2022.<newblock>
     <newblock><hlink|10.48550/arXiv.2212.05584|https://doi.org/10.48550/arXiv.2212.05584>
 
-    <bibitem*|29><label|bib-ChandraChevyrevHairerShen2022>A.<nbsp>Chandra,
+    <bibitem*|31><label|bib-ChandraChevyrevHairerShen2022>A.<nbsp>Chandra,
     I.<nbsp>Chevyrev, M.<nbsp>Hairer<localize|, and >H.<nbsp>Shen.
     <newblock>Langevin dynamic for the two-dimensional Yang--Mills measure.
     <newblock><with|font-shape|italic|Publications Mathématiques de l'IHÉS>,
     136:1\U147, 2022.<newblock> <newblock><hlink|10.1007/s10240-022-00132-0|https://doi.org/10.1007/s10240-022-00132-0>
 
-    <bibitem*|30><bib-year-section|2021><label|bib-OhOkamotoTolomeo2021>T.<nbsp>Oh,
-    M.<nbsp>Okamoto<localize|, and >L.<nbsp>Tolomeo. <newblock>Stochastic
-    quantization of the <math|\<Phi\><rsup|3><rsub|3>>-Model.
-    <newblock>2021.<newblock> <newblock><hlink|10.48550/arXiv.2108.06777|https://doi.org/10.48550/arXiv.2108.06777>
-
-    <bibitem*|31><label|bib-GubinelliHofmanova2021>M.<nbsp>Gubinelli<localize|
+    <bibitem*|32><bib-year-section|2021><label|bib-GubinelliHofmanova2021>M.<nbsp>Gubinelli<localize|
     and >M.<nbsp>Hofmanová. <newblock>A PDE construction of the Euclidean
     <math|\<Phi\><rsup|4><rsub|3>> quantum field theory.
     <newblock><with|font-shape|italic|Communications in Mathematical
     Physics>, 384:1\U75, 2021.<newblock> <newblock><hlink|10.1007/s00220-021-04022-0|https://doi.org/10.1007/s00220-021-04022-0>
-
-    <bibitem*|32><label|bib-BarashkovGubinelli2021>N.<nbsp>Barashkov<localize|
-    and >M.<nbsp>Gubinelli. <newblock>On the variational method for Euclidean
-    quantum fields in infinite volume. <newblock>2021.<newblock>
-    <newblock><hlink|10.48550/arXiv.2112.05562|https://doi.org/10.48550/arXiv.2112.05562>
 
     <bibitem*|33><label|bib-barashkovEllipticStochasticQuantization2021>N.<nbsp>Barashkov<localize|
     and >F.<nbsp>C.<nbsp>De Vecchi. <newblock>Elliptic stochastic
@@ -824,32 +828,32 @@
     <associate|bib-ChevyrevShen2026|<tuple|4|?>>
     <associate|bib-BenedettiChevyrevGurau2026|<tuple|5|?>>
     <associate|bib-BailleulChevyrevGubinelli2026|<tuple|6|?>>
-    <associate|bib-MandlEtAl2025|<tuple|7|?>>
-    <associate|bib-KusuokaNagoji2025|<tuple|8|?>>
-    <associate|bib-DeVecchiFrestaGubinelli2025|<tuple|9|?>>
-    <associate|bib-DeVecchiFrestaGordinaGubinelli2025|<tuple|10|?>>
-    <associate|bib-ChevyrevGubinelli2025|<tuple|11|?>>
-    <associate|bib-ChandraHairerPeev2025|<tuple|12|?>>
-    <associate|bib-WangAartsZhou2024|<tuple|13|?>>
-    <associate|bib-SeilerSextyStamatescu2024|<tuple|14|?>>
-    <associate|bib-KloseMayorcas2024|<tuple|15|?>>
-    <associate|bib-GubinelliMeyer2024|<tuple|16|?>>
-    <associate|bib-GubinelliKochOh2024|<tuple|17|?>>
-    <associate|bib-GubinelliHofmanovaRana2024|<tuple|18|?>>
-    <associate|bib-GubinelliHairerOhZine2024|<tuple|19|?>>
-    <associate|bib-EulryMouzardRobert2024|<tuple|20|?>>
-    <associate|bib-ChandraChevyrevHairerShen2024|<tuple|21|?>>
-    <associate|bib-DuchGubinelliRinaldi2023|<tuple|22|?>>
-    <associate|bib-ChevyrevShen2023|<tuple|23|?>>
-    <associate|bib-ChandraHairerPeev2023|<tuple|24|?>>
-    <associate|bib-BringmannCao2023|<tuple|25|?>>
-    <associate|bib-Zine2022|<tuple|26|?>>
-    <associate|bib-Shen2022LargeNSurvey|<tuple|27|?>>
-    <associate|bib-DeVecchiGubinelliTurra2022|<tuple|28|?>>
-    <associate|bib-ChandraChevyrevHairerShen2022|<tuple|29|?>>
-    <associate|bib-OhOkamotoTolomeo2021|<tuple|30|?>>
-    <associate|bib-GubinelliHofmanova2021|<tuple|31|?>>
-    <associate|bib-BarashkovGubinelli2021|<tuple|32|?>>
+    <associate|bib-OhOkamotoTolomeo2021|<tuple|7|?>>
+    <associate|bib-MandlEtAl2025|<tuple|8|?>>
+    <associate|bib-KusuokaNagoji2025|<tuple|9|?>>
+    <associate|bib-DeVecchiFrestaGubinelli2025|<tuple|10|?>>
+    <associate|bib-DeVecchiFrestaGordinaGubinelli2025|<tuple|11|?>>
+    <associate|bib-ChevyrevGubinelli2025|<tuple|12|?>>
+    <associate|bib-ChandraHairerPeev2025|<tuple|13|?>>
+    <associate|bib-WangAartsZhou2024|<tuple|14|?>>
+    <associate|bib-SeilerSextyStamatescu2024|<tuple|15|?>>
+    <associate|bib-KloseMayorcas2024|<tuple|16|?>>
+    <associate|bib-GubinelliMeyer2024|<tuple|17|?>>
+    <associate|bib-GubinelliKochOh2024|<tuple|18|?>>
+    <associate|bib-GubinelliHofmanovaRana2024|<tuple|19|?>>
+    <associate|bib-GubinelliHairerOhZine2024|<tuple|20|?>>
+    <associate|bib-EulryMouzardRobert2024|<tuple|21|?>>
+    <associate|bib-ChandraChevyrevHairerShen2024|<tuple|22|?>>
+    <associate|bib-DuchGubinelliRinaldi2023|<tuple|23|?>>
+    <associate|bib-ChevyrevShen2023|<tuple|24|?>>
+    <associate|bib-ChandraHairerPeev2023|<tuple|25|?>>
+    <associate|bib-BringmannCao2023|<tuple|26|?>>
+    <associate|bib-BarashkovGubinelli2021|<tuple|27|?>>
+    <associate|bib-Zine2022|<tuple|28|?>>
+    <associate|bib-Shen2022LargeNSurvey|<tuple|29|?>>
+    <associate|bib-DeVecchiGubinelliTurra2022|<tuple|30|?>>
+    <associate|bib-ChandraChevyrevHairerShen2022|<tuple|31|?>>
+    <associate|bib-GubinelliHofmanova2021|<tuple|32|?>>
     <associate|bib-barashkovEllipticStochasticQuantization2021|<tuple|33|?>>
     <associate|bib-albeverio2019elliptic|<tuple|34|?>>
     <associate|bib-ShenSmithZhuZhu2020|<tuple|35|?>>

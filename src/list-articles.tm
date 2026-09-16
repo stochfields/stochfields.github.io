@@ -12,40 +12,47 @@
 
   <hrule>
 
-  <notes-entry|programme/wilson-ito.tm|Stochastic observables and Wilson--Itô
-  diffusions|An introduction to stochastic observables: martingales indexed
-  by resolution, their local products, and the scale diffusions proposed to
-  construct them.|Wed Sep 16 11:02:19 2026 UTC>
+  <notes-entry|programme/variational-method.tm|The Barashkov--Gubinelli
+  variational method|Stochastic control along a scale decomposition of the
+  Gaussian free field: the Boué--Dupuis formula, renormalisation, weak
+  forward--backward equations, large deviations, and recent applications to
+  singular Gibbs fields, dispersive invariant measures, quasi-invariance, and
+  thermodynamic asymptotics.|Wed Sep 16 13:39:18 2026 UTC>
+
+  <notes-entry|programme/bibliography.tm|Bibliography|Primary papers, books,
+  preprints, and foundational references supporting the programme
+  introduction and literature reviews.|Wed Sep 16 13:35:10 2026 UTC>
 
   <notes-entry|programme/stochastic-quantisation.tm|Stochastic quantisation|A
   two-part review of stochastic quantisation. This page develops the
   foundations, constructions, and analytic techniques; a companion page gives
-  an annotated review of forty-four recent works.|Wed Sep 16 11:02:19 2026
+  an annotated review of forty-four recent works.|Wed Sep 16 11:23:22 2026
   UTC>
+
+  <notes-entry|programme/wilson-ito.tm|Stochastic observables and Wilson--Itô
+  diffusions|An introduction to stochastic observables: martingales indexed
+  by resolution, their local products, and the scale diffusions proposed to
+  construct them.|Wed Sep 16 11:21:28 2026 UTC>
 
   <notes-entry|programme/stochastic-quantisation-literature.tm|Annotated
   review of recent stochastic quantisation|A structured review of forty-four
   works from 2016 to September 2026 across scalar, elliptic, gauge,
   fermionic, hyperbolic, large-N, complex-Langevin, and computational
-  directions.|Wed Sep 16 11:02:19 2026 UTC>
+  directions.|Wed Sep 16 11:21:27 2026 UTC>
+
+  <notes-entry|programme/programme.tm|The StochFields programme|A general
+  introduction to the programme, its research strands, and the thematic
+  reviews that develop each topic.|Wed Sep 16 11:21:26 2026 UTC>
 
   <notes-entry|programme/qft-euclidean-qft.tm|From Euclidean random fields to
   quantum fields|How Euclidean random fields can give rise to quantum fields:
   analytic continuation, reflection positivity, spatial Markov properties,
-  and the geometry of cutting and gluing.|Wed Sep 16 11:02:19 2026 UTC>
+  and the geometry of cutting and gluing.|Wed Sep 16 11:04:26 2026 UTC>
 
   <notes-entry|programme/probabilistic-qft.tm|Probabilistic QFT|A selective
   map beyond stochastic quantisation: Liouville CFT, Toda theory, Liouville
   quantum gravity, conformal welding, and model-specific four-dimensional
-  triviality results.|Wed Sep 16 11:02:19 2026 UTC>
-
-  <notes-entry|programme/programme.tm|The StochFields programme|A general
-  introduction to the programme, its research strands, and the thematic
-  reviews that develop each topic.|Wed Sep 16 11:02:18 2026 UTC>
-
-  <notes-entry|programme/bibliography.tm|Bibliography|Primary papers, books,
-  preprints, and foundational references supporting the programme
-  introduction and literature reviews.|Wed Sep 16 10:57:54 2026 UTC>
+  triviality results.|Wed Sep 16 11:04:26 2026 UTC>
 
   <notes-entry|people/people.tm|People and collaborations|Current StochFields
   researchers, together with the wider collaboration network.|Wed Sep 16

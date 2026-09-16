@@ -513,16 +513,17 @@
     dimensions. <newblock><with|font-shape|italic|Inventiones Mathematicae>,
     237:541\U696, 2024.<newblock> <newblock><hlink|10.1007/s00222-024-01260-2|https://doi.org/10.1007/s00222-024-01260-2>
 
-    <bibitem*|3><bib-year-section|2022><label|bib-DeVecchiGubinelliTurra2022>F.<nbsp>C.<nbsp>De
+    <bibitem*|3><bib-year-section|2023><label|bib-BarashkovGubinelli2021>N.<nbsp>Barashkov<localize|
+    and >M.<nbsp>Gubinelli. <newblock>On the variational method for Euclidean
+    quantum fields in infinite volume. <newblock><with|font-shape|italic|Probability
+    and Mathematical Physics>, 4(4):761\U801, 2023.<newblock>
+    <newblock><hlink|10.2140/pmp.2023.4.761|https://doi.org/10.2140/pmp.2023.4.761>
+
+    <bibitem*|4><bib-year-section|2022><label|bib-DeVecchiGubinelliTurra2022>F.<nbsp>C.<nbsp>De
     Vecchi, M.<nbsp>Gubinelli<localize|, and >M.<nbsp>Turra. <newblock>A
     singular integration by parts formula for the exponential Euclidean QFT
     on the plane. <newblock>2022.<newblock>
     <newblock><hlink|10.48550/arXiv.2212.05584|https://doi.org/10.48550/arXiv.2212.05584>
-
-    <bibitem*|4><bib-year-section|2021><label|bib-BarashkovGubinelli2021>N.<nbsp>Barashkov<localize|
-    and >M.<nbsp>Gubinelli. <newblock>On the variational method for Euclidean
-    quantum fields in infinite volume. <newblock>2021.<newblock>
-    <newblock><hlink|10.48550/arXiv.2112.05562|https://doi.org/10.48550/arXiv.2112.05562>
 
     <bibitem*|5><bib-year-section|2020><label|bib-BarashkovGubinelli2020>N.<nbsp>Barashkov<localize|
     and >M.<nbsp>Gubinelli. <newblock>A variational method for
@@ -543,8 +544,8 @@
   <\collection>
     <associate|bib-BailleulChevyrevGubinelli2026|<tuple|1|?>>
     <associate|bib-ChandraChevyrevHairerShen2024|<tuple|2|?>>
-    <associate|bib-DeVecchiGubinelliTurra2022|<tuple|3|?>>
-    <associate|bib-BarashkovGubinelli2021|<tuple|4|?>>
+    <associate|bib-BarashkovGubinelli2021|<tuple|3|?>>
+    <associate|bib-DeVecchiGubinelliTurra2022|<tuple|4|?>>
     <associate|bib-BarashkovGubinelli2020|<tuple|5|?>>
   </collection>
 </references>

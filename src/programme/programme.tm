@@ -44,7 +44,11 @@
   literature review|stochastic-quantisation-literature.tm>><sf-card|<with|font-series|bold|Wilson--Ito
   diffusions><new-line>Observables as martingales in resolution and
   renormalisation as stochastic compensation.<new-line><notes-link|Discover
-  the approach|wilson-ito.tm>><sf-card|<with|font-series|bold|Probabilistic
+  the approach|wilson-ito.tm>><sf-card|<with|font-series|bold|Variational
+  method><new-line>Stochastic control in scale, weak FBSDEs, large
+  deviations, focusing measures, and the Markov
+  property.<new-line><notes-link|Explore the method and
+  applications|variational-method.tm>><sf-card|<with|font-series|bold|Probabilistic
   QFT><new-line>Liouville and Toda conformal field theory, random geometry,
   welding, and continuum-limit results.<new-line><notes-link|See the wider
   field|probabilistic-qft.tm>><sf-card|<with|font-series|bold|Bibliography><new-line>The

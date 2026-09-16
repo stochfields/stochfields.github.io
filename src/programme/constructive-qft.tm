@@ -5,7 +5,9 @@
 <\body>
   <notes-header>
 
-  <sf-wide-banner|<sf-accessible-image||<image|../../resources/stochfields-qft-eqft-hero.png|48em|||>>>
+  <sf-wide-banner|<sf-accessible-image|A regular lattice passes through
+  layered scale transformations into a smooth continuum field, with a closed
+  loop marking gauge-invariant observation.|<image|../../resources/stochfields-constructive-qft-hero.png|48em|||>>>
 
   <chapter*|Constructive quantum field theory>
 
@@ -138,6 +140,53 @@
   achievements: they identify when a plausible limiting procedure cannot
   yield the hoped-for interacting theory.
 
+  <subsection|Gauge fields: lattice foundations and the four-dimensional
+  frontier>
+
+  Gauge fields changed the constructive problem because the physically
+  meaningful variables are constrained by a local symmetry. Wilson's 1974
+  lattice formulation placed group-valued variables on edges and made gauge
+  invariance exact at finite cutoff. Closed holonomies, especially Wilson
+  loops, became the natural observables; the strong-coupling expansion gave
+  an area-law mechanism for confinement <cite|Wilson1974Confinement>.
+
+  Osterwalder and Seiler then put this picture on a rigorous Euclidean
+  footing. They verified reflection positivity for lattice gauge and fermion
+  systems, obtained a positive transfer matrix, and proved existence and
+  analyticity of the infinite-volume theory at strong coupling together with
+  a Wilson confinement bound <cite|OsterwalderSeiler1978LatticeGauge|Seiler1982GaugeTheories>.
+  These results are nonperturbative and structurally decisive, but they hold
+  at nonzero lattice spacing; taking a nontrivial continuum limit is another
+  problem.
+
+  Dimension two provides the clean continuum benchmark. Pure Yang--Mills has
+  no propagating local gluon degrees of freedom, and its gauge-invariant
+  content can be encoded by holonomies. Ashtekar, Lewandowski, Marolf,
+  Mourao, and Thiemann derived the Euclidean Wilson-loop functional for
+  <math|SU<around|(|N|)>> and <math|U<around|(|1|)>> on several surface
+  topologies, related it to the Hamiltonian formulation, and formulated
+  gauge-adapted Osterwalder--Schrader axioms satisfied by the model
+  <cite|AshtekarEtAl1997YM2>.
+
+  Four dimensions are qualitatively harder. Magnen, Rivasseau, and Seneor
+  constructed the ultraviolet limit of pure <math|SU<around|(|2|)>>
+  Yang--Mills in a regularised axial gauge while retaining a fixed infrared
+  cutoff, and proved nonperturbative Slavnov identities
+  <cite|MagnenRivasseauSeneor1993YM4>. This is a major partial construction:
+  ultraviolet divergences are controlled, but the infrared cutoff prevents it
+  from being a full theory on all length scales. Likewise, an area law or
+  mass gap at fixed lattice spacing does not by itself prove that both
+  survive a continuum limit.
+
+  The frontier is therefore sharply stated: for every compact simple gauge
+  group, construct a nontrivial quantum Yang--Mills theory on Euclidean
+  four-space satisfying axioms at least as strong as the standard
+  relativistic frameworks and prove a positive mass gap. Adding fermions
+  brings further issues--including chiral symmetry and the passage from pure
+  Yang--Mills to QCD--so a construction of the Standard Model lies still
+  farther beyond the present rigorous theory
+  <cite|Seiler1982GaugeTheories|summers_perspective_2012>.
+
   <subsection|Algebraic and integrable constructions>
 
   A different branch starts from localisation and scattering rather than a
@@ -241,11 +290,12 @@
   models><new-line>Two-dimensional algebraic constructions start from
   scattering data, build wedge algebras, and recover local observables. They
   show that a Lagrangian is not the only route to an exact interacting
-  QFT.><sf-card|<with|font-series|bold|Gauge
-  theories><new-line>Two-dimensional Yang--Mills and lattice gauge models
-  provide rigorous benchmarks. Four-dimensional non-abelian Yang--Mills with
-  a mass gap remains the central unsolved constructive problem
-  <cite|Seiler1982GaugeTheories>.><sf-card|<with|font-series|bold|<math|\<phi\><rsup|4><rsub|4>>
+  QFT.><sf-card|<with|font-series|bold|Gauge theories><new-line>Wilson's
+  lattice formulation, reflection-positive strong-coupling constructions, and
+  exact two-dimensional continuum Yang--Mills provide rigorous benchmarks. A
+  four-dimensional construction has removed the ultraviolet cutoff only while
+  retaining an infrared one; a cutoff-free non-abelian theory with a mass gap
+  remains the central open problem <cite|Wilson1974Confinement|OsterwalderSeiler1978LatticeGauge|AshtekarEtAl1997YM2|MagnenRivasseauSeneor1993YM4>.><sf-card|<with|font-series|bold|<math|\<phi\><rsup|4><rsub|4>>
   and critical Ising><new-line>Here a negative conclusion is fundamental:
   rigorous marginal-triviality results show Gaussian critical scaling limits
   in the regimes covered by the theorem, sharply marking the four-dimensional
@@ -280,7 +330,7 @@
 
   <label|reading-6>
 
-  <bibliography|bib|tm-publist|stochfields-review.bib|<\bib-list|24>
+  <bibliography|bib|tm-publist|stochfields-review.bib|<\bib-list|28>
     <bibitem*|1><bib-year-section|2024><label|bib-duchConstructionGrossNeveuModel2024>P.<nbsp>Duch.
     <newblock>Construction of Gross-Neveu model using Polchinski flow
     equation. <newblock>mar 2024.<newblock>
@@ -341,88 +391,112 @@
     in Mathematical Physics>, 273(1):67\U118, 2007.<newblock>
     <newblock><hlink|10.1007/s00220-007-0254-y|https://doi.org/10.1007/s00220-007-0254-y>
 
-    <bibitem*|11><bib-year-section|1991><label|bib-Rivasseau_book>V.<nbsp>Rivasseau.
+    <bibitem*|11><bib-year-section|1997><label|bib-AshtekarEtAl1997YM2>A.<nbsp>Ashtekar,
+    J.<nbsp>Lewandowski, D.<nbsp>Marolf, J.<nbsp>Mourão<localize|, and
+    >T.<nbsp>Thiemann. <newblock><math|S*U<around|(|N|)>> quantum Yang--Mills
+    theory in two dimensions: a complete solution.
+    <newblock><with|font-shape|italic|Journal of Mathematical Physics>,
+    38(11):5453\U5482, 1997.<newblock> <newblock><hlink|10.1063/1.532146|https://doi.org/10.1063/1.532146>
+
+    <bibitem*|12><bib-year-section|1993><label|bib-MagnenRivasseauSeneor1993YM4>J.<nbsp>Magnen,
+    V.<nbsp>Rivasseau<localize|, and >R.<nbsp>Sénéor. <newblock>Construction
+    of <math|Y*M<rsub|4>> with an infrared cutoff.
+    <newblock><with|font-shape|italic|Communications in Mathematical
+    Physics>, 155(2):325\U383, 1993.<newblock>
+    <newblock><hlink|10.1007/BF02097397|https://doi.org/10.1007/BF02097397>
+
+    <bibitem*|13><bib-year-section|1991><label|bib-Rivasseau_book>V.<nbsp>Rivasseau.
     <newblock><with|font-shape|italic|From perturbative to constructive
     renormalization>. <newblock>Princeton Series in Physics. Princeton
     University Press, 1991.<newblock> <newblock>
 
-    <bibitem*|12><bib-year-section|1987><label|bib-GlimmJaffe1987>J.<nbsp>Glimm<localize|
+    <bibitem*|14><bib-year-section|1987><label|bib-GlimmJaffe1987>J.<nbsp>Glimm<localize|
     and >A.<nbsp>Jaffe. <newblock><with|font-shape|italic|Quantum Physics: A
     Functional Integral Point of View>. <newblock>Springer, 2<localize|
     edition>, 1987.<newblock> <newblock><hlink|10.1007/978-1-4612-4728-9|https://doi.org/10.1007/978-1-4612-4728-9>
 
-    <bibitem*|13><bib-year-section|1986><label|bib-FeldmanMagnenRivasseauSeneor1986>J.<nbsp>S.<nbsp>Feldman,
+    <bibitem*|15><bib-year-section|1986><label|bib-FeldmanMagnenRivasseauSeneor1986>J.<nbsp>S.<nbsp>Feldman,
     J.<nbsp>Magnen, V.<nbsp>Rivasseau<localize|, and >R.<nbsp>Sénéor.
     <newblock>A renormalizable field theory: the massive Gross--Neveu model
     in two dimensions. <newblock><with|font-shape|italic|Communications in
     Mathematical Physics>, 103(1):67\U103, 1986.<newblock>
     <newblock><hlink|10.1007/BF01464282|https://doi.org/10.1007/BF01464282>
 
-    <bibitem*|14><bib-year-section|1982><label|bib-Seiler1982GaugeTheories>E.<nbsp>Seiler.
+    <bibitem*|16><bib-year-section|1982><label|bib-Seiler1982GaugeTheories>E.<nbsp>Seiler.
     <newblock><with|font-shape|italic|Gauge Theories as a Problem of
     Constructive Quantum Field Theory and Statistical Mechanics>,
     <localize|volume> 159<localize| of ><with|font-shape|italic|Lecture Notes
     in Physics>. <newblock>Springer, 1982.<newblock>
     <newblock><hlink|10.1007/3-540-11559-5|https://doi.org/10.1007/3-540-11559-5>
 
-    <bibitem*|15><bib-year-section|1977><label|bib-MagnenSeneor1977>J.<nbsp>Magnen<localize|
+    <bibitem*|17><bib-year-section|1978><label|bib-OsterwalderSeiler1978LatticeGauge>K.<nbsp>Osterwalder<localize|
+    and >E.<nbsp>Seiler. <newblock>Gauge field theories on a lattice.
+    <newblock><with|font-shape|italic|Annals of Physics>, 110(2):440\U471,
+    1978.<newblock> <newblock><hlink|10.1016/0003-4916(78)90039-8|https://doi.org/10.1016/0003-4916(78)90039-8>
+
+    <bibitem*|18><bib-year-section|1977><label|bib-MagnenSeneor1977>J.<nbsp>Magnen<localize|
     and >R.<nbsp>Sénéor. <newblock>Phase space cell expansion and Borel
     summability for the Euclidean <math|\<phi\><rsup|4><rsub|3>> theory.
     <newblock><with|font-shape|italic|Communications in Mathematical
     Physics>, 56(3):237\U276, 1977.<newblock>
     <newblock><hlink|10.1007/BF01614211|https://doi.org/10.1007/BF01614211>
 
-    <bibitem*|16><bib-year-section|1976><label|bib-FeldmanOsterwalder1976>J.<nbsp>S.<nbsp>Feldman<localize|
+    <bibitem*|19><bib-year-section|1976><label|bib-FeldmanOsterwalder1976>J.<nbsp>S.<nbsp>Feldman<localize|
     and >K.<nbsp>Osterwalder. <newblock>The Wightman axioms and the mass gap
     for weakly coupled <math|<around|(|\<phi\><rsup|4>|)><rsub|3>> quantum
     field theories. <newblock><with|font-shape|italic|Annals of Physics>,
     97(1):80\U135, 1976.<newblock> <newblock><hlink|10.1016/0003-4916(76)90223-2|https://doi.org/10.1016/0003-4916(76)90223-2>
 
-    <bibitem*|17><bib-year-section|1975><label|bib-OsterwalderSchrader1975>K.<nbsp>Osterwalder<localize|
+    <bibitem*|20><bib-year-section|1975><label|bib-OsterwalderSchrader1975>K.<nbsp>Osterwalder<localize|
     and >R.<nbsp>Schrader. <newblock>Axioms for Euclidean Green's functions
     II. <newblock><with|font-shape|italic|Communications in Mathematical
     Physics>, 42(3):281\U305, 1975.<newblock>
     <newblock><hlink|10.1007/BF01608978|https://doi.org/10.1007/BF01608978>
 
-    <bibitem*|18><label|bib-guerraEuclideanQuantumField1975>F.<nbsp>Guerra,
+    <bibitem*|21><label|bib-guerraEuclideanQuantumField1975>F.<nbsp>Guerra,
     L.<nbsp>Rosen<localize|, and >B.<nbsp>Simon. <newblock>The
     <math|P<around|(|\<varphi\>|)><rsub|2>> Euclidean Quantum Field Theory as
     Classical Statistical Mechanics. <newblock><with|font-shape|italic|Annals
     of Mathematics>, 101(1):111\U189, 1975.<newblock>
     <newblock><hlink|10.2307/1970988|https://doi.org/10.2307/1970988>
 
-    <bibitem*|19><bib-year-section|1974><label|bib-Simon1974>B.<nbsp>Simon.
+    <bibitem*|22><bib-year-section|1974><label|bib-Wilson1974Confinement>K.<nbsp>G.<nbsp>Wilson.
+    <newblock>Confinement of quarks. <newblock><with|font-shape|italic|Physical
+    Review D>, 10(8):2445\U2459, 1974.<newblock>
+    <newblock><hlink|10.1103/PhysRevD.10.2445|https://doi.org/10.1103/PhysRevD.10.2445>
+
+    <bibitem*|23><label|bib-Simon1974>B.<nbsp>Simon.
     <newblock><with|font-shape|italic|The
     <math|P<around|(|\<phi\>|)><rsub|2>> Euclidean (Quantum) Field Theory>.
     <newblock>Princeton University Press, 1974.<newblock>
     <newblock><slink|https://www.jstor.org/stable/j.ctt13x16st>
 
-    <bibitem*|20><label|bib-GlimmJaffeSpencer1974>J.<nbsp>Glimm,
+    <bibitem*|24><label|bib-GlimmJaffeSpencer1974>J.<nbsp>Glimm,
     A.<nbsp>Jaffe<localize|, and >T.<nbsp>Spencer. <newblock>The Wightman
     axioms and particle structure in the <math|P<around|(|\<phi\>|)><rsub|2>>
     quantum field model. <newblock><with|font-shape|italic|Annals of
     Mathematics>, 100(3):585\U632, 1974.<newblock>
     <newblock><hlink|10.2307/1970959|https://doi.org/10.2307/1970959>
 
-    <bibitem*|21><bib-year-section|1973><label|bib-OsterwalderSchrader1973>K.<nbsp>Osterwalder<localize|
+    <bibitem*|25><bib-year-section|1973><label|bib-OsterwalderSchrader1973>K.<nbsp>Osterwalder<localize|
     and >R.<nbsp>Schrader. <newblock>Axioms for Euclidean Green's functions.
     <newblock><with|font-shape|italic|Communications in Mathematical
     Physics>, 31:83\U112, 1973.<newblock>
     <newblock><hlink|10.1007/BF01645738|https://doi.org/10.1007/BF01645738>
 
-    <bibitem*|22><label|bib-NelsonConstruction1973>E.<nbsp>Nelson.
+    <bibitem*|26><label|bib-NelsonConstruction1973>E.<nbsp>Nelson.
     <newblock>Construction of quantum fields from Markoff fields.
     <newblock><with|font-shape|italic|Journal of Functional Analysis>,
     12(1):97\U112, 1973.<newblock> <newblock><hlink|10.1016/0022-1236(73)90091-8|https://doi.org/10.1016/0022-1236(73)90091-8>
 
-    <bibitem*|23><bib-year-section|1969><label|bib-symanzik>K.<nbsp>Symanzik.
+    <bibitem*|27><bib-year-section|1969><label|bib-symanzik>K.<nbsp>Symanzik.
     <newblock>Euclidean quantum field theory. <newblock><localize|In
     >R.<nbsp>Jost<localize|, editor>, <with|font-shape|italic|Local quantum
     field theory (Varenna lectures)>, <localize|pages >152\U226. Academic
     Press, New York, 1969. <newblock><hlink||Https://doi.org/10.1007/978-94-009-0491-0>10.1007/978-94-009-0491-0.<newblock>
     <newblock>
 
-    <bibitem*|24><bib-year-section|1968><label|bib-GlimmJaffe1968Phi42>J.<nbsp>Glimm<localize|
+    <bibitem*|28><bib-year-section|1968><label|bib-GlimmJaffe1968Phi42>J.<nbsp>Glimm<localize|
     and >A.<nbsp>Jaffe. <newblock>A <math|\<lambda\>*\<phi\><rsup|4>> quantum
     field theory without cutoffs. I. <newblock><with|font-shape|italic|Physical
     Review>, 176(5):1945\U1951, 1968.<newblock>
@@ -450,19 +524,23 @@
     <associate|bib-BenfattoFalcoMastropietro2009|<tuple|8|?>>
     <associate|bib-Lechner2008|<tuple|9|?>>
     <associate|bib-BenfattoFalcoMastropietro2007|<tuple|10|?>>
-    <associate|bib-Rivasseau_book|<tuple|11|?>>
-    <associate|bib-GlimmJaffe1987|<tuple|12|?>>
-    <associate|bib-FeldmanMagnenRivasseauSeneor1986|<tuple|13|?>>
-    <associate|bib-Seiler1982GaugeTheories|<tuple|14|?>>
-    <associate|bib-MagnenSeneor1977|<tuple|15|?>>
-    <associate|bib-FeldmanOsterwalder1976|<tuple|16|?>>
-    <associate|bib-OsterwalderSchrader1975|<tuple|17|?>>
-    <associate|bib-guerraEuclideanQuantumField1975|<tuple|18|?>>
-    <associate|bib-Simon1974|<tuple|19|?>>
-    <associate|bib-GlimmJaffeSpencer1974|<tuple|20|?>>
-    <associate|bib-OsterwalderSchrader1973|<tuple|21|?>>
-    <associate|bib-NelsonConstruction1973|<tuple|22|?>>
-    <associate|bib-symanzik|<tuple|23|?>>
-    <associate|bib-GlimmJaffe1968Phi42|<tuple|24|?>>
+    <associate|bib-AshtekarEtAl1997YM2|<tuple|11|?>>
+    <associate|bib-MagnenRivasseauSeneor1993YM4|<tuple|12|?>>
+    <associate|bib-Rivasseau_book|<tuple|13|?>>
+    <associate|bib-GlimmJaffe1987|<tuple|14|?>>
+    <associate|bib-FeldmanMagnenRivasseauSeneor1986|<tuple|15|?>>
+    <associate|bib-Seiler1982GaugeTheories|<tuple|16|?>>
+    <associate|bib-OsterwalderSeiler1978LatticeGauge|<tuple|17|?>>
+    <associate|bib-MagnenSeneor1977|<tuple|18|?>>
+    <associate|bib-FeldmanOsterwalder1976|<tuple|19|?>>
+    <associate|bib-OsterwalderSchrader1975|<tuple|20|?>>
+    <associate|bib-guerraEuclideanQuantumField1975|<tuple|21|?>>
+    <associate|bib-Wilson1974Confinement|<tuple|22|?>>
+    <associate|bib-Simon1974|<tuple|23|?>>
+    <associate|bib-GlimmJaffeSpencer1974|<tuple|24|?>>
+    <associate|bib-OsterwalderSchrader1973|<tuple|25|?>>
+    <associate|bib-NelsonConstruction1973|<tuple|26|?>>
+    <associate|bib-symanzik|<tuple|27|?>>
+    <associate|bib-GlimmJaffe1968Phi42|<tuple|28|?>>
   </collection>
 </references>

@@ -3,7 +3,7 @@
   <title>StochFields</title>
   <link rel="alternate" type="text/html" href="https://stochfields.github.io/"/>
   <link rel="self" type="application/atom+xml" href="https://stochfields.github.io/docs/notes.atom"/>
-  <updated>2026-09-16T15:34:03Z</updated>
+  <updated>2026-09-16T16:01:55Z</updated>
   <author>
     <name>StochFields</name>
     <uri>https://stochfields.github.io/</uri>
@@ -11,11 +11,23 @@
   <id>stochfields.github.io/notes,2026,1</id>
   <icon>https://stochfields.github.io/resources/favicon-32x32.png</icon>
   <entry>
+    <title>The variational method</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/variational-method.html"/>
+    <id>stochfields.github.io/programme/variational-method.tm:2026-09-16T16:01:27Z</id>
+    <updated>2026-09-16T16:01:27Z</updated>
+    <published>2026-09-16T16:01:32Z</published>
+    <summary>Stochastic control along a scale decomposition of the Gaussian
+    free field: the Boué--Dupuis formula, renormalisation, weak
+    forward--backward equations, large deviations, and recent applications to
+    singular Gibbs fields, dispersive invariant measures, quasi-invariance,
+    and thermodynamic asymptotics.</summary>
+  </entry>
+  <entry>
     <title>People and collaborations</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/people/people.html"/>
-    <id>stochfields.github.io/people/people.tm:2026-09-16T15:30:15Z</id>
-    <updated>2026-09-16T15:30:15Z</updated>
-    <published>2026-09-16T15:30:20Z</published>
+    <id>stochfields.github.io/people/people.tm:2026-09-16T15:56:43Z</id>
+    <updated>2026-09-16T15:56:43Z</updated>
+    <published>2026-09-16T15:56:48Z</published>
     <summary>Current StochFields researchers, together with the wider
     collaboration network.</summary>
   </entry>
@@ -47,18 +59,6 @@
     <published>2026-09-16T14:44:54Z</published>
     <summary>Primary papers, books, preprints, and foundational references
     supporting the programme introduction and literature reviews.</summary>
-  </entry>
-  <entry>
-    <title>The Barashkov--Gubinelli variational method</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/variational-method.html"/>
-    <id>stochfields.github.io/programme/variational-method.tm:2026-09-16T14:28:02Z</id>
-    <updated>2026-09-16T14:28:02Z</updated>
-    <published>2026-09-16T14:17:18Z</published>
-    <summary>Stochastic control along a scale decomposition of the Gaussian
-    free field: the Boué--Dupuis formula, renormalisation, weak
-    forward--backward equations, large deviations, and recent applications to
-    singular Gibbs fields, dispersive invariant measures, quasi-invariance,
-    and thermodynamic asymptotics.</summary>
   </entry>
   <entry>
     <title>Annotated review of recent stochastic quantisation</title>

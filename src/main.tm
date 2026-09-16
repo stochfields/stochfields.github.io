@@ -140,6 +140,12 @@
     These pages are written in <hlink|GNU TeXmacs|https://www.texmacs.org>
     and published as static HTML from their native TeXmacs sources.
 
+    Help improve the site: <hlink|clone the repository on
+    GitHub|https://github.com/stochfields/stochfields.github.io>, suggest
+    corrections, or contribute through an issue or pull request. The
+    <hlink|contributor guide|https://github.com/stochfields/stochfields.github.io#readme>
+    explains how to edit and preview the site locally.
+
     Source material and public information were checked through 16 September
     2026.
   </small>

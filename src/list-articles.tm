@@ -12,9 +12,16 @@
 
   <hrule>
 
+  <notes-entry|programme/variational-method.tm|The variational
+  method|Stochastic control along a scale decomposition of the Gaussian free
+  field: the Boué--Dupuis formula, renormalisation, weak forward--backward
+  equations, large deviations, and recent applications to singular Gibbs
+  fields, dispersive invariant measures, quasi-invariance, and thermodynamic
+  asymptotics.|Wed Sep 16 16:01:27 2026 UTC>
+
   <notes-entry|people/people.tm|People and collaborations|Current StochFields
   researchers, together with the wider collaboration network.|Wed Sep 16
-  15:30:15 2026 UTC>
+  15:56:43 2026 UTC>
 
   <notes-entry|programme/programme.tm|The StochFields programme|A general
   introduction to the programme, its open research directions, and the
@@ -29,13 +36,6 @@
   <notes-entry|programme/bibliography.tm|Bibliography|Primary papers, books,
   preprints, and foundational references supporting the programme
   introduction and literature reviews.|Wed Sep 16 14:50:39 2026 UTC>
-
-  <notes-entry|programme/variational-method.tm|The Barashkov--Gubinelli
-  variational method|Stochastic control along a scale decomposition of the
-  Gaussian free field: the Boué--Dupuis formula, renormalisation, weak
-  forward--backward equations, large deviations, and recent applications to
-  singular Gibbs fields, dispersive invariant measures, quasi-invariance, and
-  thermodynamic asymptotics.|Wed Sep 16 14:28:02 2026 UTC>
 
   <notes-entry|programme/stochastic-quantisation-literature.tm|Annotated
   review of recent stochastic quantisation|A structured review of forty-four

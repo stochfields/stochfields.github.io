@@ -19,7 +19,7 @@
 
   <sf-wide-banner|<image|../../resources/stochfields-variational-method-hero.png|48em|||>>
 
-  <chapter*|The Barashkov--Gubinelli variational method>
+  <chapter*|The variational method>
 
   <notes-abstract|Stochastic control along a scale decomposition of the
   Gaussian free field: the Boué--Dupuis formula, renormalisation, weak
@@ -439,7 +439,7 @@
 
   <paperreview|The singular <math|\<Phi\><rsup|3><rsub|3>> measure and its
   dynamics|<cite|OhOkamotoTolomeo2021>|Oh, Okamoto, and Tolomeo use the
-  Barashkov--Gubinelli approach to obtain uniform exponential integrability,
+  variational approach to obtain uniform exponential integrability,
   tightness, and construction in the weakly nonlinear regime, and to prove
   non-normalisability in the strongly nonlinear regime. Paracontrolled
   analysis then gives invariant hyperbolic dynamics.|This work cleanly
@@ -447,12 +447,12 @@
   for the measure, while singular PDE analysis supplies the dynamics.>
 
   <paperreview|Harmonic confinement|<cite|RobertSeongTolomeoWang2025>|Robert,
-  Seong, Tolomeo, and Wang use the Barashkov--Gubinelli variational framework
-  to obtain the sharp normalisability/non-normalisability dichotomy for
-  focusing Gibbs measures with a harmonic potential in one dimension and,
-  under radial symmetry, in higher dimensions.|The method remains effective
-  without translation invariance. Spectral estimates for the harmonic
-  oscillator replace Fourier estimates from the torus.>
+  Seong, Tolomeo, and Wang use the variational framework to obtain the sharp
+  normalisability/non-normalisability dichotomy for focusing Gibbs measures
+  with a harmonic potential in one dimension and, under radial symmetry, in
+  higher dimensions.|The method remains effective without translation
+  invariance. Spectral estimates for the harmonic oscillator replace Fourier
+  estimates from the torus.>
 
   <paperreview|A large-volume focusing phase
   transition|<cite|tolomeoPhaseTransitionInvariant2023>|Tolomeo and Weber
@@ -490,17 +490,17 @@
   <paperreview|Fractional wave Gibbs dynamics (arXiv
   preprint)|<cite|ForcellaPocovnicu2023>|Forcella and Pocovnicu first
   construct the Gibbs measure for a two-dimensional fractional nonlinear wave
-  equation with the Barashkov--Gubinelli variational approach. A second-order
-  expansion gives almost-sure local well-posedness, and invariance globalises
-  the solutions.|The measure construction and the dynamical argument use
+  equation with the variational approach. A second-order expansion gives
+  almost-sure local well-posedness, and invariance globalises the
+  solutions.|The measure construction and the dynamical argument use
   different structures. The variational method supplies the probabilistic
   initial ensemble but does not by itself solve the nonlinear wave equation.>
 
   <paperreview|Fractional hyperbolic <PhiFourThree> (arXiv
   preprint)|<cite|LiuTzvetkovWangFractionalPhi2023>|Liu, Tzvetkov, and Wang
   construct the fractional <PhiFourThree> measure for every
-  <math|\<alpha\>\<gtr\>1> with the Barashkov--Gubinelli variational method.
-  They identify singularity with respect to the Gaussian reference for
+  <math|\<alpha\>\<gtr\>1> with the variational method. They identify
+  singularity with respect to the Gaussian reference for
   <math|\<alpha\>\<leqslant\>9/8>, then prove almost-sure global
   well-posedness and invariance for the associated stochastic damped wave
   equation; above <math|9/8> they also prove weak universality.|The control
@@ -511,10 +511,10 @@
 
   <paperreview|Three-dimensional Hartree wave
   measure|<cite|BringmannHartreeMeasures2022>|Bringmann adapts the
-  Barashkov--Gubinelli construction to a nonlocal Hartree interaction,
-  constructs the singular Gibbs measure, and identifies the exact regularity
-  threshold separating singularity from absolute continuity with respect to
-  the Gaussian free field.|Nonlocal multilinear and renormalisation estimates
+  variational construction to a nonlocal Hartree interaction, constructs the
+  singular Gibbs measure, and identifies the exact regularity threshold
+  separating singularity from absolute continuity with respect to the
+  Gaussian free field.|Nonlocal multilinear and renormalisation estimates
   adapt the construction to the invariant wave dynamics developed in the
   sequel.>
 
@@ -538,16 +538,16 @@
 
   <paperreview|Equilibrium limits for the intermediate long wave
   equation|<cite|LiOhZhengILW2025|ChapoutoLiOhILW2024>|Li, Oh, and Zheng use
-  the Barashkov--Gubinelli variational approach to obtain cutoff-uniform
-  integrability for singular Gibbs densities and to pass from intermediate
-  long wave equilibria to Benjamin--Ono and KdV equilibria in the deep- and
-  shallow-water limits. In an arXiv-only sequel, Chapouto, Li, and Oh extend
-  the strategy to the full hierarchy of higher-order conservation laws,
-  generalised Gibbs measures, and the corresponding invariant dynamics.|Here
-  the method controls a family of measures whose Gaussian references
-  themselves vary with the depth parameter. Integrability is only one part of
-  the argument: complete integrability, conservation laws, and deterministic
-  convergence of the flows supply the model-specific structure.>
+  the variational approach to obtain cutoff-uniform integrability for
+  singular Gibbs densities and to pass from intermediate long wave equilibria
+  to Benjamin--Ono and KdV equilibria in the deep- and shallow-water limits.
+  In an arXiv-only sequel, Chapouto, Li, and Oh extend the strategy to the
+  full hierarchy of higher-order conservation laws, generalised Gibbs
+  measures, and the corresponding invariant dynamics.|Here the method
+  controls a family of measures whose Gaussian references themselves vary
+  with the depth parameter. Integrability is only one part of the argument:
+  complete integrability, conservation laws, and deterministic convergence of
+  the flows supply the model-specific structure.>
 
   <subsection|Quasi-invariance and transported Gaussian measures>
 
@@ -655,12 +655,12 @@
   <paperreview|Nonlocal tensor field theories|<cite|ChandraFerdinandTensor2026>|Chandra
   and Ferdinand construct the super-renormalisable <math|T<rsup|4><rsub|3>>
   and <math|T<rsup|4><rsub|4>> tensor field theories in two independent ways,
-  one of them a direct adaptation of the Barashkov--Gubinelli variational
-  construction. The melonic divergence structure and smoothing effects of
-  nonlocal tensor contractions simplify parts of the renormalisation.|This
-  shows that the method provides an architecture for singular nonlocal fields
-  rather than a device tied to scalar <math|\<Phi\><rsup|4>>. Random-operator
-  and stranded-graph estimates replace the local product estimates of the
+  one of them a direct adaptation of the variational construction. The
+  melonic divergence structure and smoothing effects of nonlocal tensor
+  contractions simplify parts of the renormalisation.|This shows that the
+  method provides an architecture for singular nonlocal fields rather than a
+  device tied to scalar <math|\<Phi\><rsup|4>>. Random-operator and
+  stranded-graph estimates replace the local product estimates of the
   original model.>
 
   <paperreview|Infinite-volume free energy and collapse of
@@ -735,13 +735,13 @@
   systematic links between optimal drifts, Polchinski flow, and stochastic
   quantisation dynamics.
 
-  <sf-wide-closing|<with|font-series|bold|The main message.> The
-  Barashkov--Gubinelli method turns the construction of a singular Gibbs
-  field into a stochastic optimal-control problem indexed by resolution
-  scale. Its lasting value is the common language it provides for
-  renormalisation, changes of measure, transported densities, weak limits,
-  large deviations, and scale-dependent couplings--while making explicit
-  which genuinely field-theoretic properties still require new ideas.>
+  <sf-wide-closing|<with|font-series|bold|The main message.> The variational
+  method turns the construction of a singular Gibbs field into a stochastic
+  optimal-control problem indexed by resolution scale. Its lasting value is
+  the common language it provides for renormalisation, changes of measure,
+  transported densities, weak limits, large deviations, and scale-dependent
+  couplings--while making explicit which genuinely field-theoretic properties
+  still require new ideas.>
 
   <section*|Related pages>
 

@@ -16,11 +16,11 @@
   theory|A historical and mathematical introduction to constructive QFT: how
   exact interacting models are built, what has been proved about them, which
   examples matter, and where the major open problems remain.|Wed Sep 16
-  16:46:43 2026 UTC>
+  16:51:22 2026 UTC>
 
   <notes-entry|programme/bibliography.tm|Bibliography|Primary papers, books,
   preprints, and foundational references supporting the programme
-  introduction and literature reviews.|Wed Sep 16 16:45:30 2026 UTC>
+  introduction and literature reviews.|Wed Sep 16 16:48:14 2026 UTC>
 
   <notes-entry|programme/wilson-ito.tm|Stochastic observables and Wilson--Itô
   diffusions|An introduction to stochastic observables: martingales indexed

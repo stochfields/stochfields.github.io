@@ -28,8 +28,8 @@
   <sf-contents|<hlink|What does it mean to construct a QFT?|#reading-1>;
   <hlink|A historical route|#reading-2>; <hlink|What the classical
   constructive programme achieved|#reading-3>; <hlink|A catalogue of
-  instructive models|#reading-4>; <hlink|What remains open|#reading-5>;
-  <hlink|Bibliography|#reading-6>>
+  instructive models|#reading-4>; <hlink|Landmark papers|#reading-5>;
+  <hlink|What remains open|#reading-6>; <hlink|Bibliography|#reading-7>>
 
   <section*|What does it mean to construct a QFT?>
 
@@ -301,9 +301,132 @@
   in the regimes covered by the theorem, sharply marking the four-dimensional
   boundary.>>
 
-  <section|What remains open>
+  <section|A short annotated list of landmark papers>
 
   <label|reading-5>
+
+  The following selection gives a route through the main ideas and results.
+  It is deliberately selective: each entry marks a change in what could be
+  constructed, reconstructed, or ruled out.
+
+  <subsection|First interacting models and Euclidean reconstruction>
+
+  <\description>
+    <item*|Glimm and Jaffe (1968), <with|font-shape|italic|A
+    <math|\<lambda\>*\<phi\><rsup|4>> quantum field theory without cutoffs.
+    I> <cite|GlimmJaffe1968Phi42>.> The first decisive Hamiltonian
+    construction of the two-dimensional quartic field without spatial or
+    ultraviolet cutoffs. It also made clear why the interacting theory need
+    not live in the free Fock representation.
+
+    <item*|Glimm, Jaffe, and Spencer (1974), <with|font-shape|italic|The
+    Wightman axioms and particle structure in the
+    <math|P<around|(|\<phi\>|)><rsub|2>> quantum field model>
+    <cite|GlimmJaffeSpencer1974>.> A mature constructive result proving the
+    relativistic axioms and extracting isolated particle masses in a broad
+    family of two-dimensional interacting theories.
+
+    <item*|Nelson (1973), <with|font-shape|italic|Construction of quantum
+    fields from Markoff fields> <cite|NelsonConstruction1973>.> The paper
+    that placed the Euclidean Markov property at the centre of
+    reconstruction, linking random fields, cutting and gluing, and
+    relativistic quantum fields.
+
+    <item*|Osterwalder and Schrader (1973, 1975),
+    <with|font-shape|italic|Axioms for Euclidean Green's functions I--II>
+    <cite|OsterwalderSchrader1973|OsterwalderSchrader1975>.> These papers
+    isolate reflection positivity and the remaining Euclidean axioms that
+    permit reconstruction of a positive-energy relativistic QFT.
+  </description>
+
+  <subsection|Renormalisation, three dimensions, and fermions>
+
+  <\description>
+    <item*|Feldman and Osterwalder (1976), <with|font-shape|italic|The
+    Wightman axioms and the mass gap for weakly coupled
+    <math|<around|(|\<phi\><rsup|4>|)><rsub|3>> quantum field theories>
+    <cite|FeldmanOsterwalder1976>.> A landmark construction in three
+    dimensions, where ultraviolet counterterms are unavoidable, proving both
+    the axioms and a positive mass gap at weak coupling.
+
+    <item*|Magnen and Seneor (1977), <with|font-shape|italic|Phase space cell
+    expansion and Borel summability for the Euclidean
+    <math|\<phi\><rsup|4><rsub|3>> theory> <cite|MagnenSeneor1977>.> A
+    multiscale constructive analysis showing that the perturbation series is
+    not merely formal but Borel-sums to the exact theory in its domain of
+    control.
+
+    <item*|Feldman, Magnen, Rivasseau, and Seneor (1986),
+    <with|font-shape|italic|A renormalizable field theory: the massive
+    Gross--Neveu model in two dimensions>
+    <cite|FeldmanMagnenRivasseauSeneor1986>.> A central fermionic
+    renormalisation-group construction of an asymptotically free model, with
+    Osterwalder--Schrader axioms and Borel summability.
+  </description>
+
+  <subsection|Gauge fields>
+
+  <\description>
+    <item*|Wilson (1974), <with|font-shape|italic|Confinement of quarks>
+    <cite|Wilson1974Confinement>.> Introduces Euclidean lattice gauge theory
+    with exact gauge invariance at finite cutoff and identifies Wilson loops
+    and the strong-coupling area law as the natural language of confinement.
+
+    <item*|Osterwalder and Seiler (1978), <with|font-shape|italic|Gauge field
+    theories on a lattice> <cite|OsterwalderSeiler1978LatticeGauge>.> Proves
+    reflection positivity, constructs a positive transfer matrix, and
+    establishes strong-coupling infinite-volume control and a confinement
+    bound at fixed lattice spacing.
+
+    <item*|Magnen, Rivasseau, and Seneor (1993),
+    <with|font-shape|italic|Construction of <math|Y*M<rsub|4>> with an
+    infrared cutoff> <cite|MagnenRivasseauSeneor1993YM4>.> Removes the
+    ultraviolet cutoff for four-dimensional pure <math|SU<around|(|2|)>>
+    Yang--Mills while retaining an infrared cutoff. It remains the key
+    example of both real progress and the precise gap to a full
+    four-dimensional construction.
+
+    <item*|Ashtekar, Lewandowski, Marolf, Mourao, and Thiemann (1997),
+    <with|font-shape|italic|<math|S*U<around|(|N|)>> quantum Yang--Mills
+    theory in two dimensions: a complete solution>
+    <cite|AshtekarEtAl1997YM2>.> A rigorous gauge-invariant continuum
+    solution expressed through Wilson-loop functionals, together with its
+    Hamiltonian interpretation and gauge-adapted reconstruction axioms.
+  </description>
+
+  <subsection|Alternative constructions and modern directions>
+
+  <\description>
+    <item*|Lechner (2008), <with|font-shape|italic|Construction of quantum
+    field theories with factorizing <math|S>-matrices> <cite|Lechner2008>.> A
+    non-Lagrangian construction that starts from scattering data, builds
+    wedge-local algebras, and recovers nontrivial local Haag--Kastler nets in
+    two dimensions.
+
+    <item*|Barashkov and Gubinelli (2020), <with|font-shape|italic|A
+    variational method for <math|\<Phi\><rsup|4><rsub|3>>>
+    <cite|BarashkovGubinelli2020>.> Recasts a singular Euclidean field as a
+    scale-dependent stochastic-control problem, opening a flexible modern
+    route to construction, comparison, and infinite-volume questions.
+
+    <item*|Aizenman and Duminil-Copin (2021),
+    <with|font-shape|italic|Marginal triviality of the scaling limits of
+    critical 4d Ising and <math|\<phi\><rsup|4><rsub|4>> models>
+    <cite|AizenmanDuminilCopin2021>.> A definitive example of a constructive
+    negative result: under the theorem's hypotheses the critical scaling
+    limits are Gaussian, sharply constraining the four-dimensional scalar
+    programme.
+
+    <item*|Duch (2024), <with|font-shape|italic|Construction of Gross--Neveu
+    model using Polchinski flow equation>
+    <cite|duchConstructionGrossNeveuModel2024>.> A recent flow-equation
+    construction showing how fixed-point estimates for an effective potential
+    can replace parts of the classical cluster-expansion machinery.
+  </description>
+
+  <section|What remains open>
+
+  <label|reading-6>
 
   The largest gap is four-dimensional gauge theory. A construction of pure
   Yang--Mills satisfying axioms at least as strong as the standard
@@ -328,7 +451,7 @@
 
   <section*|Bibliography>
 
-  <label|reading-6>
+  <label|reading-7>
 
   <bibliography|bib|tm-publist|stochfields-review.bib|<\bib-list|28>
     <bibitem*|1><bib-year-section|2024><label|bib-duchConstructionGrossNeveuModel2024>P.<nbsp>Duch.

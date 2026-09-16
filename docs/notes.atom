@@ -3,7 +3,7 @@
   <title>StochFields</title>
   <link rel="alternate" type="text/html" href="https://stochfields.github.io/"/>
   <link rel="self" type="application/atom+xml" href="https://stochfields.github.io/docs/notes.atom"/>
-  <updated>2026-09-16T16:47:04Z</updated>
+  <updated>2026-09-16T16:51:48Z</updated>
   <author>
     <name>StochFields</name>
     <uri>https://stochfields.github.io/</uri>
@@ -13,9 +13,9 @@
   <entry>
     <title>Constructive quantum field theory</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/constructive-qft.html"/>
-    <id>stochfields.github.io/programme/constructive-qft.tm:2026-09-16T16:46:43Z</id>
-    <updated>2026-09-16T16:46:43Z</updated>
-    <published>2026-09-16T16:46:48Z</published>
+    <id>stochfields.github.io/programme/constructive-qft.tm:2026-09-16T16:51:22Z</id>
+    <updated>2026-09-16T16:51:22Z</updated>
+    <published>2026-09-16T16:51:27Z</published>
     <summary>A historical and mathematical introduction to constructive QFT:
     how exact interacting models are built, what has been proved about them,
     which examples matter, and where the major open problems remain.</summary>
@@ -23,8 +23,8 @@
   <entry>
     <title>Bibliography</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/bibliography.html"/>
-    <id>stochfields.github.io/programme/bibliography.tm:2026-09-16T16:45:30Z</id>
-    <updated>2026-09-16T16:45:30Z</updated>
+    <id>stochfields.github.io/programme/bibliography.tm:2026-09-16T16:48:14Z</id>
+    <updated>2026-09-16T16:48:14Z</updated>
     <published>2026-09-16T16:45:33Z</published>
     <summary>Primary papers, books, preprints, and foundational references
     supporting the programme introduction and literature reviews.</summary>

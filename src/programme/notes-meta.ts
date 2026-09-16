@@ -20,10 +20,11 @@
   <assign|notes-header-links|<macro|[<hlink|home|<merge|<notes-main-dir>|/main.tm>>]
   [<hlink|programme|./programme.tm>]
   [<hlink|QFT/EQFT|./qft-euclidean-qft.tm>]
+  [<hlink|constructive QFT|./constructive-qft.tm>]
   [<hlink|SQ foundations|./stochastic-quantisation.tm>]
   [<hlink|SQ literature|./stochastic-quantisation-literature.tm>]
   [<hlink|complex Langevin / thimbles|./complex-langevin-thimbles.tm>]
-  [<hlink|Wilson--Ito|./wilson-ito.tm>]
+  [<hlink|Wilson--Itô|./wilson-ito.tm>]
   [<hlink|variational method|./variational-method.tm>]
   [<hlink|probabilistic QFT|./probabilistic-qft.tm>]
   [<hlink|bibliography|./bibliography.tm>]>>

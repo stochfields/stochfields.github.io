@@ -5,9 +5,11 @@
 <\body>
   <notes-header>
 
-  <sf-wide-banner|<image|../../resources/stochfields-qft-eqft-hero.png|48em|||>>
+  <sf-wide-banner|<sf-accessible-image||<image|../../resources/stochfields-qft-eqft-hero.png|48em|||>>>
 
   <chapter*|From Euclidean random fields to quantum fields>
+
+  <sf-review-date>
 
   <notes-abstract|How Euclidean random fields can give rise to quantum
   fields: analytic continuation, reflection positivity, spatial Markov
@@ -21,13 +23,32 @@
   Spatial Markov properties and sewing describe a related, but distinct,
   aspect of locality.>
 
-  <sf-slide-figure|<sf-image-source|<image|../../resources/qft-eqft/wick-os-bridge-artistic.png|48em|||>|<image|../../resources/qft-eqft/wick-os-bridge-artistic.svg|48em|||>><sf-slide-caption|Two
+  <sf-slide-figure|<sf-image-source|<sf-accessible-image|Euclidean random
+  fields and Lorentzian quantum fields are connected by analytic continuation
+  and Osterwalder-Schrader reconstruction; this requires positivity and
+  regularity, not just a formal change of
+  time.|<image|../../resources/qft-eqft/wick-os-bridge-artistic.png|48em|||>>|<sf-accessible-image|Euclidean
+  random fields and Lorentzian quantum fields are connected by analytic
+  continuation and Osterwalder-Schrader reconstruction; this requires
+  positivity and regularity, not just a formal change of
+  time.|<image|../../resources/qft-eqft/wick-os-bridge-artistic.svg|48em|||>>><sf-slide-caption|Two
   descriptions of one theory. Analytic continuation sends suitable Lorentzian
   vacuum correlations to Euclidean Schwinger functions; Osterwalder--Schrader
   reconstruction returns a Hilbert-space theory when the Euclidean data
   satisfy the required axioms.>>
 
+  <sf-contents|<hlink|Two signatures, two useful languages|#reading-1>;
+  <hlink|A brief historical route|#reading-2>; <hlink|Reflection positivity
+  builds the physical Hilbert space|#reading-3>; <hlink|The Markov field
+  hidden in local Euclidean models|#reading-4>; <hlink|Nelson: boundaries
+  screen|#reading-5>; <hlink|Segal: cutting and gluing is
+  composition|#reading-6>; <hlink|Worked example: the free massive scalar
+  field|#reading-7>; <hlink|Why a mathematical definition of QFT is still
+  open|#reading-8>; <hlink|Where the Markov-field viewpoint fits|#reading-9>>
+
   <section*|Two signatures, two useful languages>
+
+  <label|reading-1>
 
   In the Wightman formulation, a relativistic quantum field theory consists
   of operator-valued distributions on a Hilbert space, a vacuum, and a
@@ -63,6 +84,8 @@
 
   <section*|A brief historical route>
 
+  <label|reading-2>
+
   The axiomatic and constructive approaches developed together. Wightman's
   1956 formulation made the properties of quantum fields precise, while
   Euclidean methods recast construction in terms of measures and
@@ -79,6 +102,8 @@
   existence, reconstruction, and locality.
 
   <section*|Reflection positivity builds the physical Hilbert space>
+
+  <label|reading-3>
 
   Choose one Euclidean coordinate <math|\<tau\>> to play the role of time,
   and let <math|\<theta\><around|(|\<tau\>,x|)>=<around|(|-\<tau\>,x|)>>
@@ -98,7 +123,15 @@
   <math|H\<geqslant\>0>; the constant observable gives the vacuum. Thus a
   reflected Euclidean expectation becomes a quantum inner product.
 
-  <sf-slide-figure|<sf-image-source|<image|../../resources/qft-eqft/os-positivity-artistic.png|48em|||>|<image|../../resources/qft-eqft/os-positivity-artistic.svg|48em|||>><sf-slide-caption|Reflection
+  <sf-slide-figure|<sf-image-source|<sf-accessible-image|Reflect
+  positive-time observables across the time-zero boundary. Their reflected
+  expectation defines a positive semidefinite form; quotienting its null
+  space and completing gives the physical Hilbert
+  space.|<image|../../resources/qft-eqft/os-positivity-artistic.png|48em|||>>|<sf-accessible-image|Reflect
+  positive-time observables across the time-zero boundary. Their reflected
+  expectation defines a positive semidefinite form; quotienting its null
+  space and completing gives the physical Hilbert
+  space.|<image|../../resources/qft-eqft/os-positivity-artistic.svg|48em|||>>><sf-slide-caption|Reflection
   turns a positive-time observable into its mirror partner. Positivity of the
   resulting pairing is exactly what allows Euclidean expectations to become
   quantum inner products.>>
@@ -111,6 +144,8 @@
   relativistic quantum theory.
 
   <section*|The Markov field hidden in local Euclidean models>
+
+  <label|reading-4>
 
   The second structure is spatial rather than spectral. For an open region
   <math|U>, let <math|\<cal-F\><around|(|U|)>> denote the information
@@ -167,7 +202,13 @@
   boundary. This is related to sewing amplitudes, but is not supplied by the
   resampling identity alone.
 
-  <sf-slide-figure|<sf-image-source|<image|../../resources/qft-eqft/markov-specification-artistic.png|48em|||>|<image|../../resources/qft-eqft/markov-specification-artistic.svg|48em|||>><sf-slide-caption|A
+  <sf-slide-figure|<sf-image-source|<sf-accessible-image|A boundary separates
+  an interior region from its exterior. Conditional on boundary data, the two
+  regions are independent in the spatial Markov
+  description.|<image|../../resources/qft-eqft/markov-specification-artistic.png|48em|||>>|<sf-accessible-image|A
+  boundary separates an interior region from its exterior. Conditional on
+  boundary data, the two regions are independent in the spatial Markov
+  description.|<image|../../resources/qft-eqft/markov-specification-artistic.svg|48em|||>>><sf-slide-caption|A
   Markov field is not merely a measure with a locality slogan. It is a
   compatible system of conditional laws for all regions. Restriction,
   resampling, and gluing have to agree.>>
@@ -193,6 +234,8 @@
 
   <section*|Nelson: boundaries screen>
 
+  <label|reading-5>
+
   Nelson's Markov-field formulation uses conditional independence across
   separating hypersurfaces <cite|NelsonConstruction1973|NelsonFree1973>.
   Suppose reflection exchanges the two half-spaces, preserves the law, and
@@ -213,12 +256,20 @@
   reflection positivity under a reflection symmetry and sewing in two
   dimensions <cite|Dimock2004>.
 
-  <sf-slide-figure|<sf-image-source|<image|../../resources/qft-eqft/markov-segal-gluing-artistic.png|48em|||>|<image|../../resources/qft-eqft/markov-segal-gluing-artistic.svg|48em|||>><sf-slide-caption|The
+  <sf-slide-figure|<sf-image-source|<sf-accessible-image|Cut a region along a
+  common boundary. Conditional field laws and boundary amplitudes compose
+  when the pieces are glued by integrating over shared boundary
+  data.|<image|../../resources/qft-eqft/markov-segal-gluing-artistic.png|48em|||>>|<sf-accessible-image|Cut
+  a region along a common boundary. Conditional field laws and boundary
+  amplitudes compose when the pieces are glued by integrating over shared
+  boundary data.|<image|../../resources/qft-eqft/markov-segal-gluing-artistic.svg|48em|||>>><sf-slide-caption|The
   same cut has two readings. In probability, the boundary screens inside from
   outside. In Segal's geometric language, the boundary carries a state space
   and integration over boundary data composes amplitudes.>>
 
   <section*|Segal: cutting and gluing is composition>
+
+  <label|reading-6>
 
   Segal's geometric formulation, especially transparent in two-dimensional
   conformal field theory, assigns a state space
@@ -253,6 +304,8 @@
 
   <section*|Worked example: the free massive scalar field>
 
+  <label|reading-7>
+
   Let <math|\<mu\>> be the centred Gaussian field on <math|\<bbb-R\><rsup|d>>
   with covariance <math|C=<around|(|-\<Delta\>+m<rsup|2>|)><rsup|-1>>. In
   Euclidean time its two-point function can be written
@@ -275,6 +328,8 @@
   <cite|Simon1974|GlimmJaffe1987>.
 
   <section*|Why a mathematical definition of QFT is still open>
+
+  <label|reading-8>
 
   <hlink|Dedushenko's survey of seven decades of
   axiomatics|https://arxiv.org/abs/2203.08053> reaches a deliberately sober
@@ -299,7 +354,7 @@
   / PERTURBATIVE><with|font-series|bold|Local observables and
   OPE><new-line>Local products, renormalisation, and gauge symmetry can be
   organised very effectively, often as formal or derived algebraic data
-  rather than a non-perturbative probability measure.>>
+  rather than a nonperturbative probability measure.>>
 
   It helps first to separate three questions that are often conflated: what
   data constitute a QFT; which axioms those data must satisfy; and how a
@@ -317,6 +372,8 @@
   relations and limits of the available frameworks.
 
   <section*|Where the Markov-field viewpoint fits>
+
+  <label|reading-9>
 
   For suitable bosonic models, conditional laws give a concrete account of
   regional locality. Reconstruction and sewing can then be studied using the
@@ -416,6 +473,8 @@
 
 <\initial>
   <\collection>
+    <associate|html-title|From Euclidean random fields to quantum fields --
+    StochFields>
     <associate|page-medium|papyrus>
     <associate|preamble|false>
   </collection>

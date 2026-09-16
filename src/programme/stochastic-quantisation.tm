@@ -22,9 +22,11 @@
 
   <notes-header>
 
-  <sf-wide-banner|<image|../../resources/stochfields-stochastic-quantisation-hero.png|48em|||>>
+  <sf-wide-banner|<sf-accessible-image||<image|../../resources/stochfields-stochastic-quantisation-hero.png|48em|||>>>
 
   <chapter*|Stochastic quantisation>
+
+  <sf-review-date>
 
   <notes-abstract|A two-part review of stochastic quantisation. This page
   develops the foundations, constructions, and analytic techniques; a
@@ -36,7 +38,15 @@
   Prato--Debussche decomposition; RG, renormalisation group; and FBSDE,
   forward--backward stochastic differential equation.>
 
-  <section|Part I: Foundations, constructions, and techniques>
+  <sf-contents|<hlink|Historical origins and turning points|#reading-1>;
+  <hlink|The Langevin mechanism|#reading-2>; <hlink|Euclidean fields and the
+  three constructive problems|#reading-3>; <hlink|Stochastic quantisation of
+  the scalar field|#reading-4>; <hlink|Other equations for Euclidean
+  fields|#reading-5>; <hlink|Extracting information from the
+  dynamics|#reading-6>; <hlink|Integration-by-parts identities|#reading-7>;
+  <hlink|Model panorama (May 2024 snapshot)|#reading-8>>
+
+  <section|Foundations, constructions, and techniques>
 
   <label|sq-foundations>
 
@@ -49,11 +59,14 @@
 
   The discussion begins with the history and basic Langevin mechanism, then
   turns to scalar fields, alternative equations, and methods for studying
-  observables. The model panorama retains the May 2024 reference point; later
-  developments are collected in the <notes-link|annotated review of recent
+  observables. The model panorama is a historical snapshot as of May 2024,
+  not a current list of open problems. Later developments are collected in
+  the <notes-link|annotated review of recent
   work|stochastic-quantisation-literature.tm>.
 
   <subsection|Historical origins and turning points>
+
+  <label|reading-1>
 
   The probabilistic approach to quantum field theory predates stochastic
   quantisation. In the 1960s and 1970s, Euclidean methods recast questions
@@ -134,6 +147,8 @@
 
   <subsection|The Langevin mechanism>
 
+  <label|reading-2>
+
   The finite-dimensional example contains the basic idea. Let <math|B> be
   standard Brownian motion in <math|\<bbb-R\><rsup|N>>, let <math|A> be a
   constant symmetric positive-definite matrix, and let <math|S> be a smooth
@@ -182,6 +197,8 @@
   cutoffs, and renormalisation <cite|da_prato_stochastic_2008|GlimmJaffe1987>.
 
   <subsection|Euclidean fields and the three constructive problems>
+
+  <label|reading-3>
 
   The scalar <math|\<Phi\><rsup|4><rsub|d>> model is the main example in this
   review. Formally, its Euclidean law is
@@ -261,6 +278,8 @@
   four-dimensional quantum field theories.
 
   <subsection|Stochastic quantisation of the scalar field>
+
+  <label|reading-4>
 
   The formal Langevin family for the quartic measure is
 
@@ -587,6 +606,8 @@
 
   <subsection|Other equations for Euclidean fields>
 
+  <label|reading-5>
+
   Several stochastic representations can produce the same Euclidean law. For
   comparison, write the target formally as
 
@@ -819,7 +840,7 @@
   terminal nonlinear force does not automatically satisfy the required
   locality: it gives an approximate diffusion, whose local limit requires
   proof. The distinction, and examples of composite observables, are
-  developed on the <notes-link|Wilson--Ito page|wilson-ito.tm>.
+  developed on the <notes-link|Wilson--Itô page|wilson-ito.tm>.
 
   <subsubsection|Fermionic fields>
 
@@ -883,6 +904,8 @@
 
   <subsection|Extracting information from the dynamics>
 
+  <label|reading-6>
+
   Constructing an invariant law is only one use of stochastic quantisation.
   Perturbing or coupling its equation can reveal integrability, dependence
   between distant regions, and asymptotic behaviour.
@@ -940,7 +963,10 @@
   agree locally and are independent elsewhere
   <cite|funakiReversibleMeasuresMultidimensional1991>.
 
-  <sf-slide-figure|<image|../../resources/funaki-coupling-diagram.svg|42em|||><sf-slide-caption|Funaki
+  <sf-slide-figure|<sf-accessible-image|Funaki coupling: a change of measure
+  on the noise relates solutions of the stochastic equation and the tilted
+  field law. The formulas are explained in the surrounding
+  text.|<image|../../resources/funaki-coupling-diagram.svg|42em|||>><sf-slide-caption|Funaki
   coupling: the regions <math|A<rsub|1>> and <math|A<rsub|2>> lie inside
   <math|B<rsub|1>> and <math|B<rsub|2>>, separated by a distance <math|d>.>>
 
@@ -1006,6 +1032,8 @@
 
   <subsection|Integration-by-parts identities>
 
+  <label|reading-7>
+
   An integration-by-parts identity expresses the logarithmic derivative of a
   measure. For a finite-dimensional Gibbs law it reads
 
@@ -1047,6 +1075,8 @@
   <cite|zhu_dirichlet_2017|rocknerRestrictedMarkovUniqueness2017|rocknerErgodicityStochasticQuantization2017>.
 
   <subsection|Model panorama (May 2024 snapshot)>
+
+  <label|reading-8>
 
   The following overview records the main model classes at the May 2024
   reference point. The companion review gives the later developments and more
@@ -1162,7 +1192,7 @@
   Constructing the polymer measure directly from its stochastic equation
   would require a corresponding pathwise and global theory.
 
-  <section|Part II: Annotated review of recent work>
+  <section|Companion literature review>
 
   <label|sq-annotated>
 
@@ -1808,8 +1838,8 @@
     <bibitem*|102><label|bib-GubinelliImkellerPerkowski2015>M.<nbsp>Gubinelli,
     P.<nbsp>Imkeller<localize|, and >N.<nbsp>Perkowski.
     <newblock>Paracontrolled distributions and singular PDEs.
-    <newblock><with|font-shape|italic|Forum of Mathematics, Pi>, 3:0,
-    2015.<newblock> <newblock><hlink|10.1017/fmp.2015.2|https://doi.org/10.1017/fmp.2015.2>
+    <newblock><with|font-shape|italic|Forum of Mathematics, Pi>, 3, 2015.
+    <newblock>Article e6.<newblock> <newblock><hlink|10.1017/fmp.2015.2|https://doi.org/10.1017/fmp.2015.2>
 
     <bibitem*|103><bib-year-section|2014><label|bib-Hairer2014>M.<nbsp>Hairer.
     <newblock>A theory of regularity structures.
@@ -1984,8 +2014,8 @@
 
     <bibitem*|131><bib-year-section|1991><label|bib-Rivasseau_book>V.<nbsp>Rivasseau.
     <newblock><with|font-shape|italic|From perturbative to constructive
-    renormalization>. <newblock>Princeton Series in Physics, 1991.<newblock>
-    <newblock>
+    renormalization>. <newblock>Princeton Series in Physics. Princeton
+    University Press, 1991.<newblock> <newblock>
 
     <bibitem*|132><label|bib-funakiReversibleMeasuresMultidimensional1991>T.<nbsp>Funaki.
     <newblock>The reversible measures of multi-dimensional Ginzburg-Landau
@@ -2136,6 +2166,7 @@
 
 <\initial>
   <\collection>
+    <associate|html-title|Stochastic quantisation -- StochFields>
     <associate|page-medium|papyrus>
     <associate|preamble|false>
   </collection>

@@ -69,12 +69,14 @@
 
   <assign|sf-home-callout|<macro|body|<with|par-left|1fn|par-right|1fn|font-shape|italic|<arg|body>>>>
 
+  <assign|sf-research-directions|<macro|body|<arg|body>>>
+
   <assign|tmhtml-sf-home-hero|<\macro|kicker|title|lead|logo>
     <\html-div-class|sf-hero>
       <html-div-class|sf-kicker|<arg|kicker>>
 
       <\html-div-class|sf-hero-copy>
-        <html-div-class|sf-title|<arg|title>>
+        <html-class|sf-title|<html-tag|h1|<arg|title>>>
 
         <html-div-class|sf-lead|<arg|lead>>
       </html-div-class>
@@ -91,6 +93,8 @@
 
   <assign|tmhtml-sf-home-callout|<macro|body|<html-div-class|sf-callout|<arg|body>>>>
 
+  <assign|tmhtml-sf-research-directions|<macro|body|<html-div-class|sf-research-directions|<arg|body>>>>
+
   <\active*>
     <\src-comment>
       Shared semantic website components.  Native definitions below provide a
@@ -102,6 +106,16 @@
   <assign|sf-native-centered|<macro|body|<block|<tformat|<twith|table-width|1par>|<twith|table-hmode|exact>|<cwith|1|1|1|1|cell-halign|c>|<cwith|1|1|1|1|cell-hyphen|t>|<table|<row|<cell|<arg|body>>>>>>>>
 
   <assign|sf-native-panel|<macro|body|<block|<tformat|<twith|table-width|1par>|<twith|table-hmode|exact>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|1|1|cell-background|#f4f5fb>|<cwith|1|1|1|1|cell-lsep|0.75spc>|<cwith|1|1|1|1|cell-rsep|0.75spc>|<cwith|1|1|1|1|cell-bsep|0.5spc>|<cwith|1|1|1|1|cell-tsep|0.5spc>|<table|<row|<cell|<arg|body>>>>>>>>
+
+  <assign|sf-accessible-image|<macro|description|body|<arg|body>>>
+
+  <assign|tmhtml-sf-accessible-image|<macro|description|body|<html-attr|alt|<arg|description>|<arg|body>>>>
+
+  <assign|sf-contents|<macro|body|<small|<with|font-series|bold|On this page:> <arg|body>>>>
+
+  <assign|tmhtml-sf-contents|<macro|body|<html-attr|aria-label|On this page|<html-tag|nav|<html-div-class|sf-contents|<arg|body>>>>>>
+
+  <assign|sf-review-date|<macro|<small|Editorial review: 16 September 2026. Historical snapshots and manuscript versions are identified in the text.>>>
 
   <assign|sf-image-source|<macro|native|web|<arg|native>>>
 

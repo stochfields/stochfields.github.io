@@ -15,9 +15,11 @@
 
   <notes-header>
 
-  <sf-wide-banner|<image|../../resources/stochfields-complex-langevin-thimbles-hero.png|48em|||>>
+  <sf-wide-banner|<sf-accessible-image||<image|../../resources/stochfields-complex-langevin-thimbles-hero.png|48em|||>>>
 
   <chapter*|Complex Langevin and Lefschetz thimbles>
+
+  <sf-review-date>
 
   <notes-abstract|Two ways of using complexified field space to confront the
   sign problem: the stochastic dynamics of complex Langevin and the contour
@@ -30,7 +32,15 @@
   samples on a real-dimensional submanifold of that space. They share saddle
   geometry, but neither method is simply a noisy version of the other.>
 
+  <sf-contents|<hlink|Why complexify the fields?|#reading-1>; <hlink|Complex
+  Langevin: the basic idea|#reading-2>; <hlink|Lefschetz thimbles: the basic
+  idea|#reading-3>; <hlink|How the two approaches compare|#reading-4>;
+  <hlink|Annotated literature review|#reading-5>; <hlink|What is established,
+  and what remains open?|#reading-6>>
+
   <section|Why complexify the fields?>
+
+  <label|reading-1>
 
   Consider a finite-dimensional regularisation of a path integral,
 
@@ -40,12 +50,16 @@
     e<rsup|-S(x)>\<mathd\>x>.
   </equation*>
 
-  If <math|S> is real and bounded below, <math|e<rsup|-S>> can be normalised
-  and used for importance sampling. At nonzero chemical potential, in
-  real-time formulations, and in many fermionic systems, <math|S> is complex.
-  The oscillating phase then causes cancellations and an overlap problem: the
-  regions sampled by <math|e<rsup|-Re S>> need not be the regions controlling
-  the desired integral. This is the numerical sign problem.
+  For a real action <math|S>, importance sampling requires a finite, nonzero
+  partition function <math|0\<less\>Z=<big|int>
+  e<rsup|-S(x)>\<mathd\>x\<less\>\<infty\>>. Boundedness of <math|S> from
+  below alone is not sufficient on <math|\<bbb-R\><rsup|N>>. For a complex
+  action we also assume that the defining integrals exist and the denominator
+  is nonzero. At nonzero chemical potential, in real-time formulations, and
+  in many fermionic systems, <math|S> is complex. The oscillating phase then
+  causes cancellations and an overlap problem: the regions sampled by
+  <math|e<rsup|-Re S>> need not be the regions controlling the desired
+  integral. This is the numerical sign problem.
 
   Complexification replaces <math|x\<in\>\<bbb-R\><rsup|N>> by <math|z=x+I
   y\<in\>\<bbb-C\><rsup|N>>. Holomorphicity then permits two very different
@@ -56,6 +70,8 @@
   includes Lefschetz thimbles and finite-flow contour deformations.
 
   <section|Complex Langevin: the basic idea>
+
+  <label|reading-2>
 
   <subsection|The process and the hoped-for identity>
 
@@ -117,6 +133,8 @@
 
   <section|Lefschetz thimbles: the basic idea>
 
+  <label|reading-3>
+
   <subsection|From oscillatory contours to steepest descent>
 
   Let <math|z<rsub|\<sigma\>>> be a nondegenerate critical point of the
@@ -127,8 +145,12 @@
     <wide|<frac|\<partial\>S|\<partial\>z<rsub|j>>|\<bar\>>
   </equation*>
 
-  increases <math|Re S> while leaving <math|Im S> constant. The stable
-  manifold attached to a critical point is a Lefschetz thimble. Under the
+  increases <math|Re S> while leaving <math|Im S> constant. With this sign,
+  the integration thimble is the unstable manifold: its trajectories approach
+  the critical point as <math|\<tau\>\<rightarrow\>-\<infty\>>. Equivalently,
+  it is the stable manifold for the negative gradient flow. For example, when
+  <math|S(z)=z<rsup|2>/2>, the real axis is the integration thimble, whereas
+  the imaginary axis is stable under the displayed upward flow. Under the
   hypotheses of Picard--Lefschetz theory, the original contour is homologous
   to an integer combination of relevant thimbles,
 
@@ -163,6 +185,8 @@
 
   <section|How the two approaches compare>
 
+  <label|reading-4>
+
   <sf-grid|<sf-card|<with|font-series|bold|Complex Langevin><new-line>Changes
   the sampling dynamics and explores a full <math|2N>-real-dimensional
   complexified space. There is no explicit residual phase, but correctness is
@@ -189,6 +213,8 @@
   Langevin.
 
   <section|Annotated literature review>
+
+  <label|reading-5>
 
   <sf-callout|<with|font-series|bold|How to read the entries.> The first
   paragraph records the result or numerical evidence. The second identifies
@@ -376,6 +402,8 @@
 
   <section|What is established, and what remains open?>
 
+  <label|reading-6>
+
   <sf-status-grid|<sf-status-card-rigorous|<sf-status-label|Established
   structure><new-line>Holomorphic contour deformation is exact when the
   deformation stays in the correct relative homology class and all relevant
@@ -410,8 +438,8 @@
     <bibitem*|3><label|bib-BoguslavskiHotzyMuller2025>K.<nbsp>Boguslavski,
     P.<nbsp>Hotzy<localize|, and >D.<nbsp>I.<nbsp>Müller. <newblock>Lefschetz
     thimble-inspired weight regularizations for complex langevin simulations.
-    <newblock><with|font-shape|italic|SciPost Physics>, 18(3):92,
-    2025.<newblock> <newblock><hlink|10.21468/SciPostPhys.18.3.092|https://doi.org/10.21468/SciPostPhys.18.3.092>
+    <newblock><with|font-shape|italic|SciPost Physics>, 18(3), 2025.
+    <newblock>Article 092.<newblock> <newblock><hlink|10.21468/SciPostPhys.18.3.092|https://doi.org/10.21468/SciPostPhys.18.3.092>
 
     <bibitem*|4><label|bib-AartsHabibiWangZhou2025>G.<nbsp>Aarts,
     D.<nbsp>E.<nbsp>Habibi, L.<nbsp>Wang<localize|, and >K.<nbsp>Zhou.
@@ -423,8 +451,8 @@
     <bibitem*|5><bib-year-section|2024><label|bib-SeilerSextyStamatescu2024>E.<nbsp>Seiler,
     D.<nbsp>Sexty<localize|, and >I.-O.<nbsp>Stamatescu. <newblock>Complex
     langevin: correctness criteria, boundary terms, and spectrum.
-    <newblock><with|font-shape|italic|Physical Review D>, 109:14509,
-    2024.<newblock> <newblock><hlink|10.1103/PhysRevD.109.014509|https://doi.org/10.1103/PhysRevD.109.014509>
+    <newblock><with|font-shape|italic|Physical Review D>, 109, 2024.
+    <newblock>Article 014509.<newblock> <newblock><hlink|10.1103/PhysRevD.109.014509|https://doi.org/10.1103/PhysRevD.109.014509>
 
     <bibitem*|6><label|bib-MandlHansenSeilerSexty2024>M.<nbsp>Mandl,
     M.<nbsp>W.<nbsp>Hansen, E.<nbsp>Seiler<localize|, and >D.<nbsp>Sexty.
@@ -448,7 +476,8 @@
     G.<nbsp>Basar, P.<nbsp>F.<nbsp>Bedaque<localize|, and
     >N.<nbsp>C.<nbsp>Warrington. <newblock>Complex paths around the sign
     problem. <newblock><with|font-shape|italic|Reviews of Modern Physics>,
-    94:15006, 2022.<newblock> <newblock><hlink|10.1103/RevModPhys.94.015006|https://doi.org/10.1103/RevModPhys.94.015006>
+    94, 2022. <newblock>Article 015006.<newblock>
+    <newblock><hlink|10.1103/RevModPhys.94.015006|https://doi.org/10.1103/RevModPhys.94.015006>
 
     <bibitem*|10><bib-year-section|2021><label|bib-FukumaMatsumotoNamekawa2021>M.<nbsp>Fukuma,
     N.<nbsp>Matsumoto<localize|, and >Y.<nbsp>Namekawa. <newblock>Worldvolume
@@ -457,14 +486,14 @@
 
     <bibitem*|11><bib-year-section|2020><label|bib-Seiler2020BoundaryTerms>E.<nbsp>Seiler.
     <newblock>Complex langevin: boundary terms at poles.
-    <newblock><with|font-shape|italic|Physical Review D>, 102:94507,
-    2020.<newblock> <newblock><hlink|10.1103/PhysRevD.102.094507|https://doi.org/10.1103/PhysRevD.102.094507>
+    <newblock><with|font-shape|italic|Physical Review D>, 102, 2020.
+    <newblock>Article 094507.<newblock> <newblock><hlink|10.1103/PhysRevD.102.094507|https://doi.org/10.1103/PhysRevD.102.094507>
 
     <bibitem*|12><bib-year-section|2017><label|bib-FukumaUmeda2017>M.<nbsp>Fukuma<localize|
     and >N.<nbsp>Umeda. <newblock>Parallel tempering algorithm for
     integration over lefschetz thimbles. <newblock><with|font-shape|italic|Progress
-    of Theoretical and Experimental Physics>, 2017(7):73\U1, 2017.<newblock>
-    <newblock><hlink|10.1093/ptep/ptx081|https://doi.org/10.1093/ptep/ptx081>
+    of Theoretical and Experimental Physics>, 2017(7), 2017.
+    <newblock>Article 073B01.<newblock> <newblock><hlink|10.1093/ptep/ptx081|https://doi.org/10.1093/ptep/ptx081>
 
     <bibitem*|13><label|bib-AartsSeilerSextyStamatescu2017>G.<nbsp>Aarts,
     E.<nbsp>Seiler, D.<nbsp>Sexty<localize|, and >I.-O.<nbsp>Stamatescu.
@@ -516,7 +545,8 @@
     F.<nbsp>Di Renzo<localize|, and >L.<nbsp>Scorzato. <newblock>New approach
     to the sign problem in quantum field theories: high density QCD on a
     lefschetz thimble. <newblock><with|font-shape|italic|Physical Review D>,
-    86:74506, 2012.<newblock> <newblock><hlink|10.1103/PhysRevD.86.074506|https://doi.org/10.1103/PhysRevD.86.074506>
+    86, 2012. <newblock>Article 074506.<newblock>
+    <newblock><hlink|10.1103/PhysRevD.86.074506|https://doi.org/10.1103/PhysRevD.86.074506>
 
     <bibitem*|21><bib-year-section|2011><label|bib-Witten2011AnalyticContinuation>E.<nbsp>Witten.
     <newblock>Analytic continuation of Chern--Simons theory.
@@ -529,8 +559,8 @@
     <bibitem*|22><bib-year-section|2010><label|bib-AartsSeilerStamatescu2010>G.<nbsp>Aarts,
     E.<nbsp>Seiler<localize|, and >I.-O.<nbsp>Stamatescu. <newblock>The
     complex langevin method: when can it be trusted?
-    <newblock><with|font-shape|italic|Physical Review D>, 81:54508,
-    2010.<newblock> <newblock><hlink|10.1103/PhysRevD.81.054508|https://doi.org/10.1103/PhysRevD.81.054508>
+    <newblock><with|font-shape|italic|Physical Review D>, 81, 2010.
+    <newblock>Article 054508.<newblock> <newblock><hlink|10.1103/PhysRevD.81.054508|https://doi.org/10.1103/PhysRevD.81.054508>
 
     <bibitem*|23><bib-year-section|1983><label|bib-Parisi1983ComplexProbabilities>G.<nbsp>Parisi.
     <newblock>On complex probabilities. <newblock><with|font-shape|italic|Physics
@@ -541,6 +571,8 @@
 
 <\initial>
   <\collection>
+    <associate|html-title|Complex Langevin and Lefschetz thimbles --
+    StochFields>
     <associate|page-medium|papyrus>
     <associate|preamble|false>
   </collection>

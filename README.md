@@ -163,12 +163,27 @@ git diff --text
 git status --short
 ```
 
-The unit tests check editing utilities, not mathematical correctness or every
-page link. Also inspect the changed pages visually: equations, images,
+The unit tests check editing utilities, textual mathematics, local links and
+anchors, page titles, heading hierarchy, image alternatives, and selected
+bibliography identifiers. They do not verify mathematical correctness or
+external links. Also inspect the changed pages visually: equations, images,
 navigation, citation anchors, and bibliography links. Check your contribution
 against primary sources, including hypotheses and parameter ranges.
 TeXmacs serialization can retain intentional trailing spaces; investigate
 warnings without reformatting native files wholesale.
+
+For image descriptions, wrap the native image in
+`<sf-accessible-image|description|<image|...>>`. Describe the mathematical
+relationship shown; use an empty description only for decorative artwork or
+portraits whose names are already adjacent. Keep equations available as text
+in the surrounding discussion. Give each page a distinct `html-title` in its
+initial settings and use consecutive heading levels. Long reviews use the
+shared `sf-contents` component with links to native labels.
+
+TeXmacs interprets bibliography page fields numerically. For article identifiers
+such as `e6`, `073B01`, or identifiers with leading zeros, use a standard
+BibTeX note such as `note = {Article e6}` rather than `pages`, and check the
+rendered bibliography after export.
 
 ## Mathematics, references, and public material
 

@@ -35,12 +35,12 @@ def extract(path: Path, start_marker: bytes, end_marker: bytes) -> bytes:
 def main() -> None:
     foundations = extract(
         PROGRAMME / "stochastic-quantisation.tm",
-        b"  <section|Part I: Foundations, constructions, and techniques>",
+        b"  <section|Foundations, constructions, and techniques>",
         b"  <new-page>",
     )
     literature = extract(
         PROGRAMME / "stochastic-quantisation-literature.tm",
-        b"  <section|Part II: Annotated review of recent work>",
+        b"  <section|Annotated review of recent work>",
         b"  <new-page>",
     )
 

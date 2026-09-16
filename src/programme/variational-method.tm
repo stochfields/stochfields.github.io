@@ -17,9 +17,11 @@
 
   <notes-header>
 
-  <sf-wide-banner|<image|../../resources/stochfields-variational-method-hero.png|48em|||>>
+  <sf-wide-banner|<sf-accessible-image||<image|../../resources/stochfields-variational-method-hero.png|48em|||>>>
 
   <chapter*|The variational method>
+
+  <sf-review-date>
 
   <notes-abstract|Stochastic control along a scale decomposition of the
   Gaussian free field: the Boué--Dupuis formula, renormalisation, weak
@@ -34,7 +36,16 @@
   cost of that change. Renormalisation is then performed inside a stochastic
   control problem rather than directly on a formal density.>
 
+  <sf-contents|<hlink|From a Gaussian field to a control problem|#reading-1>;
+  <hlink|Renormalisation inside the variational problem|#reading-2>;
+  <hlink|Weak formulations and large deviations|#reading-3>; <hlink|What
+  recent work has proved with the method|#reading-4>; <hlink|Capabilities and
+  limits|#reading-5>; <hlink|Current mathematical directions|#reading-6>;
+  <hlink|Related pages|#reading-7>>
+
   <section|From a Gaussian field to a control problem>
+
+  <label|reading-1>
 
   <subsection|A Gaussian field revealed by scale>
 
@@ -157,6 +168,8 @@
 
   <section|Renormalisation inside the variational problem>
 
+  <label|reading-2>
+
   <subsection|The ultraviolet difficulty>
 
   For <PhiFourThree>, the formal interaction <math|<big|int>\<phi\><rsup|4>>
@@ -235,6 +248,8 @@
 
   <section|Weak formulations and large deviations>
 
+  <label|reading-3>
+
   <subsection|Why a weak forward--backward equation appears>
 
   Finite-cutoff optimisers live on a chosen Brownian probability space. In an
@@ -303,6 +318,8 @@
   1.3--1.5 and 8.1).
 
   <section|What recent work has proved with the method>
+
+  <label|reading-4>
 
   Alongside the foundational Duke article, the applications below were
   selected for their use of the controlled Gaussian or Boué--Dupuis
@@ -696,6 +713,8 @@
 
   <section|Capabilities and limits>
 
+  <label|reading-5>
+
   <sf-status-grid|<sf-status-card-rigorous|<sf-status-label|What the method
   directly controls><new-line>Laplace transforms and partition functions;
   uniform exponential integrability; tightness through controlled-energy
@@ -727,6 +746,8 @@
 
   <section|Current mathematical directions>
 
+  <label|reading-6>
+
   The recent literature suggests several precise next steps: stability and
   uniqueness for polynomial wFBSDEs in infinite volume; boundary and gluing
   theories beyond the cylinder; control representations compatible with phase
@@ -745,12 +766,14 @@
 
   <section*|Related pages>
 
+  <label|reading-7>
+
   See the <notes-link|QFT and Euclidean-QFT overview|qft-euclidean-qft.tm>
   for Markov fields and reconstruction, the <notes-link|stochastic-
   quantisation foundations|stochastic-quantisation.tm> for SPDE methods, the
   <notes-link|annotated stochastic-quantisation
   literature|stochastic-quantisation-literature.tm>, and the
-  <notes-link|Wilson--Ito page|wilson-ito.tm> for a complementary
+  <notes-link|Wilson--Itô page|wilson-ito.tm> for a complementary
   scale-martingale viewpoint.
 
   <bibliography|bib|tm-publist|stochfields-review.bib|<\bib-list|35>
@@ -981,6 +1004,7 @@
 
 <\initial>
   <\collection>
+    <associate|html-title|The variational method -- StochFields>
     <associate|page-medium|papyrus>
     <associate|preamble|false>
   </collection>

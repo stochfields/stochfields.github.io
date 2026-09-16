@@ -9,9 +9,11 @@
 
   <notes-header>
 
-  <sf-wide-banner|<image|../../resources/wilson-ito/resolution-observers.png|48em|||>>
+  <sf-wide-banner|<sf-accessible-image||<image|../../resources/wilson-ito/resolution-observers.png|48em|||>>>
 
   <chapter*|Stochastic observables and Wilson--Itô diffusions>
+
+  <sf-review-date>
 
   <notes-abstract|An introduction to stochastic observables: martingales
   indexed by resolution, their local products, and the scale diffusions
@@ -34,7 +36,7 @@
   This guide follows the manuscript of Bailleul, Chevyrev, and Gubinelli
   dated 24 April 2026 <cite|BailleulChevyrevGubinelli2026>, together with the
   Sussex talk. It uses that version rather than the earlier online draft. The
-  distinction between a local Wilson--Ito diffusion and an approximate
+  distinction between a local Wilson--Itô diffusion and an approximate
   diffusion with nonlocal conditional forces is central; the framework is not
   a general construction theorem for Euclidean fields.
 
@@ -50,7 +52,17 @@
   becomes dynamics><new-line>A local scale diffusion turns Wilsonian
   coarse-graining into a stochastic evolution with force and innovation.>>
 
+  <sf-contents|<hlink|From spatial Markov fields to resolution|#reading-1>;
+  <hlink|Stochastic observables are martingales|#reading-2>; <hlink|The
+  Wilson--Itô differential equation|#reading-3>; <hlink|The observable RG
+  equation|#reading-4>; <hlink|Interpreting SPDEs through stochastic
+  observables|#reading-5>; <hlink|Connections with StochFields|#reading-6>;
+  <hlink|What is established, and what remains a programme|#reading-7>;
+  <hlink|Further reading|#reading-8>>
+
   <section*|From spatial Markov fields to resolution>
+
+  <label|reading-1>
 
   For a Markov process, the present screens past from future. For a spatial
   Markov field, a separating boundary plays a similar role. This motivates
@@ -58,7 +70,9 @@
   <math|\<cal-F\><around|(|U|)>> attached to regions <math|U>, while keeping
   in mind that the Markov property must be proved for a given model.
 
-  <sf-slide-figure|<image|../../resources/wilson-ito/markov-process-field.png|46em|||><sf-slide-caption|A
+  <sf-slide-figure|<sf-accessible-image|A Markov process uses a time
+  boundary; a spatial Markov field uses the boundary of a region to screen
+  its interior from the exterior.|<image|../../resources/wilson-ito/markov-process-field.png|46em|||>><sf-slide-caption|A
   time slice for a Markov process and a boundary for a Markov field play the
   same screening role.>>
 
@@ -69,6 +83,8 @@
   merely its terminal law.
 
   <section*|Stochastic observables are martingales>
+
+  <label|reading-2>
 
   A stochastic observable is an integrable adapted family
   <math|\<cal-O\>=<around|(|\<cal-O\><rsub|a>|)><rsub|a\<gtr\>0>> whose
@@ -160,7 +176,7 @@
   The exponential local observables are
 
   <sf-wide-equation|<\equation*>
-    \<bbb-E\><rsub|a><rsup|r><around|(|x|)>=exp<around|(|rX<rsub|a><around|(|x|)>-
+    \<bbb-E\><rsub|a><rsup|r><around|(|x|)>=exp<around|(|r*X<rsub|a><around|(|x|)>-
     <frac|r<rsup|2>|2>G<rsub|a><around|(|0|)>|)>,<space|1em>r\<in\>\<bbb-C\>,
   </equation*>>
 
@@ -235,12 +251,16 @@
   rather than one. In this precise sense the renormalised observable takes
   values in a scale-dependent target circle.
 
-  <sf-slide-figure|<image|../../resources/wilson-ito/locality-markov-ope.png|46em|||><sf-slide-caption|Locality
+  <sf-slide-figure|<sf-accessible-image|Local observables are compared across
+  resolutions; locality and conditional expectation connect Markov structure
+  with short-distance products.|<image|../../resources/wilson-ito/locality-markov-ope.png|46em|||>><sf-slide-caption|Locality
   places observables in a region; spatial Markov screening isolates the
   boundary state; shrinking the region leads naturally toward an
   operator-product expansion.>>
 
   <section*|The Wilson--Itô differential equation>
+
+  <label|reading-3>
 
   Now treat resolution itself as the time variable of a diffusion. A
   Wilson--Itô differential equation, abbreviated WIDE, has the form
@@ -284,7 +304,9 @@
   form <math|\<mathd\><wide|\<varphi\>|^><rsub|t>=<wide|A|^><rsub|t><wide|f|^><rsub|t>\<mathd\>t
   +<wide|A|^><rsub|t><rsup|1/2><wide|\<sigma\>|^><rsub|t>\<mathd\>B<rsub|t>>.
 
-  <sf-slide-figure|<image|../../resources/wilson-ito/drift-innovation.png|46em|||><sf-slide-caption|The
+  <sf-slide-figure|<sf-accessible-image|A Wilson-Ito scale increment splits
+  into an adapted drift and a new Gaussian
+  innovation.|<image|../../resources/wilson-ito/drift-innovation.png|46em|||>><sf-slide-caption|The
   predictable drift reaches the centre of the conditional cloud; the
   martingale innovation is the centred fluctuation around it.>>
 
@@ -297,6 +319,8 @@
 
   <section*|The observable RG equation>
 
+  <label|reading-4>
+
   For the WIDE displayed above, the full generator acting on a sufficiently
   regular scale-dependent functional <math|F<rsub|a>> is
 
@@ -307,14 +331,16 @@
     \<sigma\><rsub|a><rsup|2>A<rsub|a><rsup|1/2>D<rsup|2>F|]>.
   </equation*>>
 
-  Thus a Markovian germ <math|G<rsub|a><around|(|\<varphi\><rsub|a>|)>> is an
+  Thus a Markovian germ <math|G<rsub|a><around|(|\<varphi\><rsub|a>|)>> is a
   local martingale when
 
   <sf-wide-equation|<\equation*>
     \<cal-L\><rsub|a>G<rsub|a>=0.
   </equation*>>
 
-  Integrability upgrades the local martingale to a true martingale. The
+  A sufficient condition for this local martingale to be a true martingale on
+  each finite scale interval is an integrable supremum of its absolute value
+  on that interval. Pointwise integrability alone is not sufficient. The
   equation has the role of an observable RG equation: explicit scale
   dependence cancels the drift generated by new fluctuations. A local
   observable need not equal its germ at finite scale. For a coherent germ,
@@ -335,7 +361,10 @@
   connects the WIDE language with rigorous variational constructions of
   Euclidean fields <cite|BarashkovGubinelli2020|BarashkovGubinelli2021>.
 
-  <sf-slide-figure|<image|../../resources/wilson-ito/forward-backward-flow.png|47em|||><sf-slide-caption|Forward:
+  <sf-slide-figure|<sf-accessible-image|The field evolves forward as
+  resolution increases; conditional expectations of terminal observables
+  propagate backward through the same scale
+  filtration.|<image|../../resources/wilson-ito/forward-backward-flow.png|47em|||>><sf-slide-caption|Forward:
   reveal finer modes. Backward: propagate the terminal interaction into an
   effective force at every intermediate scale.>>
 
@@ -345,6 +374,8 @@
   reconstruct its observable.
 
   <section*|Interpreting SPDEs through stochastic observables>
+
+  <label|reading-5>
 
   An SPDE solution can first be described by conditional observations,
   without assuming that it already has a local WIDE representation. Write
@@ -414,6 +445,8 @@
 
   <section*|Connections with StochFields>
 
+  <label|reading-6>
+
   The scale description brings several programme themes together:
 
   <sf-connection-grid|<sf-connection-card|<with|font-series|bold|Constructive
@@ -440,13 +473,19 @@
   constructions, such as the related gauge-field work discussed in the
   stochastic-quantisation review <cite|ChandraChevyrevHairerShen2024>.
 
-  <sf-figure-pair|<sf-slide-figure|<image|../../resources/wilson-ito/gauge-parallel-transport.png|36em|||><sf-slide-caption|Gauge
+  <sf-figure-pair|<sf-slide-figure|<sf-accessible-image|Gauge observables
+  compare fibres by parallel transport, rather than comparing gauge-dependent
+  representatives directly.|<image|../../resources/wilson-ito/gauge-parallel-transport.png|36em|||>><sf-slide-caption|Gauge
   covariance: transport along the orbit separates physical directions from a
-  choice of representative.>><sf-slide-figure|<image|../../resources/wilson-ito/sigma-tangent-space.png|36em|||><sf-slide-caption|Sigma-model
+  choice of representative.>><sf-slide-figure|<sf-accessible-image|For a
+  manifold-valued field, increments and noise are described in tangent spaces
+  while respecting the target geometry.|<image|../../resources/wilson-ito/sigma-tangent-space.png|36em|||>><sf-slide-caption|Sigma-model
   geometry: local forces are transported and averaged in the tangent space of
   the current field.>>>
 
   <section*|What is established, and what remains a programme>
+
+  <label|reading-7>
 
   <sf-status-grid|<sf-status-card-rigorous|<sf-status-label|Rigorous
   anchors><\itemize>
@@ -494,6 +533,8 @@
 
   <section*|Further reading>
 
+  <label|reading-8>
+
   The primary reference is the April 2026 manuscript
   <cite|BailleulChevyrevGubinelli2026>. For context, see the
   <notes-link|programme overview|programme.tm>, the
@@ -535,6 +576,8 @@
 
 <\initial>
   <\collection>
+    <associate|html-title|Stochastic observables and Wilson--Itô diffusions
+    -- StochFields>
     <associate|page-medium|papyrus>
     <associate|preamble|false>
   </collection>

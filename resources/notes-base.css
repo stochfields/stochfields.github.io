@@ -81,7 +81,7 @@
 
 html {
     background-color: #f4f7f9;
-    font-size: 18px;
+    font-size: 19px;
 }
 
 body {
@@ -135,7 +135,7 @@ h2 {
     color: var(--color-title);
     font-family: var(--title-family);
     font-weight: bold;
-    font-size: 1.45rem;
+    font-size: 1.55rem;
     margin-top: 1.8em;
     margin-bottom: 0.5em;
 }
@@ -144,7 +144,7 @@ h3 {
     color: var(--color-title);
     font-family: var(--title-family);
     font-weight: bold;
-    font-size: 1.12rem;
+    font-size: 1.2rem;
     margin-top: 1.4em;
     margin-bottom: 0.5em;
 }
@@ -153,7 +153,7 @@ h4, h5, h6 {
     color: var(--color-title);
     font-family: var(--title-family);
     font-weight: bold;
-    font-size: 1rem;
+    font-size: 1.06rem;
     margin-top: 0.5em;
     margin-bottom: 0em;
 }
@@ -168,6 +168,12 @@ p, center {
     padding: 0px;
     padding-bottom: 0.17em;
     padding-top: 0.17em;
+}
+
+strong, b, dt {
+    color: var(--color-title);
+    font-family: var(--title-family);
+    font-weight: 700;
 }
 
 ul, ol, dl, di {
@@ -236,8 +242,9 @@ a:active, a:focus, a:hover {
 
 .notes-abstract {
     color: var(--color-muted);
-    font-size: 96%;
+    font-size: 1.02rem;
     font-style: italic;
+    line-height: 1.65;
     margin-bottom: 2.25em;
     max-width: 52rem;
 }
@@ -303,7 +310,19 @@ a:active, a:focus, a:hover {
     text-transform: uppercase;
 }
 
+.sf-contents {
+  margin: 1.25rem 0;
+  padding: 0.8rem 1rem;
+  border-left: 3px solid #7b719d;
+  background: #f5f3f8;
+  font-size: 0.9em;
+  line-height: 1.8;
+}
+
+.sf-contents a { white-space: normal; }
+
 .sf-title {
+    margin: 0;
     color: var(--color-title);
     font-family: var(--title-family);
     font-size: clamp(2.6rem, 7vw, 4.9rem);
@@ -632,6 +651,17 @@ a:active, a:focus, a:hover {
 
 .sf-grid .sf-card:last-child:nth-child(odd) {
     grid-column: 1 / -1;
+}
+
+.sf-research-directions dt {
+    border-left: 3px solid #d9b36d;
+    color: var(--color-link);
+    font-family: var(--title-family);
+    font-size: 1.16rem;
+    font-weight: 700;
+    letter-spacing: 0.005em;
+    margin: 0.85rem 0 0.25rem;
+    padding-left: 0.75rem;
 }
 
 .sf-card > p:first-child,

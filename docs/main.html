@@ -2,7 +2,7 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:x="https://www.texmacs.org/2002/extensions" xmlns:m="http://www.w3.org/1998/Math/MathML">
   <head>
-    <title>StochFields</title>
+    <title>Stochastic analysis of quantum fields &ndash; StochFields</title>
     <meta charset="utf-8" content="TeXmacs 2.1.4" name="generator"></meta>
     <link href="/resources/notes-base.css" type="text/css" rel="stylesheet"></link>
     <link href="/resources/favicon-32x32.png" rel="icon"></link>
@@ -24,9 +24,9 @@
         Paths to Quantum Field Theory</a>
       </div>
       <div class="sf-hero-copy">
-        <div class="sf-title">
-          Stochastic analysis of quantum fields
-        </div>
+        <p>
+          <h1 class="sf-title">Stochastic analysis of quantum fields</h1>
+        </p>
         <div class="sf-lead">
           StochFields explores stochastic analysis as a language for
           interacting fields: constructing their laws, understanding their
@@ -34,7 +34,7 @@
         </div>
       </div>
       <div class="sf-logo">
-        <img class="image" src="../resources/stochfields-logo-gradient-v4.png" width="288"></img>
+        <img class="image" src="../resources/stochfields-logo-gradient-v4.png" width="288" alt="StochFields"></img>
       </div>
     </div>
     <div class="notes-abstract">
@@ -43,7 +43,7 @@
       probability, and computation.
     </div>
     <div class="sf-slide-figure">
-      <img class="image" src="../resources/stochfields-quantisation-map-artistic.png" width="672"></img>
+      <img class="image" src="../resources/stochfields-quantisation-map-artistic.png" width="672" alt="Stochastic quantisation: a Gaussian source is mapped to an interacting Euclidean field through a renormalised solution map, controlled by SPDE theory."></img>
       <div class="sf-slide-caption">
         A Gaussian source of noise is carried to an interacting Euclidean
         field by a renormalised solution map, with (S)PDE theory providing
@@ -78,7 +78,7 @@
         <b>Probabilistic Paths to Quantum Field Theory</b><br />The Simons
         Collaboration brings together probability, analysis, and mathematical
         physics to develop a unified probabilistic foundation for Euclidean
-        QFT and its non-perturbative problems.<br /><a href="https://probabilistic-qft.org/">Visit the
+        QFT and its nonperturbative problems.<br /><a href="https://probabilistic-qft.org/">Visit the
         collaboration website</a>
       </div>
     </div>
@@ -95,23 +95,16 @@
     </p>
     <h2 id="auto-2">From measures to pathwise fields<span style="margin-left: 1em"></span></h2>
     <p>
-      Classical constructive field theory often starts from a Gaussian free
-      field and defines an interacting law through a renormalised Gibbs
-      weight. StochFields explores a complementary pathwise viewpoint. We seek
-      a measurable solution map \(\mathcal{I}\) such that
+      Can an interacting field be realised as a function of Gaussian noise?
+      StochFields studies such solution maps and the calculus of observables
+      they support, including when the interacting law is singular with
+      respect to its Gaussian reference. The programme connects this pathwise
+      viewpoint with locality, symmetry, and quantum reconstruction.
     </p>
-    <center>
-      \(\displaystyle \phi =\mathcal{I} (\xi), \qquad \mathcal{I}_{\#}
-      \mathbb{P}_{\xi} = \mu,\)
-    </center>
     <p>
-      where the source \(\xi\) is Gaussian noise and \(\mu\) is the law of the
-      interacting field. Such a representation remains meaningful even when
-      the target law and its Gaussian reference are mutually singular. It
-      opens a route to couplings, estimates, and a calculus of observables.
-      Constructing the map is only part of the task: locality, symmetry, and
-      the properties needed for quantum reconstruction must also be
-      established.
+      The <a href="programme/programme.html">programme overview</a> explains the mathematical
+      formulation and the complementary roles of singular SPDEs, stochastic
+      control, and renormalisation.
     </p>
     <h2 id="auto-3">Open research directions<span style="margin-left: 1em"></span></h2>
     <p>
@@ -120,103 +113,83 @@
       and parameters; they are research goals, not a list of completed
       constructions.
     </p>
-    <dl>
-      <p>
-        <dt>
-          An intrinsic calculus of fields and observables.
-        </dt>
-        <dd>
-          <p>
-            Which identities characterise a continuum field, and how can its
-            local observables be compared across resolutions? Connecting
-            stochastic calculus with short-distance operator products is part
-            of this question.
-          </p>
-        </dd>
-      </p>
-      <p>
-        <dt>
-          Scale, geometry, and universality.
-        </dt>
-        <dd>
-          <p>
-            How can stochastic methods and renormalisation explain common
-            continuum limits while preserving nonlinear symmetries? Gauge
-            fields and manifold-valued models motivate extensions beyond
-            scalar theories.
-          </p>
-        </dd>
-      </p>
-      <p>
-        <dt>
-          From local constructions to large-distance physics.
-        </dt>
-        <dd>
-          <p>
-            Which estimates survive cutoff removal, increasing volume, and
-            long stochastic times? The aim is to connect constructions to
-            phases, correlation decay, and mass generation, drawing on exact
-            information where available.
-          </p>
-        </dd>
-      </p>
-      <p>
-        <dt>
-          Beyond classical probability measures.
-        </dt>
-        <dd>
-          <p>
-            What calculus is needed for fermionic, operator-valued, or
-            complex fields? Each setting brings its own questions of
-            positivity, correctness, and quantum reconstruction.
-          </p>
-        </dd>
-      </p>
-      <p>
-        <dt>
-          Quantitative bridges between analysis and computation.
-        </dt>
-        <dd>
-          <p>
-            Can controlled approximations and rigorous error bounds turn
-            simulations and renormalisation calculations into reliable
-            information about fields and critical behaviour?
-          </p>
-        </dd>
-      </p>
-    </dl>
+    <div class="sf-research-directions">
+      <dl>
+        <p>
+          <dt>
+            An intrinsic calculus of fields and observables.
+          </dt>
+          <dd>
+            <p>
+              Which identities characterise a continuum field, and how can
+              its local observables be compared across resolutions? Connecting
+              stochastic calculus with short-distance operator products is
+              part of this question.
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            Scale, geometry, and universality.
+          </dt>
+          <dd>
+            <p>
+              How can stochastic methods and renormalisation explain common
+              continuum limits while preserving nonlinear symmetries? Gauge
+              fields and manifold-valued models motivate extensions beyond
+              scalar theories.
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            From local constructions to large-distance physics.
+          </dt>
+          <dd>
+            <p>
+              Which estimates survive cutoff removal, increasing volume, and
+              long stochastic times? The aim is to connect constructions to
+              phases, correlation decay, and mass generation, drawing on exact
+              information where available.
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            Beyond classical probability measures.
+          </dt>
+          <dd>
+            <p>
+              What calculus is needed for fermionic, operator-valued, or
+              complex fields? Each setting brings its own questions of
+              positivity, correctness, and quantum reconstruction.
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            Quantitative bridges between analysis and computation.
+          </dt>
+          <dd>
+            <p>
+              Can controlled approximations and rigorous error bounds turn
+              simulations and renormalisation calculations into reliable
+              information about fields and critical behaviour?
+            </p>
+          </dd>
+        </p>
+      </dl>
+    </div>
     <p>
       The <a href="programme/programme.html">programme overview</a> develops these questions, their
       connections, and the methods available to address them. Its thematic
       reviews separate established results from longer-term goals.
     </p>
-    <h2 id="auto-4">A shared approach<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-4">Research network<span style="margin-left: 1em"></span></h2>
     <p>
-      Singular SPDEs, stochastic control, and renormalisation offer
-      complementary ways to construct fields and follow their observables
-      across scales. Nonlinear PDE estimates address large fields and global
-      behaviour; geometry and noncommutative probability guide extensions
-      beyond scalar models. The challenge is to connect these tools without
-      losing the locality, symmetry, or quantitative control that each problem
-      requires.
-    </p>
-    <div class="sf-callout">
-      A common aim: connect a construction of the field with a calculus of its
-      observables and an understanding of its behaviour across scales. A
-      robust estimate, an intrinsic characterisation, or a controlled
-      approximation can be as important a step as a new model.
-    </div>
-    <h2 id="auto-5">Research network<span style="margin-left: 1em"></span></h2>
-    <p>
-      The programme brings together its core team, current project
-      researchers, and collaborators across stochastic analysis, constructive
-      QFT, geometry, renormalisation, gauge theory, and noncommutative
-      probability. The people page maintains the precise, dated roster and
-      links to public profiles.
-    </p>
-    <p>
-      <a href="programme/programme.html">Programme and research topics</a> &sdot; <a href="people/people.html">People and
-      collaborations</a>
+      Meet the <a href="people/people.html">researchers and collaborators</a> working across
+      stochastic analysis, constructive QFT, geometry, and noncommutative
+      probability.
     </p>
     <p>
       

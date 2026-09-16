@@ -2,7 +2,8 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:x="https://www.texmacs.org/2002/extensions" xmlns:m="http://www.w3.org/1998/Math/MathML">
   <head>
-    <title>StochFields</title>
+    <title>Annotated review of recent stochastic quantisation &ndash;
+    StochFields</title>
     <meta charset="utf-8" content="TeXmacs 2.1.4" name="generator"></meta>
     <link href="/resources/notes-base.css" type="text/css" rel="stylesheet"></link>
     <link href="/resources/favicon-32x32.png" rel="icon"></link>
@@ -28,23 +29,37 @@
     <div class="notes-header">
       <p>
         [<a href="../main.html">home</a>] [<a href="./programme.html">programme</a>] [<a href="./qft-euclidean-qft.html">QFT/EQFT</a>]
-        [<a href="./stochastic-quantisation.html">SQ foundations</a>] [<a href="./stochastic-quantisation-literature.html">SQ literature</a>] [<a href="./complex-langevin-thimbles.html">complex
-        Langevin / thimbles</a>] [<a href="./wilson-ito.html">Wilson&ndash;Ito</a>] [<a href="./variational-method.html">variational
+        [<a href="./constructive-qft.html">constructive QFT</a>] [<a href="./stochastic-quantisation.html">SQ foundations</a>] [<a
+        href="./stochastic-quantisation-literature.html">SQ literature</a>] [<a href="./complex-langevin-thimbles.html">complex Langevin / thimbles</a>]
+        [<a href="./wilson-ito.html">Wilson&ndash;It&ocirc;</a>] [<a href="./variational-method.html">variational
         method</a>] [<a href="./probabilistic-qft.html">probabilistic QFT</a>] [<a href="./bibliography.html">bibliography</a>]<em
         class="notes-header-name">StochFields</em>
       </p>
     </div>
     <div class="sf-wide-banner">
-      <img class="image" src="../../resources/stochfields-stochastic-quantisation-literature-hero.png" width="768"></img>
+      <img class="image" src="../../resources/stochfields-stochastic-quantisation-literature-hero.png" width="768" alt=""></img>
     </div>
     <h1 id="auto-1">Annotated review of recent stochastic quantisation<span style="margin-left: 1em"></span></h1>
+    <p>
+      <font style="font-size: 90.0%">Editorial review: 16 September 2026. Historical snapshots
+      and manuscript versions are identified in the text.</font>
+    </p>
     <div class="notes-abstract">
       A structured review of forty-four works from 2016 to September 2026
       across scalar, elliptic, gauge, fermionic, hyperbolic, large-N,
       complex-Langevin, and computational directions.
     </div>
-    <h2 id="auto-2">1<span style="margin-left: 1em"></span>Part II: Annotated review of recent work<span
-    style="margin-left: 1em"></span></h2>
+    <p>
+      <nav aria-label="On this page"><div class="sf-contents">
+        <a href="#reading-1">Scalar polynomial and exponential fields</a>; <a href="#reading-2">Elliptic,
+        variational, and intrinsic formulations</a>; <a href="#reading-3">Gauge
+        fields</a>; <a href="#reading-4">Fermionic, mixed, and noncommutative fields</a>;
+        <a href="#reading-5">Large-\(N\) and mean-field limits</a>; <a href="#reading-6">Hyperbolic
+        stochastic quantisation and Gibbs dynamics</a>; <a href="#reading-7">Complex
+        Langevin (CL) and computational extensions</a>
+      </div></nav>
+    </p>
+    <h2 id="auto-2">1<span style="margin-left: 1em"></span>Annotated review of recent work<span style="margin-left: 1em"></span></h2>
     <p>
       <a id="sq-annotated"></a>
     </p>
@@ -61,6 +76,9 @@
     </p>
     <h3 id="auto-3">1.1<span style="margin-left: 1em"></span>Scalar polynomial and exponential
     fields<span style="margin-left: 1em"></span></h3>
+    <p>
+      <a id="reading-1"></a>
+    </p>
     <h4 id="auto-4"><div class="left-tab">
       Global elliptic and parabolic \(\Phi^4\) models 
     </div><div class="right-tab">
@@ -181,16 +199,20 @@
       Gubinelli and Meyer use a scale-decomposed forward&ndash;backward
       stochastic differential equation to construct the full-space
       sine&ndash;Gordon field for \(\beta^2 < 6 \pi\). The representation
-      yields large deviations, integrability and correlation information,
-      singularity relative to the Gaussian free field, and
-      Osterwalder&ndash;Schrader-type structural properties.
+      yields large deviations, integrability, and
+      Osterwalder&ndash;Schrader-type structural properties. At nonzero
+      interaction, finite-volume singularity relative to the Gaussian free
+      field holds for \(4 \pi \leq \beta^2 < 6 \pi\); below \(4 \pi\) the
+      finite-volume measure is absolutely continuous. Infinite-volume
+      uniqueness and exponential decay of correlations of bounded Lipschitz
+      local observables are proved at sufficiently small coupling.
     </div>
     <div class="sf-paper-outlook">
       The scale-dependent representation yields both a construction and
       quantitative information about the field. The endpoint \(6 \pi\) and the
-      full subcritical range below \(8 \pi\) are outside the result;
-      infinite-volume uniqueness also requires stability under local
-      perturbations.
+      full subcritical range below \(8 \pi\) are outside the result. Existence
+      at arbitrary coupling must be distinguished from the small-coupling
+      uniqueness and correlation estimates.
     </div>
     <h4 id="auto-11"><div class="left-tab">
       Decay of correlations for the exponential Euclidean field 
@@ -301,6 +323,9 @@
     </div>
     <h3 id="auto-17">1.2<span style="margin-left: 1em"></span>Elliptic, variational, and intrinsic
     formulations<span style="margin-left: 1em"></span></h3>
+    <p>
+      <a id="reading-2"></a>
+    </p>
     <h4 id="auto-18"><div class="left-tab">
       Elliptic stochastic quantisation and dimensional reduction 
     </div><div class="right-tab">
@@ -429,6 +454,9 @@
       uniform estimates.
     </div>
     <h3 id="auto-25">1.3<span style="margin-left: 1em"></span>Gauge fields<span style="margin-left: 1em"></span></h3>
+    <p>
+      <a id="reading-3"></a>
+    </p>
     <h4 id="auto-26"><div class="left-tab">
       An Abelian gauge theory 
     </div><div class="right-tab">
@@ -540,6 +568,9 @@
     </div>
     <h3 id="auto-32">1.4<span style="margin-left: 1em"></span>Fermionic, mixed, and noncommutative
     fields<span style="margin-left: 1em"></span></h3>
+    <p>
+      <a id="reading-4"></a>
+    </p>
     <h4 id="auto-33"><div class="left-tab">
       Grassmannian stochastic analysis and Euclidean fermions 
     </div><div class="right-tab">
@@ -628,11 +659,15 @@
     </div>
     <div class="sf-paper-outlook">
       The framework extends the local singular-SPDE calculus to noncommutative
-      settings. Concrete field constructions must additionally establish their
-      renormalised models, global estimates, and invariant states.
+      settings. To construct an equilibrium field with this calculus, one
+      still needs convergence of the renormalised model, non-explosion, and an
+      invariant state.
     </div>
     <h3 id="auto-38">1.5<span style="margin-left: 1em"></span>Large-\(N\) and mean-field limits<span
     style="margin-left: 1em"></span></h3>
+    <p>
+      <a id="reading-5"></a>
+    </p>
     <h4 id="auto-39"><div class="left-tab">
       The large-\(N\) \(O (N)\) linear sigma model 
     </div><div class="right-tab">
@@ -654,6 +689,9 @@
     </div>
     <h3 id="auto-40">1.6<span style="margin-left: 1em"></span>Hyperbolic stochastic quantisation and
     Gibbs dynamics<span style="margin-left: 1em"></span></h3>
+    <p>
+      <a id="reading-6"></a>
+    </p>
     <h4 id="auto-41"><div class="left-tab">
       Renormalised two-dimensional stochastic nonlinear waves 
     </div><div class="right-tab">
@@ -686,7 +724,8 @@
     <div class="sf-paper-outlook">
       Random operators and dispersive estimates replace smoothing mechanisms
       available in parabolic equations. The theorem is local and periodic;
-      global control needs further information about energy or equilibrium.
+      extending it globally requires estimates controlling the nonlinear
+      remainder over long times.
     </div>
     <h4 id="auto-43"><div class="left-tab">
       Global two-dimensional stochastic nonlinear-wave dynamics 
@@ -744,6 +783,9 @@
     </div>
     <h3 id="auto-46">1.7<span style="margin-left: 1em"></span>Complex Langevin (CL) and computational
     extensions<span style="margin-left: 1em"></span></h3>
+    <p>
+      <a id="reading-7"></a>
+    </p>
     <p>
       For a conceptual introduction and a fuller review of correctness,
       kernels, and contour geometry, see <a href="complex-langevin-thimbles.html">Complex Langevin and
@@ -1070,8 +1112,8 @@
             <p>
               <a id="bib-SeilerSextyStamatescu2024"></a>E.&nbsp;Seiler, D.&nbsp;Sexty, and
               I.-O.&nbsp;Stamatescu. Complex langevin: correctness criteria,
-              boundary terms, and spectrum. <i>Physical Review D</i>,
-              109:14509, 2024. <a href="https://doi.org/10.1103/PhysRevD.109.014509">10.1103/PhysRevD.109.014509</a>
+              boundary terms, and spectrum. <i>Physical Review D</i>, 109,
+              2024. Article 014509. <a href="https://doi.org/10.1103/PhysRevD.109.014509">10.1103/PhysRevD.109.014509</a>
             </p>
           </dd>
         </p>

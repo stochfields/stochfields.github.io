@@ -22,7 +22,7 @@
 
   <notes-header>
 
-  <sf-wide-banner|<image|../../resources/stochfields-bibliography-hero.png|48em|||>>
+  <sf-wide-banner|<sf-accessible-image||<image|../../resources/stochfields-bibliography-hero.png|48em|||>>>
 
   <chapter*|Bibliography>
 
@@ -31,7 +31,7 @@
 
   <nocite|*>
 
-  <bibliography|bib|tm-publist|stochfields-review.bib|<\bib-list|265>
+  <bibliography|bib|tm-publist|stochfields-review.bib|<\bib-list|275>
     <bibitem*|1><bib-year-section|2026><label|bib-Wang2026>L.<nbsp>Wang.
     <newblock>Stochastic quantization as optimal control.
     <newblock>2026.<newblock> <newblock><hlink|10.48550/arXiv.2607.21436|https://doi.org/10.48550/arXiv.2607.21436>
@@ -227,8 +227,8 @@
     <bibitem*|33><label|bib-BoguslavskiHotzyMuller2025>K.<nbsp>Boguslavski,
     P.<nbsp>Hotzy<localize|, and >D.<nbsp>I.<nbsp>Müller. <newblock>Lefschetz
     thimble-inspired weight regularizations for complex langevin simulations.
-    <newblock><with|font-shape|italic|SciPost Physics>, 18(3):92,
-    2025.<newblock> <newblock><hlink|10.21468/SciPostPhys.18.3.092|https://doi.org/10.21468/SciPostPhys.18.3.092>
+    <newblock><with|font-shape|italic|SciPost Physics>, 18(3), 2025.
+    <newblock>Article 092.<newblock> <newblock><hlink|10.21468/SciPostPhys.18.3.092|https://doi.org/10.21468/SciPostPhys.18.3.092>
 
     <bibitem*|34><label|bib-BarashkovGunaratnam2025>N.<nbsp>Barashkov<localize|
     and >T.<nbsp>S.<nbsp>Gunaratnam. <newblock>The Markov property for
@@ -268,8 +268,8 @@
     <bibitem*|40><label|bib-SeilerSextyStamatescu2024>E.<nbsp>Seiler,
     D.<nbsp>Sexty<localize|, and >I.-O.<nbsp>Stamatescu. <newblock>Complex
     langevin: correctness criteria, boundary terms, and spectrum.
-    <newblock><with|font-shape|italic|Physical Review D>, 109:14509,
-    2024.<newblock> <newblock><hlink|10.1103/PhysRevD.109.014509|https://doi.org/10.1103/PhysRevD.109.014509>
+    <newblock><with|font-shape|italic|Physical Review D>, 109, 2024.
+    <newblock>Article 014509.<newblock> <newblock><hlink|10.1103/PhysRevD.109.014509|https://doi.org/10.1103/PhysRevD.109.014509>
 
     <bibitem*|41><label|bib-RobertExponentialNLS2024>T.<nbsp>Robert.
     <newblock>Invariant Gibbs measure for a Schrödinger equation with
@@ -692,7 +692,8 @@
     G.<nbsp>Basar, P.<nbsp>F.<nbsp>Bedaque<localize|, and
     >N.<nbsp>C.<nbsp>Warrington. <newblock>Complex paths around the sign
     problem. <newblock><with|font-shape|italic|Reviews of Modern Physics>,
-    94:15006, 2022.<newblock> <newblock><hlink|10.1103/RevModPhys.94.015006|https://doi.org/10.1103/RevModPhys.94.015006>
+    94, 2022. <newblock>Article 015006.<newblock>
+    <newblock><hlink|10.1103/RevModPhys.94.015006|https://doi.org/10.1103/RevModPhys.94.015006>
 
     <bibitem*|112><label|bib-albeverioConstructionNonGaussianRotationinvariant2022>S.<nbsp>Albeverio<localize|
     and >S.<nbsp>Kusuoka. <newblock>Construction of a non-Gaussian and
@@ -801,230 +802,236 @@
     [math-ph]>, dec 2021. <newblock>ArXiv: 2108.12664.<newblock>
     <newblock><slink|http://arxiv.org/abs/2108.12664>
 
-    <bibitem*|129><label|bib-albeverio2019elliptic>S.<nbsp>Albeverio,
+    <bibitem*|129><label|bib-BahnsFredenhagenRejzner2021>D.<nbsp>Bahns,
+    K.<nbsp>Fredenhagen<localize|, and >K.<nbsp>Rejzner. <newblock>Local nets
+    of von Neumann algebras in the Sine--Gordon model.
+    <newblock><with|font-shape|italic|Communications in Mathematical
+    Physics>, 383:1\U33, 2021.<newblock> <newblock><hlink|10.1007/s00220-021-03961-y|https://doi.org/10.1007/s00220-021-03961-y>
+
+    <bibitem*|130><label|bib-albeverio2019elliptic>S.<nbsp>Albeverio,
     F.<nbsp>C.<nbsp>De Vecchi<localize|, and >M.<nbsp>Gubinelli.
     <newblock>The elliptic stochastic quantization of some two dimensional
     Euclidean QFTs. <newblock><with|font-shape|italic|Annales de l'Institut
     Henri Poincaré, Probabilités et Statistiques>, 57(4):2372\U2414,
     2021.<newblock> <newblock><hlink|10.1214/20-AIHP1145|https://doi.org/10.1214/20-AIHP1145>
 
-    <bibitem*|130><label|bib-AizenmanDuminilCopin2021>M.<nbsp>Aizenman<localize|
+    <bibitem*|131><label|bib-AizenmanDuminilCopin2021>M.<nbsp>Aizenman<localize|
     and >H.<nbsp>Duminil-Copin. <newblock>Marginal triviality of the scaling
     limits of critical 4d Ising and <math|\<phi\><rsup|4><rsub|4>> models.
     <newblock><with|font-shape|italic|Annals of Mathematics>,
     194(1):163\U235, 2021.<newblock> <newblock><hlink|10.4007/annals.2021.194.1.3|https://doi.org/10.4007/annals.2021.194.1.3>
 
-    <bibitem*|131><bib-year-section|2020><label|bib-ShenSmithZhuZhu2020>H.<nbsp>Shen,
+    <bibitem*|132><bib-year-section|2020><label|bib-ShenSmithZhuZhu2020>H.<nbsp>Shen,
     S.<nbsp>A.<nbsp>Smith, R.<nbsp>Zhu<localize|, and >X.<nbsp>Zhu.
     <newblock>Large <math|N> limit of the O(<math|N>) linear sigma model via
     stochastic quantization. <newblock>2020.<newblock>
     <newblock><hlink|10.48550/arXiv.2005.09279|https://doi.org/10.48550/arXiv.2005.09279>
 
-    <bibitem*|132><label|bib-Seiler2020BoundaryTerms>E.<nbsp>Seiler.
+    <bibitem*|133><label|bib-Seiler2020BoundaryTerms>E.<nbsp>Seiler.
     <newblock>Complex langevin: boundary terms at poles.
-    <newblock><with|font-shape|italic|Physical Review D>, 102:94507,
-    2020.<newblock> <newblock><hlink|10.1103/PhysRevD.102.094507|https://doi.org/10.1103/PhysRevD.102.094507>
+    <newblock><with|font-shape|italic|Physical Review D>, 102, 2020.
+    <newblock>Article 094507.<newblock> <newblock><hlink|10.1103/PhysRevD.102.094507|https://doi.org/10.1103/PhysRevD.102.094507>
 
-    <bibitem*|133><label|bib-OhRobertTzvetkovWang2020>T.<nbsp>Oh,
+    <bibitem*|134><label|bib-OhRobertTzvetkovWang2020>T.<nbsp>Oh,
     T.<nbsp>Robert, N.<nbsp>Tzvetkov<localize|, and >Y.<nbsp>Wang.
     <newblock>Stochastic quantization of Liouville conformal field theory.
     <newblock>2020.<newblock> <newblock><hlink|10.48550/arXiv.2004.04194|https://doi.org/10.48550/arXiv.2004.04194>
 
-    <bibitem*|134><label|bib-MW20>A.<nbsp>Moinat<localize| and
+    <bibitem*|135><label|bib-MW20>A.<nbsp>Moinat<localize| and
     >H.<nbsp>Weber. <newblock>Space-time localisation for the dynamic
     <math|\<Phi\><rsup|4><rsub|3>> model.
     <newblock><with|font-shape|italic|Comm. Pure Appl. Math.>,
     73(12):2519\U2555, 2020.<newblock> <newblock><hlink|10.1002/cpa.21925|https://doi.org/10.1002/cpa.21925>
 
-    <bibitem*|135><label|bib-KupiainenRhodesVargas2020>A.<nbsp>Kupiainen,
+    <bibitem*|136><label|bib-KupiainenRhodesVargas2020>A.<nbsp>Kupiainen,
     R.<nbsp>Rhodes<localize|, and >V.<nbsp>Vargas. <newblock>Integrability of
     Liouville theory: proof of the DOZZ formula.
     <newblock><with|font-shape|italic|Annals of Mathematics>, 191(1):81\U166,
     2020.<newblock> <newblock><hlink|10.4007/annals.2020.191.1.2|https://doi.org/10.4007/annals.2020.191.1.2>
 
-    <bibitem*|136><label|bib-GuillarmouKupiainenRhodesVargas2020>C.<nbsp>Guillarmou,
+    <bibitem*|137><label|bib-GuillarmouKupiainenRhodesVargas2020>C.<nbsp>Guillarmou,
     A.<nbsp>Kupiainen, R.<nbsp>Rhodes<localize|, and >V.<nbsp>Vargas.
     <newblock>Conformal bootstrap in Liouville theory.
     <newblock>2020.<newblock> <newblock><hlink|10.48550/arXiv.2005.11530|https://doi.org/10.48550/arXiv.2005.11530>
 
-    <bibitem*|137><label|bib-GubinelliKochOhTolomeo2020>M.<nbsp>Gubinelli,
+    <bibitem*|138><label|bib-GubinelliKochOhTolomeo2020>M.<nbsp>Gubinelli,
     H.<nbsp>Koch, T.<nbsp>Oh<localize|, and >L.<nbsp>Tolomeo.
     <newblock>Global dynamics for the two-dimensional stochastic nonlinear
     wave equations. <newblock>2020.<newblock>
     <newblock><hlink|10.48550/arXiv.2005.10570|https://doi.org/10.48550/arXiv.2005.10570>
 
-    <bibitem*|138><label|bib-BarashkovGubinelli2020>N.<nbsp>Barashkov<localize|
+    <bibitem*|139><label|bib-BarashkovGubinelli2020>N.<nbsp>Barashkov<localize|
     and >M.<nbsp>Gubinelli. <newblock>A variational method for
     <math|\<Phi\><rsup|4><rsub|3>>. <newblock><with|font-shape|italic|Duke
     Mathematical Journal>, 169(17):3339\U3415, 2020.<newblock>
     <newblock><hlink|10.1215/00127094-2020-0029|https://doi.org/10.1215/00127094-2020-0029>
 
-    <bibitem*|139><label|bib-AlbeverioDeVecchiGubinelli2020>S.<nbsp>Albeverio,
+    <bibitem*|140><label|bib-AlbeverioDeVecchiGubinelli2020>S.<nbsp>Albeverio,
     F.<nbsp>C.<nbsp>De Vecchi<localize|, and >M.<nbsp>Gubinelli.
     <newblock>Elliptic stochastic quantization.
     <newblock><with|font-shape|italic|The Annals of Probability>,
     48(4):1693\U1741, 2020.<newblock> <newblock><hlink|10.1214/19-AOP1404|https://doi.org/10.1214/19-AOP1404>
 
-    <bibitem*|140><label|bib-AlbeverioBorasiDeVecchiGubinelli2020>S.<nbsp>Albeverio,
+    <bibitem*|141><label|bib-AlbeverioBorasiDeVecchiGubinelli2020>S.<nbsp>Albeverio,
     L.<nbsp>Borasi, F.<nbsp>C.<nbsp>De Vecchi<localize|, and
     >M.<nbsp>Gubinelli. <newblock>Grassmannian stochastic analysis and the
     stochastic quantization of Euclidean fermions. <newblock>2020.<newblock>
     <newblock><hlink|10.48550/arXiv.2004.09637|https://doi.org/10.48550/arXiv.2004.09637>
 
-    <bibitem*|141><bib-year-section|2019><label|bib-martinParacontrolledDistributionsBravais2019>J.<nbsp>Martin<localize|
+    <bibitem*|142><bib-year-section|2019><label|bib-martinParacontrolledDistributionsBravais2019>J.<nbsp>Martin<localize|
     and >N.<nbsp>Perkowski. <newblock>Paracontrolled distributions on Bravais
     lattices and weak universality of the 2d parabolic Anderson model.
     <newblock><with|font-shape|italic|Annales de l'Institut Henri Poincaré,
     Probabilités et Statistiques>, 55(4), nov 2019.<newblock>
     <newblock><hlink|10.1214/18-AIHP942|https://doi.org/10.1214/18-AIHP942>
 
-    <bibitem*|142><label|bib-HoshinoKawabiKusuoka2019>M.<nbsp>Hoshino,
+    <bibitem*|143><label|bib-HoshinoKawabiKusuoka2019>M.<nbsp>Hoshino,
     H.<nbsp>Kawabi<localize|, and >S.<nbsp>Kusuoka. <newblock>Stochastic
     quantization associated with the <math|exp
     <around|(|\<Phi\>|)><rsub|2>>-Quantum field model driven by space\Utime
     white noise on the torus. <newblock>2019.<newblock>
     <newblock><hlink|10.48550/arXiv.1907.07921|https://doi.org/10.48550/arXiv.1907.07921>
 
-    <bibitem*|143><label|bib-furlan2019weak>M.<nbsp>Furlan<localize| and
+    <bibitem*|144><label|bib-furlan2019weak>M.<nbsp>Furlan<localize| and
     >M.<nbsp>Gubinelli. <newblock>Weak universality for a class of 3d
     stochastic reaction\Udiffusion models.
     <newblock><with|font-shape|italic|Probability Theory and Related Fields>,
     173(3-4):1099\U1164, 2019.<newblock> <newblock>
 
-    <bibitem*|144><label|bib-corwin_recent_2019>I.<nbsp>Corwin<localize| and
+    <bibitem*|145><label|bib-corwin_recent_2019>I.<nbsp>Corwin<localize| and
     >H.<nbsp>Shen. <newblock>Some recent progress in singular stochastic
     partial differential equations. <newblock><with|font-shape|italic|Bulletin
     of the American Mathematical Society>, 57(3):409\U454, sep
     2019.<newblock> <newblock><hlink|10.1090/bull/1670|https://doi.org/10.1090/bull/1670>
 
-    <bibitem*|145><label|bib-brunedAlgebraicRenormalisationRegularity2019>Y.<nbsp>Bruned,
+    <bibitem*|146><label|bib-brunedAlgebraicRenormalisationRegularity2019>Y.<nbsp>Bruned,
     M.<nbsp>Hairer<localize|, and >L.<nbsp>Zambotti. <newblock>Algebraic
     renormalisation of regularity structures.
     <newblock><with|font-shape|italic|Inventiones mathematicae>,
     215(3):1039\U1156, mar 2019.<newblock>
     <newblock><hlink|10.1007/s00222-018-0841-x|https://doi.org/10.1007/s00222-018-0841-x>
 
-    <bibitem*|146><label|bib-bailleulHighOrderParacontrolled2019>I.<nbsp>Bailleul<localize|
+    <bibitem*|147><label|bib-bailleulHighOrderParacontrolled2019>I.<nbsp>Bailleul<localize|
     and >F.<nbsp>Bernicot. <newblock>High order paracontrolled calculus.
     <newblock><with|font-shape|italic|Forum of Mathematics, Sigma>, 7,
     2019.<newblock> <newblock><hlink|10.1017/fms.2019.44|https://doi.org/10.1017/fms.2019.44>
 
-    <bibitem*|147><bib-year-section|2018><label|bib-zhuWeakUniversalityDynamical2018>R.<nbsp>Zhu<localize|
+    <bibitem*|148><bib-year-section|2018><label|bib-zhuWeakUniversalityDynamical2018>R.<nbsp>Zhu<localize|
     and >X.<nbsp>Zhu. <newblock>Weak universality of the dynamical
     <math|\<Phi\><rsup|4><rsub|3>> model on the whole space.
     <newblock><with|font-shape|italic|ArXiv:1811.01367 [math]>, nov
     2018.<newblock> <newblock><hlink|10.48550/arXiv.1811.01367|https://doi.org/10.48550/arXiv.1811.01367>
 
-    <bibitem*|148><label|bib-zhu_dirichlet_2017>R.<nbsp>Zhu<localize| and
+    <bibitem*|149><label|bib-zhu_dirichlet_2017>R.<nbsp>Zhu<localize| and
     >X.<nbsp>Zhu. <newblock>Dirichlet form associated with the
     <math|\<phi\><rsup|4><rsub|3>> model.
     <newblock><with|font-shape|italic|Electronic Journal of Probability>,
     23(0), 2018. <newblock><hlink||Https://doi.org/10.1214/18-EJP207>10.1214/18-EJP207.<newblock>
     <newblock><hlink|10.1214/18-EJP207|https://doi.org/10.1214/18-EJP207>
 
-    <bibitem*|149><label|bib-ZZ18>R.<nbsp>Zhu<localize| and >X.<nbsp>Zhu.
+    <bibitem*|150><label|bib-ZZ18>R.<nbsp>Zhu<localize| and >X.<nbsp>Zhu.
     <newblock>Lattice approximation to the dynamical
     <math|\<phi\><rsup|4><rsub|3>> model.
     <newblock><with|font-shape|italic|The Annals of Probability>,
     46(1):397\U455, 2018. <newblock><hlink||Https://doi.org/10.1214/17-AOP1188>10.1214/17-AOP1188.<newblock>
     <newblock><hlink|10.1214/17-AOP1188|https://doi.org/10.1214/17-AOP1188>
 
-    <bibitem*|150><label|bib-tsatsoulisSpectralGapStochastic2018>P.<nbsp>Tsatsoulis<localize|
+    <bibitem*|151><label|bib-tsatsoulisSpectralGapStochastic2018>P.<nbsp>Tsatsoulis<localize|
     and >H.<nbsp>Weber. <newblock>Spectral gap for the stochastic
     quantization equation on the 2-dimensional torus.
     <newblock><with|font-shape|italic|Annales de l'Institut Henri Poincaré,
     Probabilités et Statistiques>, 54(3):1204\U1249, aug 2018.<newblock>
     <newblock><hlink|10.1214/17-AIHP837|https://doi.org/10.1214/17-AIHP837>
 
-    <bibitem*|151><label|bib-shenGlauberDynamics2D2018>H.<nbsp>Shen<localize|
+    <bibitem*|152><label|bib-shenGlauberDynamics2D2018>H.<nbsp>Shen<localize|
     and >H.<nbsp>Weber. <newblock>Glauber dynamics of 2D Kac-Blume-Capel
     model and their stochastic PDE limits.
     <newblock><with|font-shape|italic|Journal of Functional Analysis>,
     275(6):1321\U1367, 2018.<newblock> <newblock><hlink|10.1016/j.jfa.2017.12.014|https://doi.org/10.1016/j.jfa.2017.12.014>
 
-    <bibitem*|152><label|bib-Shen2018>H.<nbsp>Shen. <newblock>Stochastic
+    <bibitem*|153><label|bib-Shen2018>H.<nbsp>Shen. <newblock>Stochastic
     quantization of an Abelian gauge theory. <newblock>2018.<newblock>
     <newblock><hlink|10.48550/arXiv.1801.04596|https://doi.org/10.48550/arXiv.1801.04596>
 
-    <bibitem*|153><label|bib-hairer_large_scale_2018>M.<nbsp>Hairer<localize|
+    <bibitem*|154><label|bib-hairer_large_scale_2018>M.<nbsp>Hairer<localize|
     and >W.<nbsp>Xu. <newblock>Large-scale behavior of three-dimensional
     continuous phase coexistence models. <newblock><with|font-shape|italic|Communications
     on Pure and Applied Mathematics>, 71(4):688\U746, 2018.
     <newblock><hlink||Https://doi.org/10.1002/cpa.21738>10.1002/cpa.21738.<newblock>
     <newblock><hlink|10.1002/cpa.21738|https://doi.org/10.1002/cpa.21738>
 
-    <bibitem*|154><label|bib-HairerMattingly2018>M.<nbsp>Hairer<localize| and
+    <bibitem*|155><label|bib-HairerMattingly2018>M.<nbsp>Hairer<localize| and
     >J.<nbsp>C.<nbsp>Mattingly. <newblock>The strong Feller property for
     singular stochastic PDEs. <newblock><with|font-shape|italic|The Annals of
     Probability>, 46(3):1474\U1540, 2018.<newblock>
     <newblock><hlink|10.1214/17-AOP1210|https://doi.org/10.1214/17-AOP1210>
 
-    <bibitem*|155><label|bib-hairer_discretisations_2018>M.<nbsp>Hairer<localize|
+    <bibitem*|156><label|bib-hairer_discretisations_2018>M.<nbsp>Hairer<localize|
     and >K.<nbsp>Matetski. <newblock>Discretisations of rough stochastic
     PDEs. <newblock><with|font-shape|italic|The Annals of Probability>,
     46(3):1651\U1709, 2018. <newblock><hlink||Https://doi.org/10.1214/17-AOP1212>10.1214/17-AOP1212.<newblock>
     <newblock><hlink|10.1214/17-AOP1212|https://doi.org/10.1214/17-AOP1212>
 
-    <bibitem*|156><label|bib-hairer_tightness_2018>M.<nbsp>Hairer<localize|
+    <bibitem*|157><label|bib-hairer_tightness_2018>M.<nbsp>Hairer<localize|
     and >M.<nbsp>Iberti. <newblock>Tightness of the Ising-Kac model on the
     two-dimensional torus. <newblock><with|font-shape|italic|Journal of
     Statistical Physics>, 171(4):632\U655, 2018.
     <newblock><hlink||Https://doi.org/10.1007/s10955-018-2033-x>10.1007/s10955-018-2033-x.<newblock>
     <newblock><hlink|10.1007/s10955-018-2033-x|https://doi.org/10.1007/s10955-018-2033-x>
 
-    <bibitem*|157><label|bib-GubinelliKochOh2018>M.<nbsp>Gubinelli,
+    <bibitem*|158><label|bib-GubinelliKochOh2018>M.<nbsp>Gubinelli,
     H.<nbsp>Koch<localize|, and >T.<nbsp>Oh. <newblock>Renormalization of the
     two-dimensional stochastic nonlinear wave equations.
     <newblock><with|font-shape|italic|Transactions of the American
     Mathematical Society>, 370:7335\U7359, 2018.<newblock>
     <newblock><hlink|10.1090/tran/7452|https://doi.org/10.1090/tran/7452>
 
-    <bibitem*|158><label|bib-GubinelliHofmanova2018>M.<nbsp>Gubinelli<localize|
+    <bibitem*|159><label|bib-GubinelliHofmanova2018>M.<nbsp>Gubinelli<localize|
     and >M.<nbsp>Hofmanová. <newblock>Global solutions to elliptic and
     parabolic <math|\<Phi\><rsup|4>> models in Euclidean space.
     <newblock>2018.<newblock> <newblock><hlink|10.48550/arXiv.1804.11253|https://doi.org/10.48550/arXiv.1804.11253>
 
-    <bibitem*|159><label|bib-gubinelliPanoramaSingularSPDEs2018>M.<nbsp>Gubinelli.
+    <bibitem*|160><label|bib-gubinelliPanoramaSingularSPDEs2018>M.<nbsp>Gubinelli.
     <newblock>A panorama of singular SPDEs. <newblock><localize|In
     ><with|font-shape|italic|Proc. Int. Cong. of Math>,
     <localize|volume><nbsp>2, <localize|pages >2277\U2304. 2018.<newblock>
     <newblock>
 
-    <bibitem*|160><label|bib-chandraDynamicalSineGordonModel2018>A.<nbsp>Chandra,
+    <bibitem*|161><label|bib-chandraDynamicalSineGordonModel2018>A.<nbsp>Chandra,
     M.<nbsp>Hairer<localize|, and >H.<nbsp>Shen. <newblock>The dynamical
     sine-Gordon model in the full subcritical regime.
     <newblock><with|font-shape|italic|ArXiv:1808.02594 [math-ph]>, aug
     2018.<newblock> <newblock><hlink|10.48550/arXiv.1808.02594|https://doi.org/10.48550/arXiv.1808.02594>
 
-    <bibitem*|161><bib-year-section|2017><label|bib-zhangBackwardStochasticDifferential2017>J.<nbsp>Zhang.
+    <bibitem*|162><bib-year-section|2017><label|bib-zhangBackwardStochasticDifferential2017>J.<nbsp>Zhang.
     <newblock><with|font-shape|italic|Backward Stochastic Differential
     Equations>, <localize|volume><nbsp>86<localize| of
     ><with|font-shape|italic|Probability Theory and Stochastic Modelling>.
     <newblock>Springer New York, New York, NY, 2017.<newblock>
     <newblock><hlink|10.1007/978-1-4939-7256-2|https://doi.org/10.1007/978-1-4939-7256-2>
 
-    <bibitem*|162><label|bib-shenWeakUniversalityDynamical2017>H.<nbsp>Shen<localize|
+    <bibitem*|163><label|bib-shenWeakUniversalityDynamical2017>H.<nbsp>Shen<localize|
     and >W.<nbsp>Xu. <newblock>Weak universality of dynamical
     <math|\<Phi\><rsup|4><rsub|3>> : non-Gaussian noise.
     <newblock><with|font-shape|italic|Stochastics and Partial Differential
     Equations: Analysis and Computations>, oct 2017.<newblock>
     <newblock><hlink|10.1007/s40072-017-0107-4|https://doi.org/10.1007/s40072-017-0107-4>
 
-    <bibitem*|163><label|bib-rocknerRestrictedMarkovUniqueness2017>M.<nbsp>Röckner,
+    <bibitem*|164><label|bib-rocknerRestrictedMarkovUniqueness2017>M.<nbsp>Röckner,
     R.<nbsp>Zhu<localize|, and >X.<nbsp>Zhu. <newblock>Restricted Markov
     uniqueness for the stochastic quantization of
     <math|p<around|(|\<Phi\>|)><rsub|2>> and its applications.
     <newblock><with|font-shape|italic|Journal of Functional Analysis>,
     272(10):4263\U4303, 2017.<newblock> <newblock><hlink|10.1016/j.jfa.2017.01.023|https://doi.org/10.1016/j.jfa.2017.01.023>
 
-    <bibitem*|164><label|bib-rocknerErgodicityStochasticQuantization2017>M.<nbsp>Röckner,
+    <bibitem*|165><label|bib-rocknerErgodicityStochasticQuantization2017>M.<nbsp>Röckner,
     R.<nbsp>Zhu<localize|, and >X.<nbsp>Zhu. <newblock>Ergodicity for the
     stochastic quantization problems on the 2D-torus.
     <newblock><with|font-shape|italic|Communications in Mathematical
     Physics>, 352(3):1061\U1090, 2017.<newblock>
     <newblock><hlink|10.1007/s00220-017-2865-2|https://doi.org/10.1007/s00220-017-2865-2>
 
-    <bibitem*|165><label|bib-mourratConstructionPhiDiagrams2017>J.-C.<nbsp>Mourrat,
+    <bibitem*|166><label|bib-mourratConstructionPhiDiagrams2017>J.-C.<nbsp>Mourrat,
     H.<nbsp>Weber<localize|, and >W.<nbsp>Xu. <newblock>Construction of
     <math|\<Phi\><rsup|4><rsub|3>> diagrams for pedestrians.
     <newblock><localize|In ><with|font-shape|italic|From Particle Systems to
@@ -1032,68 +1039,68 @@
     ><with|font-shape|italic|Springer Proc. Math. Stat.>, <localize|pages
     >1\U46. Springer, Cham, 2017.<newblock> <newblock>
 
-    <bibitem*|166><label|bib-MourratWeber2017>J.-C.<nbsp>Mourrat<localize|
+    <bibitem*|167><label|bib-MourratWeber2017>J.-C.<nbsp>Mourrat<localize|
     and >H.<nbsp>Weber. <newblock>The dynamic <math|\<Phi\><rsup|4><rsub|3>>
     model comes down from infinity. <newblock><with|font-shape|italic|Communications
     in Mathematical Physics>, 356:673\U753, 2017.<newblock>
     <newblock><hlink|10.1007/s00220-017-2997-4|https://doi.org/10.1007/s00220-017-2997-4>
 
-    <bibitem*|167><label|bib-mourrat_convergence_2017>J.-C.<nbsp>Mourrat<localize|
+    <bibitem*|168><label|bib-mourrat_convergence_2017>J.-C.<nbsp>Mourrat<localize|
     and >H.<nbsp>Weber. <newblock>Convergence of the two-dimensional dynamic
     Ising-Kac model to <math|\<phi\><rsup|4><rsub|2>>.
     <newblock><with|font-shape|italic|Communications on Pure and Applied
     Mathematics>, 70(4):717\U812, 2017. <newblock><hlink||Https://doi.org/10.1002/cpa.21655>10.1002/cpa.21655.<newblock>
     <newblock><hlink|10.1002/cpa.21655|https://doi.org/10.1002/cpa.21655>
 
-    <bibitem*|168><label|bib-MW17>J.-C.<nbsp>Mourrat<localize| and
+    <bibitem*|169><label|bib-MW17>J.-C.<nbsp>Mourrat<localize| and
     >H.<nbsp>Weber. <newblock>Global well-posedness of the dynamic
     <math|\<Phi\><rsup|4>> model in the plane.
     <newblock><with|font-shape|italic|The Annals of Probability>,
     45(4):2398\U2476, 2017. <newblock><hlink||Https://doi.org/10.1214/16-AOP1116>10.1214/16-AOP1116.<newblock>
     <newblock><hlink|10.1214/16-AOP1116|https://doi.org/10.1214/16-AOP1116>
 
-    <bibitem*|169><label|bib-FukumaUmeda2017>M.<nbsp>Fukuma<localize| and
+    <bibitem*|170><label|bib-FukumaUmeda2017>M.<nbsp>Fukuma<localize| and
     >N.<nbsp>Umeda. <newblock>Parallel tempering algorithm for integration
     over lefschetz thimbles. <newblock><with|font-shape|italic|Progress of
-    Theoretical and Experimental Physics>, 2017(7):73\U1, 2017.<newblock>
-    <newblock><hlink|10.1093/ptep/ptx081|https://doi.org/10.1093/ptep/ptx081>
+    Theoretical and Experimental Physics>, 2017(7), 2017. <newblock>Article
+    073B01.<newblock> <newblock><hlink|10.1093/ptep/ptx081|https://doi.org/10.1093/ptep/ptx081>
 
-    <bibitem*|170><label|bib-fabbriStochasticOptimalControl2017>G.<nbsp>Fabbri,
+    <bibitem*|171><label|bib-fabbriStochasticOptimalControl2017>G.<nbsp>Fabbri,
     F.<nbsp>Gozzi<localize|, and >A.<nbsp>‘wikech.
     <newblock><with|font-shape|italic|Stochastic Optimal Control in Infinite
     Dimension>. <newblock>Springer International Publishing, 2017.<newblock>
     <newblock><hlink|10.1007/978-3-319-53067-3<rsub|<math|<with|font-family|rm|1>>>|https://doi.org/10.1007/978-3-319-53067-3<rsub|<math|<with|font-family|rm|1>>>>
 
-    <bibitem*|171><label|bib-AlbeverioKusuoka2017>S.<nbsp>Albeverio<localize|
+    <bibitem*|172><label|bib-AlbeverioKusuoka2017>S.<nbsp>Albeverio<localize|
     and >S.<nbsp>Kusuoka. <newblock>The invariant measure and the flow
     associated to the <math|\<Phi\><rsup|4><rsub|3>>-Quantum field model.
     <newblock>2017.<newblock> <newblock><hlink|10.48550/arXiv.1711.07108|https://doi.org/10.48550/arXiv.1711.07108>
 
-    <bibitem*|172><label|bib-AartsSeilerSextyStamatescu2017>G.<nbsp>Aarts,
+    <bibitem*|173><label|bib-AartsSeilerSextyStamatescu2017>G.<nbsp>Aarts,
     E.<nbsp>Seiler, D.<nbsp>Sexty<localize|, and >I.-O.<nbsp>Stamatescu.
     <newblock>Complex langevin dynamics and zeroes of the fermion
     determinant. <newblock><with|font-shape|italic|Journal of High Energy
     Physics>, 2017(5):44, 2017.<newblock>
     <newblock><hlink|10.1007/JHEP05(2017)044|https://doi.org/10.1007/JHEP05(2017)044>
 
-    <bibitem*|173><bib-year-section|2016><label|bib-ShimasakiNagataNishimura2016>S.<nbsp>Shimasaki,
+    <bibitem*|174><bib-year-section|2016><label|bib-ShimasakiNagataNishimura2016>S.<nbsp>Shimasaki,
     K.<nbsp>Nagata<localize|, and >J.<nbsp>Nishimura. <newblock>On the
     condition for correct convergence in the complex langevin method.
     <newblock>2016.<newblock> <newblock><hlink|10.48550/arXiv.1611.10170|https://doi.org/10.48550/arXiv.1611.10170>
 
-    <bibitem*|174><label|bib-Kupiainen_16>A.<nbsp>Kupiainen.
+    <bibitem*|175><label|bib-Kupiainen_16>A.<nbsp>Kupiainen.
     <newblock>Renormalization Group and Stochastic PDEs.
     <newblock><with|font-shape|italic|Annales Henri Poincaré>,
     17(3):497\U535, 2016. <newblock><hlink||Https://doi.org/10.1007/s00023-015-0408-y>10.1007/s00023-015-0408-y.<newblock>
     <newblock><hlink|10.1007/s00023-015-0408-y|https://doi.org/10.1007/s00023-015-0408-y>
 
-    <bibitem*|175><label|bib-hairerDynamicalSineGordonModel2016>M.<nbsp>Hairer<localize|
+    <bibitem*|176><label|bib-hairerDynamicalSineGordonModel2016>M.<nbsp>Hairer<localize|
     and >H.<nbsp>Shen. <newblock>The dynamical sine-Gordon model.
     <newblock><with|font-shape|italic|Communications in Mathematical
     Physics>, 341(3):933\U989, 2016.<newblock>
     <newblock><hlink|10.1007/s00220-015-2525-3|https://doi.org/10.1007/s00220-015-2525-3>
 
-    <bibitem*|176><label|bib-hairer_regularity_2016>M.<nbsp>Hairer.
+    <bibitem*|177><label|bib-hairer_regularity_2016>M.<nbsp>Hairer.
     <newblock>Regularity structures and the dynamical
     <math|\<phi\><rsup|4><rsub|3>> model. <newblock><localize|In
     ><with|font-shape|italic|Current developments in mathematics 2014>,
@@ -1101,12 +1108,12 @@
     <newblock><hlink||Https://mathscinet.ams.org/mathscinet-getitem?mr=3468250>MR3468250.<newblock>
     <newblock>
 
-    <bibitem*|177><label|bib-chandraAnalyticBPHZTheorem2016>A.<nbsp>Chandra<localize|
+    <bibitem*|178><label|bib-chandraAnalyticBPHZTheorem2016>A.<nbsp>Chandra<localize|
     and >M.<nbsp>Hairer. <newblock>An analytic BPHZ theorem for regularity
     structures. <newblock><with|font-shape|italic|ArXiv:1612.08138
     [math-ph]>, dec 2016.<newblock> <newblock><hlink|10.48550/arXiv.1612.08138|https://doi.org/10.48550/arXiv.1612.08138>
 
-    <bibitem*|178><label|bib-AlexandruEtAl2016>A.<nbsp>Alexandru,
+    <bibitem*|179><label|bib-AlexandruEtAl2016>A.<nbsp>Alexandru,
     G.<nbsp>Basar, P.<nbsp>F.<nbsp>Bedaque,
     G.<nbsp>W.<nbsp>Ridgway<localize|, and >N.<nbsp>C.<nbsp>Warrington.
     <newblock>Sign problem and monte carlo calculations beyond lefschetz
@@ -1114,82 +1121,83 @@
     Physics>, 2016(5):53, 2016.<newblock>
     <newblock><hlink|10.1007/JHEP05(2016)053|https://doi.org/10.1007/JHEP05(2016)053>
 
-    <bibitem*|179><bib-year-section|2015><label|bib-jaffe_stochastic_2015>A.<nbsp>Jaffe.
+    <bibitem*|180><bib-year-section|2015><label|bib-jaffe_stochastic_2015>A.<nbsp>Jaffe.
     <newblock>Stochastic quantization, reflection positivity, and quantum
     fields. <newblock><with|font-shape|italic|Journal of Statistical
     Physics>, 161(1):1\U15, 2015. <newblock><hlink||Https://doi.org/10.1007/s10955-015-1320-z>10.1007/s10955-015-1320-z.<newblock>
     <newblock><hlink|10.1007/s10955-015-1320-z|https://doi.org/10.1007/s10955-015-1320-z>
 
-    <bibitem*|180><label|bib-GubinelliImkellerPerkowski2015>M.<nbsp>Gubinelli,
+    <bibitem*|181><label|bib-GubinelliImkellerPerkowski2015>M.<nbsp>Gubinelli,
     P.<nbsp>Imkeller<localize|, and >N.<nbsp>Perkowski.
     <newblock>Paracontrolled distributions and singular PDEs.
-    <newblock><with|font-shape|italic|Forum of Mathematics, Pi>, 3:0,
-    2015.<newblock> <newblock><hlink|10.1017/fmp.2015.2|https://doi.org/10.1017/fmp.2015.2>
+    <newblock><with|font-shape|italic|Forum of Mathematics, Pi>, 3, 2015.
+    <newblock>Article e6.<newblock> <newblock><hlink|10.1017/fmp.2015.2|https://doi.org/10.1017/fmp.2015.2>
 
-    <bibitem*|181><bib-year-section|2014><label|bib-nelsonStochasticMechanicsRelativistic2014>E.<nbsp>Nelson.
+    <bibitem*|182><bib-year-section|2014><label|bib-nelsonStochasticMechanicsRelativistic2014>E.<nbsp>Nelson.
     <newblock>Stochastic mechanics of relativistic fields.
     <newblock><with|font-shape|italic|Journal of Physics: Conference Series>,
     504:12013, apr 2014.<newblock> <newblock><hlink|10.1088/1742-6596/504/1/012013|https://doi.org/10.1088/1742-6596/504/1/012013>
 
-    <bibitem*|182><label|bib-Hairer2014>M.<nbsp>Hairer. <newblock>A theory of
+    <bibitem*|183><label|bib-Hairer2014>M.<nbsp>Hairer. <newblock>A theory of
     regularity structures. <newblock><with|font-shape|italic|Inventiones
     Mathematicae>, 198:269\U504, 2014.<newblock>
     <newblock><hlink|10.1007/s00222-014-0505-4|https://doi.org/10.1007/s00222-014-0505-4>
 
-    <bibitem*|183><label|bib-Friz2014>P.<nbsp>Friz<localize| and
+    <bibitem*|184><label|bib-Friz2014>P.<nbsp>Friz<localize| and
     >M.<nbsp>Hairer. <newblock><with|font-shape|italic|A Course on Rough
     Paths>. <newblock>Springer, 2014.<newblock> <newblock>
 
-    <bibitem*|184><label|bib-AartsBongiovanniSeilerSexty2014>G.<nbsp>Aarts,
+    <bibitem*|185><label|bib-AartsBongiovanniSeilerSexty2014>G.<nbsp>Aarts,
     L.<nbsp>Bongiovanni, E.<nbsp>Seiler<localize|, and >D.<nbsp>Sexty.
     <newblock>Some remarks on lefschetz thimbles and complex langevin
     dynamics. <newblock><with|font-shape|italic|Journal of High Energy
     Physics>, 2014(10):159, 2014.<newblock>
     <newblock><hlink|10.1007/JHEP10(2014)159|https://doi.org/10.1007/JHEP10(2014)159>
 
-    <bibitem*|185><bib-year-section|2013><label|bib-hidaWhiteNoiseInfinite2013>T.<nbsp>Hida,
+    <bibitem*|186><bib-year-section|2013><label|bib-hidaWhiteNoiseInfinite2013>T.<nbsp>Hida,
     H.-H.<nbsp>Kuo, J.<nbsp>Potthoff<localize|, and >W.<nbsp>Streit.
     <newblock><with|font-shape|italic|White Noise: An Infinite Dimensional
     Calculus>. <newblock>Springer Science & Business Media, jun
     2013.<newblock> <newblock>
 
-    <bibitem*|186><label|bib-FujiiEtAl2013>H.<nbsp>Fujii, D.<nbsp>Honda,
+    <bibitem*|187><label|bib-FujiiEtAl2013>H.<nbsp>Fujii, D.<nbsp>Honda,
     M.<nbsp>Kato, Y.<nbsp>Kikukawa, S.<nbsp>Komatsu<localize|, and
     >T.<nbsp>Sano. <newblock>Hybrid monte carlo on lefschetz thimbles: a
     study of the residual sign problem. <newblock><with|font-shape|italic|Journal
     of High Energy Physics>, 2013(10):147, 2013.<newblock>
     <newblock><hlink|10.1007/JHEP10(2013)147|https://doi.org/10.1007/JHEP10(2013)147>
 
-    <bibitem*|187><label|bib-CatellierChouk2013>R.<nbsp>Catellier<localize|
+    <bibitem*|188><label|bib-CatellierChouk2013>R.<nbsp>Catellier<localize|
     and >K.<nbsp>Chouk. <newblock>Paracontrolled distributions and the
     3-dimensional stochastic quantization equation. <newblock>2013.<newblock>
     <newblock><hlink|10.48550/arXiv.1310.6869|https://doi.org/10.48550/arXiv.1310.6869>
 
-    <bibitem*|188><label|bib-AartsGiudiceSeiler2013>G.<nbsp>Aarts,
+    <bibitem*|189><label|bib-AartsGiudiceSeiler2013>G.<nbsp>Aarts,
     P.<nbsp>Giudice<localize|, and >E.<nbsp>Seiler. <newblock>Localised
     distributions and criteria for correctness in complex langevin dynamics.
     <newblock><with|font-shape|italic|Annals of Physics>, 337:238\U260,
     2013.<newblock> <newblock><hlink|10.1016/j.aop.2013.06.019|https://doi.org/10.1016/j.aop.2013.06.019>
 
-    <bibitem*|189><label|bib-AartsBongiovanniSeilerSextyStamatescu2013>G.<nbsp>Aarts,
+    <bibitem*|190><label|bib-AartsBongiovanniSeilerSextyStamatescu2013>G.<nbsp>Aarts,
     L.<nbsp>Bongiovanni, E.<nbsp>Seiler, D.<nbsp>Sexty<localize|, and
     >I.-O.<nbsp>Stamatescu. <newblock>Controlling complex langevin dynamics
     at finite density. <newblock><with|font-shape|italic|European Physical
     Journal A>, 49:89, 2013.<newblock> <newblock><hlink|10.1140/epja/i2013-13089-4|https://doi.org/10.1140/epja/i2013-13089-4>
 
-    <bibitem*|190><bib-year-section|2012><label|bib-summers_perspective_2012>S.<nbsp>J.<nbsp>Summers.
+    <bibitem*|191><bib-year-section|2012><label|bib-summers_perspective_2012>S.<nbsp>J.<nbsp>Summers.
     <newblock>A Perspective on Constructive Quantum Field Theory.
     <newblock><with|font-shape|italic|Fundamentals of physics, Encyclopedia
     of Life Support Systems (EOLSS)>, 2012.<newblock>
     <newblock><slink|http://arxiv.org/abs/1203.3991>
 
-    <bibitem*|191><label|bib-CristoforettiDiRenzoScorzato2012>M.<nbsp>Cristoforetti,
+    <bibitem*|192><label|bib-CristoforettiDiRenzoScorzato2012>M.<nbsp>Cristoforetti,
     F.<nbsp>Di Renzo<localize|, and >L.<nbsp>Scorzato. <newblock>New approach
     to the sign problem in quantum field theories: high density QCD on a
     lefschetz thimble. <newblock><with|font-shape|italic|Physical Review D>,
-    86:74506, 2012.<newblock> <newblock><hlink|10.1103/PhysRevD.86.074506|https://doi.org/10.1103/PhysRevD.86.074506>
+    86, 2012. <newblock>Article 074506.<newblock>
+    <newblock><hlink|10.1103/PhysRevD.86.074506|https://doi.org/10.1103/PhysRevD.86.074506>
 
-    <bibitem*|192><bib-year-section|2011><label|bib-Witten2011AnalyticContinuation>E.<nbsp>Witten.
+    <bibitem*|193><bib-year-section|2011><label|bib-Witten2011AnalyticContinuation>E.<nbsp>Witten.
     <newblock>Analytic continuation of Chern--Simons theory.
     <newblock><localize|In ><with|font-shape|italic|Chern\USimons Gauge
     Theory: 20 Years After>, <localize|volume><nbsp>50<localize| of
@@ -1197,43 +1205,63 @@
     <localize|pages >347\U446. American Mathematical Society, 2011.<newblock>
     <newblock><hlink|10.1090/amsip/050/19|https://doi.org/10.1090/amsip/050/19>
 
-    <bibitem*|193><label|bib-janMarkovPathsLoops2011>Y.<nbsp>L.<nbsp>Jan.
+    <bibitem*|194><label|bib-janMarkovPathsLoops2011>Y.<nbsp>L.<nbsp>Jan.
     <newblock><with|font-shape|italic|Markov Paths, Loops and Fields: École
     d'Été de Probabilités de Saint-Flour XXXVIII (2008)>. <newblock>Springer,
     Heidelberg; New York, 2011th edition<localize| edition>, jul
     2011.<newblock> <newblock>
 
-    <bibitem*|194><label|bib-Bahouri2011>H.<nbsp>Bahouri,
+    <bibitem*|195><label|bib-Bahouri2011>H.<nbsp>Bahouri,
     J.-Y.<nbsp>Chemin<localize|, and >R.<nbsp>Danchin.
     <newblock><with|font-shape|italic|Fourier analysis and nonlinear partial
     differential equations>. <newblock>Springer, 2011.<newblock> <newblock>
 
-    <bibitem*|195><bib-year-section|2010><label|bib-AartsSeilerStamatescu2010>G.<nbsp>Aarts,
+    <bibitem*|196><bib-year-section|2010><label|bib-AartsSeilerStamatescu2010>G.<nbsp>Aarts,
     E.<nbsp>Seiler<localize|, and >I.-O.<nbsp>Stamatescu. <newblock>The
     complex langevin method: when can it be trusted?
-    <newblock><with|font-shape|italic|Physical Review D>, 81:54508,
-    2010.<newblock> <newblock><hlink|10.1103/PhysRevD.81.054508|https://doi.org/10.1103/PhysRevD.81.054508>
+    <newblock><with|font-shape|italic|Physical Review D>, 81, 2010.
+    <newblock>Article 054508.<newblock> <newblock><hlink|10.1103/PhysRevD.81.054508|https://doi.org/10.1103/PhysRevD.81.054508>
 
-    <bibitem*|196><bib-year-section|2009><label|bib-bogachevEllipticParabolicEquations2009>V.<nbsp>I.<nbsp>Bogachev,
+    <bibitem*|197><bib-year-section|2009><label|bib-bogachevEllipticParabolicEquations2009>V.<nbsp>I.<nbsp>Bogachev,
     N.<nbsp>V.<nbsp>Krylov<localize|, and >M.<nbsp>Röckner.
     <newblock>Elliptic and parabolic equations for measures.
     <newblock><with|font-shape|italic|Russian Mathematical Surveys>,
     64(6):973\U1078, dec 2009.<newblock> <newblock><hlink|10.1070/RM2009v064n06ABEH004652|https://doi.org/10.1070/RM2009v064n06ABEH004652>
 
-    <bibitem*|197><bib-year-section|2008><label|bib-da_prato_stochastic_2008>G.<nbsp>Da
+    <bibitem*|198><label|bib-BenfattoFalcoMastropietro2009>G.<nbsp>Benfatto,
+    P.<nbsp>Falco<localize|, and >V.<nbsp>Mastropietro. <newblock>Massless
+    Sine--Gordon and massive Thirring models: proof of Coleman's equivalence.
+    <newblock><with|font-shape|italic|Communications in Mathematical
+    Physics>, 285(2):713\U762, 2009.<newblock>
+    <newblock><hlink|10.1007/s00220-008-0619-x|https://doi.org/10.1007/s00220-008-0619-x>
+
+    <bibitem*|199><bib-year-section|2008><label|bib-Lechner2008>G.<nbsp>Lechner.
+    <newblock>Construction of quantum field theories with factorizing
+    <math|S>-Matrices. <newblock><with|font-shape|italic|Communications in
+    Mathematical Physics>, 277(3):821\U860, 2008.<newblock>
+    <newblock><hlink|10.1007/s00220-007-0381-5|https://doi.org/10.1007/s00220-007-0381-5>
+
+    <bibitem*|200><label|bib-da_prato_stochastic_2008>G.<nbsp>Da
     Prato<localize| and >J.<nbsp>Zabczyk.
     <newblock><with|font-shape|italic|Stochastic Equations in Infinite
     Dimensions>. <newblock>Cambridge University Press, 2008.
     <newblock><hlink||Https://mathscinet.ams.org/mathscinet-getitem?mr=3236753>MR3236753.<newblock>
     <newblock>
 
-    <bibitem*|198><label|bib-albeverioRemarkNonequivalenceTimezero2008>S.<nbsp>Albeverio<localize|
+    <bibitem*|201><label|bib-albeverioRemarkNonequivalenceTimezero2008>S.<nbsp>Albeverio<localize|
     and >S.<nbsp>Liang. <newblock>A remark on the nonequivalence of the
     time-zero <math|\<phi\><rsup|4>>-measure with the free field measure.
     <newblock><with|font-shape|italic|Markov Processes and Related Fields>,
     14(1):159\U164, 2008.<newblock> <newblock>
 
-    <bibitem*|199><bib-year-section|2006><label|bib-albeverioRemarkIntegrationParts2006>S.<nbsp>Albeverio,
+    <bibitem*|202><bib-year-section|2007><label|bib-BenfattoFalcoMastropietro2007>G.<nbsp>Benfatto,
+    P.<nbsp>Falco<localize|, and >V.<nbsp>Mastropietro. <newblock>Functional
+    integral construction of the massive Thirring model: verification of
+    axioms and massless limit. <newblock><with|font-shape|italic|Communications
+    in Mathematical Physics>, 273(1):67\U118, 2007.<newblock>
+    <newblock><hlink|10.1007/s00220-007-0254-y|https://doi.org/10.1007/s00220-007-0254-y>
+
+    <bibitem*|203><bib-year-section|2006><label|bib-albeverioRemarkIntegrationParts2006>S.<nbsp>Albeverio,
     S.<nbsp>Liang<localize|, and >B.<nbsp>Zegarlinski. <newblock>Remark on
     the integration by parts formula for the
     <math|\<phi\><rsup|4><rsub|3>>-quantum field model.
@@ -1241,11 +1269,11 @@
     Probability and Related Topics>, 9(1):149\U154, 2006.<newblock>
     <newblock><hlink|10.1142/S0219025706002275|https://doi.org/10.1142/S0219025706002275>
 
-    <bibitem*|200><bib-year-section|2005><label|bib-guerraEuclideanFieldTheory2005>F.<nbsp>Guerra.
+    <bibitem*|204><bib-year-section|2005><label|bib-guerraEuclideanFieldTheory2005>F.<nbsp>Guerra.
     <newblock>Euclidean Field Theory. <newblock><with|font-shape|italic|ArXiv:math-ph/0510087>,
     oct 2005.<newblock> <newblock><hlink|10.48550/arXiv.math-ph/0510087|https://doi.org/10.48550/arXiv.math-ph/0510087>
 
-    <bibitem*|201><bib-year-section|2004><label|bib-Segal2004>G.<nbsp>Segal.
+    <bibitem*|205><bib-year-section|2004><label|bib-Segal2004>G.<nbsp>Segal.
     <newblock>The definition of conformal field theory.
     <newblock><localize|In >U.<nbsp>Tillmann<localize|, editor>,
     <with|font-shape|italic|Topology, Geometry and Quantum Field Theory>,
@@ -1254,125 +1282,125 @@
     Cambridge University Press, 2004.<newblock>
     <newblock><hlink|10.1017/CBO9780511526398.019|https://doi.org/10.1017/CBO9780511526398.019>
 
-    <bibitem*|202><label|bib-Dimock2004>J.<nbsp>Dimock. <newblock>Markov
+    <bibitem*|206><label|bib-Dimock2004>J.<nbsp>Dimock. <newblock>Markov
     quantum fields on a manifold. <newblock><with|font-shape|italic|Reviews
     in Mathematical Physics>, 16(2):243\U255, 2004.<newblock>
     <newblock><hlink|10.1142/S0129055X04001947|https://doi.org/10.1142/S0129055X04001947>
 
-    <bibitem*|203><bib-year-section|2003><label|bib-DaPratoDebussche2003>G.<nbsp>Da
+    <bibitem*|207><bib-year-section|2003><label|bib-DaPratoDebussche2003>G.<nbsp>Da
     Prato<localize| and >A.<nbsp>Debussche. <newblock>Strong solutions to the
     stochastic quantization equations. <newblock><with|font-shape|italic|The
     Annals of Probability>, 31(4):1900\U1916, 2003.<newblock>
     <newblock><hlink|10.1214/aop/1068646370|https://doi.org/10.1214/aop/1068646370>
 
-    <bibitem*|204><label|bib-brydgesCriticalF42003>D.<nbsp>Brydges,
+    <bibitem*|208><label|bib-brydgesCriticalF42003>D.<nbsp>Brydges,
     P.<nbsp>Mitter<localize|, and >B.<nbsp>Scoppola. <newblock>Critical
     <math|<around|(|\<Phi\><rsup|4>|)><rsub|3,\<varepsilon\>>>.
     <newblock><with|font-shape|italic|Communications in Mathematical
     Physics>, 240(1):281\U327, sep 2003.<newblock>
     <newblock><hlink|10.1007/s00220-003-0895-4|https://doi.org/10.1007/s00220-003-0895-4>
 
-    <bibitem*|205><bib-year-section|2002><label|bib-bolthausenLargeDeviationsInteracting2002>E.<nbsp>Bolthausen.
+    <bibitem*|209><bib-year-section|2002><label|bib-bolthausenLargeDeviationsInteracting2002>E.<nbsp>Bolthausen.
     <newblock>Large deviations and interacting random walks.
     <newblock><localize|In ><with|font-shape|italic|Lectures on Probability
     Theory and Statistics (Saint-Flour, 1999)>, <localize|volume>
     1781<localize| of ><with|font-shape|italic|Lecture Notes in Math.>,
     <localize|pages >1\U124. Springer, Berlin, 2002.<newblock> <newblock>
 
-    <bibitem*|206><label|bib-albeverioMapsEllipticSPDEs2002>S.<nbsp>Albeverio<localize|
+    <bibitem*|210><label|bib-albeverioMapsEllipticSPDEs2002>S.<nbsp>Albeverio<localize|
     and >M.<nbsp>W.<nbsp>Yoshida. <newblock><math|H>-<math|C<rsup|1>> maps
     and elliptic SPDEs with polynomial and exponential perturbations of
     Nelson's Euclidean free field. <newblock><with|font-shape|italic|Journal
     of Functional Analysis>, 196(2):265\U322, 2002.<newblock>
     <newblock><hlink|10.1016/S0022-1236(02)00008-3|https://doi.org/10.1016/S0022-1236(02)00008-3>
 
-    <bibitem*|207><bib-year-section|2000><label|bib-wuUniquenessNelsonDiffusions2000>L.<nbsp>Wu.
+    <bibitem*|211><bib-year-section|2000><label|bib-wuUniquenessNelsonDiffusions2000>L.<nbsp>Wu.
     <newblock>Uniqueness of Nelson's Diffusions II: Infinite Dimensional
     Setting and Applications. <newblock><with|font-shape|italic|Potential
     Analysis>, 13(3):269\U301, nov 2000.<newblock>
     <newblock><hlink|10.1023/A:1008707703191|https://doi.org/10.1023/A:1008707703191>
 
-    <bibitem*|208><bib-year-section|1999><label|bib-limingUniquenessNelsonsDiffusions1999>W.<nbsp>Liming.
+    <bibitem*|212><bib-year-section|1999><label|bib-limingUniquenessNelsonsDiffusions1999>W.<nbsp>Liming.
     <newblock>Uniqueness of Nelsons diffusions.
     <newblock><with|font-shape|italic|Probability Theory and Related Fields>,
     114(4):549\U585, jul 1999.<newblock> <newblock><hlink|10.1007/s004400050234|https://doi.org/10.1007/s004400050234>
 
-    <bibitem*|209><label|bib-anderssonFiniteDimensionalApproximations1999>L.<nbsp>Andersson<localize|
+    <bibitem*|213><label|bib-anderssonFiniteDimensionalApproximations1999>L.<nbsp>Andersson<localize|
     and >B.<nbsp>K.<nbsp>Driver. <newblock>Finite Dimensional Approximations
     to Wiener Measure and Path Integral Formulas on Manifolds.
     <newblock><with|font-shape|italic|Journal of Functional Analysis>,
     165(2):430\U498, jul 1999.<newblock> <newblock><hlink|10.1006/jfan.1999.3413|https://doi.org/10.1006/jfan.1999.3413>
 
-    <bibitem*|210><label|bib-albeverioStochasticQuantizationTwoDimensional1999>S.<nbsp>Albeverio,
+    <bibitem*|214><label|bib-albeverioStochasticQuantizationTwoDimensional1999>S.<nbsp>Albeverio,
     Y.-Z.<nbsp>Hu, M.<nbsp>Röckner<localize|, and >X.<nbsp>Y.<nbsp>Zhou.
     <newblock>Stochastic Quantization of the Two-Dimensional Polymer Measure.
     <newblock><with|font-shape|italic|Applied Mathematics and Optimization>,
     40(3):341\U354, dec 1999.<newblock> <newblock><hlink|10.1007/s002459900129|https://doi.org/10.1007/s002459900129>
 
-    <bibitem*|211><bib-year-section|1998><label|bib-BoueDupuis1998>M.<nbsp>Boué<localize|
+    <bibitem*|215><bib-year-section|1998><label|bib-BoueDupuis1998>M.<nbsp>Boué<localize|
     and >P.<nbsp>Dupuis. <newblock>A variational representation for certain
     functionals of Brownian motion. <newblock><with|font-shape|italic|The
     Annals of Probability>, 26(4):1641\U1659, 1998.<newblock>
     <newblock><hlink|10.1214/aop/1022855876|https://doi.org/10.1214/aop/1022855876>
 
-    <bibitem*|212><bib-year-section|1997><label|bib-Janson1997>S.<nbsp>Janson.
+    <bibitem*|216><bib-year-section|1997><label|bib-Janson1997>S.<nbsp>Janson.
     <newblock><with|font-shape|italic|Gaussian Hilbert spaces>,
     <localize|volume> 129<localize| of ><with|font-shape|italic|Cambridge
     Tracts in Mathematics>. <newblock>Cambridge University Press, Cambridge,
     1997.<newblock> <newblock><hlink|10.1017/CBO9780511526169|https://doi.org/10.1017/CBO9780511526169>
 
-    <bibitem*|213><bib-year-section|1996><label|bib-jona-lasinioStudyStochasticDifferential1996>G.<nbsp>Jona-Lasinio<localize|
+    <bibitem*|217><bib-year-section|1996><label|bib-jona-lasinioStudyStochasticDifferential1996>G.<nbsp>Jona-Lasinio<localize|
     and >R.<nbsp>Sénéor. <newblock>Study of stochastic differential equations
     by constructive methods. I. <newblock><with|font-shape|italic|Journal of
     Statistical Physics>, 83(5):1109\U1148, jun 1996.<newblock>
     <newblock><hlink|10.1007/BF02179554|https://doi.org/10.1007/BF02179554>
 
-    <bibitem*|214><label|bib-bourgainInvariantMeasuresDdefocusing1996>J.<nbsp>Bourgain.
+    <bibitem*|218><label|bib-bourgainInvariantMeasuresDdefocusing1996>J.<nbsp>Bourgain.
     <newblock>Invariant measures for the 2d-defocusing nonlinear Schrödinger
     equation. <newblock><with|font-shape|italic|Communications in
     Mathematical Physics>, 176(2):421\U445, 1996.<newblock> <newblock>
 
-    <bibitem*|215><label|bib-albeverioTrivialSolutionsNonlineartwospace1996>S.<nbsp>Albeverio,
+    <bibitem*|219><label|bib-albeverioTrivialSolutionsNonlineartwospace1996>S.<nbsp>Albeverio,
     Z.<nbsp>Haba<localize|, and >F.<nbsp>Russo. <newblock>Trivial solutions
     for a non-lineartwo-space dimensional wave equation perturbed by
     space-time white noise. <newblock><with|font-shape|italic|Stochastics and
     Stochastic Reports>, 56(1-2):127\U160, 1996.<newblock>
     <newblock><hlink|10.1080/17442509608834039|https://doi.org/10.1080/17442509608834039>
 
-    <bibitem*|216><bib-year-section|1995><label|bib-nualartMalliavinCalculusRelated1995>D.<nbsp>Nualart.
+    <bibitem*|220><bib-year-section|1995><label|bib-nualartMalliavinCalculusRelated1995>D.<nbsp>Nualart.
     <newblock><with|font-shape|italic|The Malliavin Calculus and Related
     Topics>. <newblock>Springer, New York, 1 edition<localize| edition>, may
     1995.<newblock> <newblock>
 
-    <bibitem*|217><label|bib-mckeanStatisticalMechanicsNonlinear1995>H.<nbsp>McKean.
+    <bibitem*|221><label|bib-mckeanStatisticalMechanicsNonlinear1995>H.<nbsp>McKean.
     <newblock>Statistical mechanics of nonlinear wave equations. IV. Cubic
     Schrödinger. <newblock><with|font-shape|italic|Comm. Math. Phys.>,
     168(3):479\U491, 1995.<newblock> <newblock>
 
-    <bibitem*|218><label|bib-mckeanErratumStatisticalMechanics1995>H.<nbsp>McKean.
+    <bibitem*|222><label|bib-mckeanErratumStatisticalMechanics1995>H.<nbsp>McKean.
     <newblock>Erratum: Statistical mechanics of nonlinear wave equations. IV.
     Cubic Schrödinger. <newblock><with|font-shape|italic|Comm. Math. Phys.>,
     173(3):675, 1995.<newblock> <newblock>
 
-    <bibitem*|219><label|bib-kirillovReconstructionMeasuresTheir1995>A.<nbsp>I.<nbsp>Kirillov.
+    <bibitem*|223><label|bib-kirillovReconstructionMeasuresTheir1995>A.<nbsp>I.<nbsp>Kirillov.
     <newblock>On the reconstruction of measures from their logarithmic
     derivatives. <newblock><with|font-shape|italic|Izvestiya: Mathematics>,
     59(1):121\U139, feb 1995.<newblock> <newblock><hlink|10.1070/IM1995v059n01ABEH000005|https://doi.org/10.1070/IM1995v059n01ABEH000005>
 
-    <bibitem*|220><bib-year-section|1994><label|bib-kirillovInfinitedimensionalAnalysisQuantum1994>A.<nbsp>I.<nbsp>Kirillov.
+    <bibitem*|224><bib-year-section|1994><label|bib-kirillovInfinitedimensionalAnalysisQuantum1994>A.<nbsp>I.<nbsp>Kirillov.
     <newblock>Infinite-dimensional analysis and quantum theory as
     semimartingale calculus. <newblock><with|font-shape|italic|Russian
     Mathematical Surveys>, 49(3):43\U95, jun 1994.<newblock>
     <newblock><hlink|10.1070/RM1994v049n03ABEH002257|https://doi.org/10.1070/RM1994v049n03ABEH002257>
 
-    <bibitem*|221><bib-year-section|1993><label|bib-shcherbakovElementsStochasticAnalysis1993b>V.<nbsp>V.<nbsp>Shcherbakov.
+    <bibitem*|225><bib-year-section|1993><label|bib-shcherbakovElementsStochasticAnalysis1993b>V.<nbsp>V.<nbsp>Shcherbakov.
     <newblock>Elements of stochastic analysis for the case of Grassmann
     variables. III. Correlation functions.
     <newblock><with|font-shape|italic|Theoretical and Mathematical Physics>,
     97(3):1323\U1332, dec 1993. <newblock><hlink||Https://doi.org/10.1007/BF01015761>10.1007/BF01015761.<newblock>
     <newblock><hlink|10.1007/BF01015761|https://doi.org/10.1007/BF01015761>
 
-    <bibitem*|222><label|bib-shcherbakovElementsStochasticAnalysis1993a>V.<nbsp>V.<nbsp>Shcherbakov.
+    <bibitem*|226><label|bib-shcherbakovElementsStochasticAnalysis1993a>V.<nbsp>V.<nbsp>Shcherbakov.
     <newblock>Elements of stochastic analysis for the case of Grassmann
     variables. II. Stochastic partial differential equations for Grassmann
     processes. <newblock><with|font-shape|italic|Theoretical and Mathematical
@@ -1380,14 +1408,14 @@
     <newblock><hlink||Https://doi.org/10.1007/BF01016868>10.1007/BF01016868.<newblock>
     <newblock><hlink|10.1007/BF01016868|https://doi.org/10.1007/BF01016868>
 
-    <bibitem*|223><label|bib-shcherbakovElementsStochasticAnalysis1993>V.<nbsp>V.<nbsp>Shcherbakov.
+    <bibitem*|227><label|bib-shcherbakovElementsStochasticAnalysis1993>V.<nbsp>V.<nbsp>Shcherbakov.
     <newblock>Elements of stochastic analysis for the case of Grassmann
     variables. I. Grassmann stochastic integrals and random processes.
     <newblock><with|font-shape|italic|Theoretical and Mathematical Physics>,
     96(1):792\U800, jul 1993. <newblock><hlink||Https://doi.org/10.1007/BF01074107>10.1007/BF01074107.<newblock>
     <newblock><hlink|10.1007/BF01074107|https://doi.org/10.1007/BF01074107>
 
-    <bibitem*|224><label|bib-ignatyukConvergenceMethodStochastic1993>I.<nbsp>A.<nbsp>Ignatyuk,
+    <bibitem*|228><label|bib-ignatyukConvergenceMethodStochastic1993>I.<nbsp>A.<nbsp>Ignatyuk,
     V.<nbsp>A.<nbsp>Malyshev<localize|, and >V.<nbsp>Sidoravi£ius.
     <newblock>Convergence of a Method of the Stochastic Quantization II.
     <newblock><with|font-shape|italic|Theory of Probability & Its
@@ -1395,134 +1423,141 @@
     <newblock><hlink||Https://doi.org/10.1137/1137117>10.1137/1137117.<newblock>
     <newblock><hlink|10.1137/1137117|https://doi.org/10.1137/1137117>
 
-    <bibitem*|225><label|bib-ignatyukConvergenceStochasticQuantization1993>I.<nbsp>A.<nbsp>Ignatyuk,
+    <bibitem*|229><label|bib-ignatyukConvergenceStochasticQuantization1993>I.<nbsp>A.<nbsp>Ignatyuk,
     V.<nbsp>A.<nbsp>Malyshev<localize|, and >V.<nbsp>Sidoravichius.
     <newblock>Convergence of the Stochastic Quantization Method I.
     <newblock><with|font-shape|italic|Theory of Probability & Its
     Applications>, 37(2):209\U221, jan 1993.<newblock>
     <newblock><hlink|10.1137/1137054|https://doi.org/10.1137/1137054>
 
-    <bibitem*|226><label|bib-bertiniStochasticQuantizationStochastic1993>L.<nbsp>Bertini,
+    <bibitem*|230><label|bib-bertiniStochasticQuantizationStochastic1993>L.<nbsp>Bertini,
     G.<nbsp>Jona-Lasinio<localize|, and >C.<nbsp>Parrinello.
     <newblock>Stochastic Quantization, Stochastic Calculus and Path
     Integrals: Selected Topics. <newblock><with|font-shape|italic|Progress of
     Theoretical Physics Supplement>, 111:83\U113, jan 1993.<newblock>
     <newblock><hlink|10.1143/PTPS.111.83|https://doi.org/10.1143/PTPS.111.83>
 
-    <bibitem*|227><bib-year-section|1992><label|bib-kirillovTwoMathematicalProblems1992a>A.<nbsp>I.<nbsp>Kirillov.
+    <bibitem*|231><bib-year-section|1992><label|bib-kirillovTwoMathematicalProblems1992a>A.<nbsp>I.<nbsp>Kirillov.
     <newblock>Two mathematical problems of canonical quantization. III.
     Stochastic vacuum mechanics. <newblock><with|font-shape|italic|Theoretical
     and Mathematical Physics>, 91(3):591\U603, jun 1992.<newblock>
     <newblock><hlink|10.1007/BF01017334|https://doi.org/10.1007/BF01017334>
 
-    <bibitem*|228><label|bib-kirillovTwoMathematicalProblems1992>A.<nbsp>I.<nbsp>Kirillov.
+    <bibitem*|232><label|bib-kirillovTwoMathematicalProblems1992>A.<nbsp>I.<nbsp>Kirillov.
     <newblock>On two mathematical problems of canonical quantization. IV.
     <newblock><with|font-shape|italic|Theoretical and Mathematical Physics>,
     93(2):1251\U1261, nov 1992.<newblock>
     <newblock><hlink|10.1007/BF01083523|https://doi.org/10.1007/BF01083523>
 
-    <bibitem*|229><bib-year-section|1991><label|bib-Rivasseau_book>V.<nbsp>Rivasseau.
+    <bibitem*|233><bib-year-section|1991><label|bib-Rivasseau_book>V.<nbsp>Rivasseau.
     <newblock><with|font-shape|italic|From perturbative to constructive
-    renormalization>. <newblock>Princeton Series in Physics, 1991.<newblock>
-    <newblock>
+    renormalization>. <newblock>Princeton Series in Physics. Princeton
+    University Press, 1991.<newblock> <newblock>
 
-    <bibitem*|230><label|bib-kirillovTwoMathematicalProblems1991a>A.<nbsp>I.<nbsp>Kirillov.
+    <bibitem*|234><label|bib-kirillovTwoMathematicalProblems1991a>A.<nbsp>I.<nbsp>Kirillov.
     <newblock>Two mathematical problems of canonical quantization. II.
     <newblock><with|font-shape|italic|Theoretical and Mathematical Physics>,
     87(2):447\U454, may 1991.<newblock> <newblock><hlink|10.1007/BF01016117|https://doi.org/10.1007/BF01016117>
 
-    <bibitem*|231><label|bib-kirillovTwoMathematicalProblems1991>A.<nbsp>I.<nbsp>Kirillov.
+    <bibitem*|235><label|bib-kirillovTwoMathematicalProblems1991>A.<nbsp>I.<nbsp>Kirillov.
     <newblock>Two mathematical problems of canonical quantization. I.
     <newblock><with|font-shape|italic|Theoretical and Mathematical Physics>,
     87(1):345\U353, apr 1991.<newblock> <newblock><hlink|10.1007/BF01016572|https://doi.org/10.1007/BF01016572>
 
-    <bibitem*|232><label|bib-funakiReversibleMeasuresMultidimensional1991>T.<nbsp>Funaki.
+    <bibitem*|236><label|bib-funakiReversibleMeasuresMultidimensional1991>T.<nbsp>Funaki.
     <newblock>The reversible measures of multi-dimensional Ginzburg-Landau
     type continuum model. <newblock><with|font-shape|italic|Osaka Journal of
     Mathematics>, 28(3):463\U494, jan 1991.<newblock> <newblock>
 
-    <bibitem*|233><label|bib-albeverioStochasticDifferentialEquations1991>S.<nbsp>Albeverio<localize|
+    <bibitem*|237><label|bib-albeverioStochasticDifferentialEquations1991>S.<nbsp>Albeverio<localize|
     and >M.<nbsp>Röckner. <newblock>Stochastic differential equations in
     infinite dimensions: solutions via Dirichlet forms.
     <newblock><with|font-shape|italic|Probability Theory and Related Fields>,
     89(3):347\U386, 1991.<newblock> <newblock><hlink|10.1007/BF01198791|https://doi.org/10.1007/BF01198791>
 
-    <bibitem*|234><bib-year-section|1990><label|bib-jona-lasinioLargeDeviationsTheory1990>G.<nbsp>Jona-Lasinio<localize|
+    <bibitem*|238><bib-year-section|1990><label|bib-jona-lasinioLargeDeviationsTheory1990>G.<nbsp>Jona-Lasinio<localize|
     and >C.<nbsp>Parrinello. <newblock>Large deviations theory and stochastic
     gauge fixing. <newblock><localize|In ><with|font-shape|italic|Stochastic
     Processes, Physics and Geometry (Ascona and Locarno, 1988)>,
     <localize|pages >478\U484. World Sci. Publ., Teaneck, NJ, 1990.<newblock>
     <newblock>
 
-    <bibitem*|235><label|bib-jona-lasinioLargeDeviationEstimates1990>G.<nbsp>Jona-Lasinio<localize|
+    <bibitem*|239><label|bib-jona-lasinioLargeDeviationEstimates1990>G.<nbsp>Jona-Lasinio<localize|
     and >P.<nbsp>K.<nbsp>Mitter. <newblock>Large deviation estimates in the
     stochastic quantization of <math|\<phi\><rsup|4><rsub|2>>.
     <newblock><with|font-shape|italic|Communications in Mathematical
     Physics>, 130(1):111\U121, may 1990.<newblock>
     <newblock><hlink|10.1007/BF02099877|https://doi.org/10.1007/BF02099877>
 
-    <bibitem*|236><bib-year-section|1988><label|bib-jona-lasinioStochasticQuantizationGauge1988>G.<nbsp>Jona-Lasinio<localize|
+    <bibitem*|240><bib-year-section|1988><label|bib-jona-lasinioStochasticQuantizationGauge1988>G.<nbsp>Jona-Lasinio<localize|
     and >C.<nbsp>Parrinello. <newblock>On the stochastic quantization of
     gauge theories. <newblock><with|font-shape|italic|Physics Letters B>,
     213(4):466\U470, nov 1988.<newblock> <newblock><hlink|10.1016/0370-2693(88)91293-2|https://doi.org/10.1016/0370-2693(88)91293-2>
 
-    <bibitem*|237><label|bib-damgaardStochasticQuantization1988>P.<nbsp>H.<nbsp>Damgaard<localize|
+    <bibitem*|241><label|bib-damgaardStochasticQuantization1988>P.<nbsp>H.<nbsp>Damgaard<localize|
     and >H.<nbsp>Hüffel. <newblock><with|font-shape|italic|Stochastic
     Quantization>. <newblock>World Scientific, 1988.<newblock> <newblock>
 
-    <bibitem*|238><label|bib-borkarStochasticQuantizationField1988>V.<nbsp>S.<nbsp>Borkar,
+    <bibitem*|242><label|bib-borkarStochasticQuantizationField1988>V.<nbsp>S.<nbsp>Borkar,
     R.<nbsp>T.<nbsp>Chari<localize|, and >S.<nbsp>K.<nbsp>Mitter.
     <newblock>Stochastic quantization of field theory in finite and infinite
     volume. <newblock><with|font-shape|italic|Journal of Functional
     Analysis>, 81(1):184\U206, nov 1988.<newblock>
     <newblock><hlink|10.1016/0022-1236(88)90117-6|https://doi.org/10.1016/0022-1236(88)90117-6>
 
-    <bibitem*|239><bib-year-section|1987><label|bib-jona-lasinioStochasticQuantizationNew1987>G.<nbsp>Jona-Lasinio.
+    <bibitem*|243><bib-year-section|1987><label|bib-jona-lasinioStochasticQuantizationNew1987>G.<nbsp>Jona-Lasinio.
     <newblock>Stochastic quantization: a new domain for stochastic analysis.
     <newblock><localize|In ><with|font-shape|italic|Proceedings of the 1st
     World Congress of the Bernoulli Society, Vol. 1 (Tashkent, 1986)>,
     <localize|pages >535\U546. VNU Sci. Press, Utrecht, 1987.<newblock>
     <newblock>
 
-    <bibitem*|240><label|bib-iwataInfiniteDimensionalStochastic1987>K.<nbsp>Iwata.
+    <bibitem*|244><label|bib-iwataInfiniteDimensionalStochastic1987>K.<nbsp>Iwata.
     <newblock>An infinite dimensional stochastic differential equation with
     state space <math|c<around|(|\<bbb-R\>|)>>.
     <newblock><with|font-shape|italic|Probability Theory and Related Fields>,
     74(1):141\U159, mar 1987.<newblock> <newblock><hlink|10.1007/BF01845644|https://doi.org/10.1007/BF01845644>
 
-    <bibitem*|241><label|bib-GlimmJaffe1987>J.<nbsp>Glimm<localize| and
+    <bibitem*|245><label|bib-GlimmJaffe1987>J.<nbsp>Glimm<localize| and
     >A.<nbsp>Jaffe. <newblock><with|font-shape|italic|Quantum Physics: A
     Functional Integral Point of View>. <newblock>Springer, 2<localize|
     edition>, 1987.<newblock> <newblock><hlink|10.1007/978-1-4612-4728-9|https://doi.org/10.1007/978-1-4612-4728-9>
 
-    <bibitem*|242><label|bib-damgaardStochasticQuantization1987>P.<nbsp>H.<nbsp>Damgaard<localize|
+    <bibitem*|246><label|bib-damgaardStochasticQuantization1987>P.<nbsp>H.<nbsp>Damgaard<localize|
     and >H.<nbsp>Hüffel. <newblock>Stochastic quantization.
     <newblock><with|font-shape|italic|Physics Reports>, 152(5-6):227\U398,
     aug 1987.<newblock> <newblock><hlink|10.1016/0370-1573(87)90144-X|https://doi.org/10.1016/0370-1573(87)90144-X>
 
-    <bibitem*|243><bib-year-section|1985><label|bib-ryangCanonicalStochasticQuantization1985>S.<nbsp>Ryang,
+    <bibitem*|247><bib-year-section|1986><label|bib-FeldmanMagnenRivasseauSeneor1986>J.<nbsp>S.<nbsp>Feldman,
+    J.<nbsp>Magnen, V.<nbsp>Rivasseau<localize|, and >R.<nbsp>Sénéor.
+    <newblock>A renormalizable field theory: the massive Gross--Neveu model
+    in two dimensions. <newblock><with|font-shape|italic|Communications in
+    Mathematical Physics>, 103(1):67\U103, 1986.<newblock>
+    <newblock><hlink|10.1007/BF01464282|https://doi.org/10.1007/BF01464282>
+
+    <bibitem*|248><bib-year-section|1985><label|bib-ryangCanonicalStochasticQuantization1985>S.<nbsp>Ryang,
     T.<nbsp>Saito<localize|, and >K.<nbsp>Shigemoto. <newblock>Canonical
     Stochastic Quantization. <newblock><with|font-shape|italic|Progress of
     Theoretical Physics>, 73(5):1295\U1298, may 1985.<newblock>
     <newblock><hlink|10.1143/PTP.73.1295|https://doi.org/10.1143/PTP.73.1295>
 
-    <bibitem*|244><label|bib-nelsonQuantumFluctuations1985>E.<nbsp>Nelson.
+    <bibitem*|249><label|bib-nelsonQuantumFluctuations1985>E.<nbsp>Nelson.
     <newblock><with|font-shape|italic|Quantum Fluctuations>.
     <newblock>Princeton University Press, 1985.<newblock>
     <newblock><hlink|10.2307/j.ctv14163xm|https://doi.org/10.2307/j.ctv14163xm>
 
-    <bibitem*|245><label|bib-jona-lasinioStochasticQuantizationField1985>G.<nbsp>Jona-Lasinio<localize|
+    <bibitem*|250><label|bib-jona-lasinioStochasticQuantizationField1985>G.<nbsp>Jona-Lasinio<localize|
     and >P.<nbsp>K.<nbsp>Mitter. <newblock>On the stochastic quantization of
     field theory. <newblock><with|font-shape|italic|Communications in
     Mathematical Physics (1965-1997)>, 101(3):409\U436, 1985.<newblock>
     <newblock>
 
-    <bibitem*|246><bib-year-section|1984><label|bib-polchinski_renormalization_1984>J.<nbsp>Polchinski.
+    <bibitem*|251><bib-year-section|1984><label|bib-polchinski_renormalization_1984>J.<nbsp>Polchinski.
     <newblock>Renormalization and effective lagrangians.
     <newblock><with|font-shape|italic|Nuclear Physics B>, 231(2):269\U295,
     jan 1984.<newblock> <newblock><hlink|10.1016/0550-3213(84)90287-6|https://doi.org/10.1016/0550-3213(84)90287-6>
 
-    <bibitem*|247><label|bib-klein_supersymmetry_1984>A.<nbsp>Klein,
+    <bibitem*|252><label|bib-klein_supersymmetry_1984>A.<nbsp>Klein,
     L.<nbsp>J.<nbsp>Landau<localize|, and >J.<nbsp>F.<nbsp>Perez.
     <newblock>Supersymmetry and the Parisi-Sourlas dimensional reduction: A
     rigorous proof. <newblock><with|font-shape|italic|Communications in
@@ -1530,104 +1565,137 @@
     <newblock><hlink||Https://doi.org/10.1007/BF01403882>10.1007/BF01403882.<newblock>
     <newblock><hlink|10.1007/BF01403882|https://doi.org/10.1007/BF01403882>
 
-    <bibitem*|248><bib-year-section|1983><label|bib-Parisi1983ComplexProbabilities>G.<nbsp>Parisi.
+    <bibitem*|253><bib-year-section|1983><label|bib-Parisi1983ComplexProbabilities>G.<nbsp>Parisi.
     <newblock>On complex probabilities. <newblock><with|font-shape|italic|Physics
     Letters B>, 131(4\U6):393\U395, 1983.<newblock>
     <newblock><hlink|10.1016/0370-2693(83)90525-7|https://doi.org/10.1016/0370-2693(83)90525-7>
 
-    <bibitem*|249><bib-year-section|1981><label|bib-Zwanziger1981>D.<nbsp>Zwanziger.
+    <bibitem*|254><bib-year-section|1982><label|bib-Seiler1982GaugeTheories>E.<nbsp>Seiler.
+    <newblock><with|font-shape|italic|Gauge Theories as a Problem of
+    Constructive Quantum Field Theory and Statistical Mechanics>,
+    <localize|volume> 159<localize| of ><with|font-shape|italic|Lecture Notes
+    in Physics>. <newblock>Springer, 1982.<newblock>
+    <newblock><hlink|10.1007/3-540-11559-5|https://doi.org/10.1007/3-540-11559-5>
+
+    <bibitem*|255><bib-year-section|1981><label|bib-Zwanziger1981>D.<nbsp>Zwanziger.
     <newblock>Covariant quantization of gauge fields without Gribov
     ambiguity. <newblock><with|font-shape|italic|Nuclear Physics B>,
     192(1):259\U269, 1981.<newblock> <newblock><hlink|10.1016/0550-3213(81)90202-9|https://doi.org/10.1016/0550-3213(81)90202-9>
 
-    <bibitem*|250><label|bib-ParisiWu1981>G.<nbsp>Parisi<localize| and
+    <bibitem*|256><label|bib-ParisiWu1981>G.<nbsp>Parisi<localize| and
     >Y.-S.<nbsp>Wu. <newblock>Perturbation theory without gauge fixing.
     <newblock><with|font-shape|italic|Scientia Sinica>, 24:483\U496,
     1981.<newblock> <newblock><slink|https://cds.cern.ch/record/124815>
 
-    <bibitem*|251><label|bib-parisi_correlation_1981>G.<nbsp>Parisi.
+    <bibitem*|257><label|bib-parisi_correlation_1981>G.<nbsp>Parisi.
     <newblock>Correlation functions and computer simulations.
     <newblock><with|font-shape|italic|Nuclear Physics B>, 180(3):378\U384,
     1981. <newblock><hlink||Https://doi.org/10.1016/0550-3213(81)90056-0>10.1016/0550-3213(81)90056-0.<newblock>
     <newblock><hlink|10.1016/0550-3213(81)90056-0|https://doi.org/10.1016/0550-3213(81)90056-0>
 
-    <bibitem*|252><bib-year-section|1979><label|bib-parisi_random_1979>G.<nbsp>Parisi<localize|
+    <bibitem*|258><bib-year-section|1979><label|bib-parisi_random_1979>G.<nbsp>Parisi<localize|
     and >N.<nbsp>Sourlas. <newblock>Random Magnetic Fields, Supersymmetry,
     and Negative Dimensions. <newblock><with|font-shape|italic|Physical
     Review Letters>, 43(11):744\U745, 1979.
     <newblock><hlink||Https://doi.org/10.1103/PhysRevLett.43.744>10.1103/PhysRevLett.43.744.<newblock>
     <newblock><hlink|10.1103/PhysRevLett.43.744|https://doi.org/10.1103/PhysRevLett.43.744>
 
-    <bibitem*|253><bib-year-section|1975><label|bib-OsterwalderSchrader1975>K.<nbsp>Osterwalder<localize|
+    <bibitem*|259><bib-year-section|1977><label|bib-MagnenSeneor1977>J.<nbsp>Magnen<localize|
+    and >R.<nbsp>Sénéor. <newblock>Phase space cell expansion and Borel
+    summability for the Euclidean <math|\<phi\><rsup|4><rsub|3>> theory.
+    <newblock><with|font-shape|italic|Communications in Mathematical
+    Physics>, 56(3):237\U276, 1977.<newblock>
+    <newblock><hlink|10.1007/BF01614211|https://doi.org/10.1007/BF01614211>
+
+    <bibitem*|260><bib-year-section|1976><label|bib-FeldmanOsterwalder1976>J.<nbsp>S.<nbsp>Feldman<localize|
+    and >K.<nbsp>Osterwalder. <newblock>The Wightman axioms and the mass gap
+    for weakly coupled <math|<around|(|\<phi\><rsup|4>|)><rsub|3>> quantum
+    field theories. <newblock><with|font-shape|italic|Annals of Physics>,
+    97(1):80\U135, 1976.<newblock> <newblock><hlink|10.1016/0003-4916(76)90223-2|https://doi.org/10.1016/0003-4916(76)90223-2>
+
+    <bibitem*|261><bib-year-section|1975><label|bib-OsterwalderSchrader1975>K.<nbsp>Osterwalder<localize|
     and >R.<nbsp>Schrader. <newblock>Axioms for Euclidean Green's functions
     II. <newblock><with|font-shape|italic|Communications in Mathematical
     Physics>, 42(3):281\U305, 1975.<newblock>
     <newblock><hlink|10.1007/BF01608978|https://doi.org/10.1007/BF01608978>
 
-    <bibitem*|254><label|bib-guerraEuclideanQuantumField1975>F.<nbsp>Guerra,
+    <bibitem*|262><label|bib-guerraEuclideanQuantumField1975>F.<nbsp>Guerra,
     L.<nbsp>Rosen<localize|, and >B.<nbsp>Simon. <newblock>The
     <math|P<around|(|\<varphi\>|)><rsub|2>> Euclidean Quantum Field Theory as
     Classical Statistical Mechanics. <newblock><with|font-shape|italic|Annals
     of Mathematics>, 101(1):111\U189, 1975.<newblock>
     <newblock><hlink|10.2307/1970988|https://doi.org/10.2307/1970988>
 
-    <bibitem*|255><bib-year-section|1974><label|bib-Simon1974>B.<nbsp>Simon.
+    <bibitem*|263><bib-year-section|1974><label|bib-Simon1974>B.<nbsp>Simon.
     <newblock><with|font-shape|italic|The
     <math|P<around|(|\<phi\>|)><rsub|2>> Euclidean (Quantum) Field Theory>.
     <newblock>Princeton University Press, 1974.<newblock>
     <newblock><slink|https://www.jstor.org/stable/j.ctt13x16st>
 
-    <bibitem*|256><bib-year-section|1973><label|bib-OsterwalderSchrader1973>K.<nbsp>Osterwalder<localize|
+    <bibitem*|264><label|bib-GlimmJaffeSpencer1974>J.<nbsp>Glimm,
+    A.<nbsp>Jaffe<localize|, and >T.<nbsp>Spencer. <newblock>The Wightman
+    axioms and particle structure in the <math|P<around|(|\<phi\>|)><rsub|2>>
+    quantum field model. <newblock><with|font-shape|italic|Annals of
+    Mathematics>, 100(3):585\U632, 1974.<newblock>
+    <newblock><hlink|10.2307/1970959|https://doi.org/10.2307/1970959>
+
+    <bibitem*|265><bib-year-section|1973><label|bib-OsterwalderSchrader1973>K.<nbsp>Osterwalder<localize|
     and >R.<nbsp>Schrader. <newblock>Axioms for Euclidean Green's functions.
     <newblock><with|font-shape|italic|Communications in Mathematical
     Physics>, 31:83\U112, 1973.<newblock>
     <newblock><hlink|10.1007/BF01645738|https://doi.org/10.1007/BF01645738>
 
-    <bibitem*|257><label|bib-Osterwalder73II>K.<nbsp>Osterwalder<localize|
+    <bibitem*|266><label|bib-Osterwalder73II>K.<nbsp>Osterwalder<localize|
     and >R.<nbsp>Schrader. <newblock>Euclidean Fermi fields and a Feynman-Kac
     formula for Boson-Fermions models. <newblock><with|font-shape|italic|Helvetica
     Physica Acta>, 46:277\U302, 1973. <newblock><hlink||Https://doi.org/10.1088/0305-4470/25/22/027>10.1088/0305-4470/25/22/027.<newblock>
     <newblock>
 
-    <bibitem*|258><label|bib-NelsonFree1973>E.<nbsp>Nelson. <newblock>The
+    <bibitem*|267><label|bib-NelsonFree1973>E.<nbsp>Nelson. <newblock>The
     free Markoff field. <newblock><with|font-shape|italic|Journal of
     Functional Analysis>, 12(2):211\U227, 1973.<newblock>
     <newblock><hlink|10.1016/0022-1236(73)90025-6|https://doi.org/10.1016/0022-1236(73)90025-6>
 
-    <bibitem*|259><label|bib-NelsonConstruction1973>E.<nbsp>Nelson.
+    <bibitem*|268><label|bib-NelsonConstruction1973>E.<nbsp>Nelson.
     <newblock>Construction of quantum fields from Markoff fields.
     <newblock><with|font-shape|italic|Journal of Functional Analysis>,
     12(1):97\U112, 1973.<newblock> <newblock><hlink|10.1016/0022-1236(73)90091-8|https://doi.org/10.1016/0022-1236(73)90091-8>
 
-    <bibitem*|260><bib-year-section|1972><label|bib-Osterwalder72>K.<nbsp>Osterwalder<localize|
+    <bibitem*|269><bib-year-section|1972><label|bib-Osterwalder72>K.<nbsp>Osterwalder<localize|
     and >R.<nbsp>Schrader. <newblock>Feynman-kac formula for Euclidean Fermi
     and Bose fields. <newblock><with|font-shape|italic|Phys. Rev. Lett.>,
     29:1423\U1425, 1972.<newblock> <newblock>
 
-    <bibitem*|261><bib-year-section|1970><label|bib-Segal1970>I.<nbsp>E.<nbsp>Segal.
+    <bibitem*|270><bib-year-section|1970><label|bib-Segal1970>I.<nbsp>E.<nbsp>Segal.
     <newblock>Construction of non-linear local quantum processes. I.
     <newblock><with|font-shape|italic|Annals of Mathematics>, 92(3):462\U481,
     1970.<newblock> <newblock><hlink|10.2307/1970628|https://doi.org/10.2307/1970628>
 
-    <bibitem*|262><bib-year-section|1969><label|bib-symanzik>K.<nbsp>Symanzik.
+    <bibitem*|271><bib-year-section|1969><label|bib-symanzik>K.<nbsp>Symanzik.
     <newblock>Euclidean quantum field theory. <newblock><localize|In
     >R.<nbsp>Jost<localize|, editor>, <with|font-shape|italic|Local quantum
     field theory (Varenna lectures)>, <localize|pages >152\U226. Academic
     Press, New York, 1969. <newblock><hlink||Https://doi.org/10.1007/978-94-009-0491-0>10.1007/978-94-009-0491-0.<newblock>
     <newblock>
 
-    <bibitem*|263><bib-year-section|1967><label|bib-MR0214150>E.<nbsp>Nelson.
+    <bibitem*|272><bib-year-section|1968><label|bib-GlimmJaffe1968Phi42>J.<nbsp>Glimm<localize|
+    and >A.<nbsp>Jaffe. <newblock>A <math|\<lambda\>*\<phi\><rsup|4>> quantum
+    field theory without cutoffs. I. <newblock><with|font-shape|italic|Physical
+    Review>, 176(5):1945\U1951, 1968.<newblock>
+    <newblock><hlink|10.1103/PhysRev.176.1945|https://doi.org/10.1103/PhysRev.176.1945>
+
+    <bibitem*|273><bib-year-section|1967><label|bib-MR0214150>E.<nbsp>Nelson.
     <newblock><with|font-shape|italic|Dynamical theories of Brownian motion>.
     <newblock>Princeton University Press, Princeton, N.J., 1967.
     <newblock><hlink||Https://mathscinet.ams.org/mathscinet-getitem?mr=0214150>MR0214150.<newblock>
     <newblock>
 
-    <bibitem*|264><bib-year-section|1966><label|bib-Nelson1966>E.<nbsp>Nelson.
+    <bibitem*|274><bib-year-section|1966><label|bib-Nelson1966>E.<nbsp>Nelson.
     <newblock>Derivation of the Schrödinger equation from Newtonian
     mechanics. <newblock><with|font-shape|italic|Physical Review>,
     150(4):1079\U1085, 1966.<newblock> <newblock><hlink|10.1103/PhysRev.150.1079|https://doi.org/10.1103/PhysRev.150.1079>
 
-    <bibitem*|265><bib-year-section|1956><label|bib-Wightman1956>A.<nbsp>S.<nbsp>Wightman.
+    <bibitem*|275><bib-year-section|1956><label|bib-Wightman1956>A.<nbsp>S.<nbsp>Wightman.
     <newblock>Quantum field theory in terms of vacuum expectation values.
     <newblock><with|font-shape|italic|Physical Review>, 101(2):860\U866,
     1956.<newblock> <newblock><hlink|10.1103/PhysRev.101.860|https://doi.org/10.1103/PhysRev.101.860>
@@ -1636,6 +1704,7 @@
 
 <\initial>
   <\collection>
+    <associate|html-title|Bibliography -- StochFields>
     <associate|page-medium|papyrus>
     <associate|preamble|false>
   </collection>
@@ -1771,142 +1840,152 @@
     <associate|bib-bauerschmidtLogSobolevInequality2021|<tuple|126|?>>
     <associate|bib-barashkov2021phi43|<tuple|127|?>>
     <associate|bib-barashkovEllipticStochasticQuantization2021|<tuple|128|?>>
-    <associate|bib-albeverio2019elliptic|<tuple|129|?>>
-    <associate|bib-AizenmanDuminilCopin2021|<tuple|130|?>>
-    <associate|bib-ShenSmithZhuZhu2020|<tuple|131|?>>
-    <associate|bib-Seiler2020BoundaryTerms|<tuple|132|?>>
-    <associate|bib-OhRobertTzvetkovWang2020|<tuple|133|?>>
-    <associate|bib-MW20|<tuple|134|?>>
-    <associate|bib-KupiainenRhodesVargas2020|<tuple|135|?>>
-    <associate|bib-GuillarmouKupiainenRhodesVargas2020|<tuple|136|?>>
-    <associate|bib-GubinelliKochOhTolomeo2020|<tuple|137|?>>
-    <associate|bib-BarashkovGubinelli2020|<tuple|138|?>>
-    <associate|bib-AlbeverioDeVecchiGubinelli2020|<tuple|139|?>>
-    <associate|bib-AlbeverioBorasiDeVecchiGubinelli2020|<tuple|140|?>>
-    <associate|bib-martinParacontrolledDistributionsBravais2019|<tuple|141|?>>
-    <associate|bib-HoshinoKawabiKusuoka2019|<tuple|142|?>>
-    <associate|bib-furlan2019weak|<tuple|143|?>>
-    <associate|bib-corwin_recent_2019|<tuple|144|?>>
-    <associate|bib-brunedAlgebraicRenormalisationRegularity2019|<tuple|145|?>>
-    <associate|bib-bailleulHighOrderParacontrolled2019|<tuple|146|?>>
-    <associate|bib-zhuWeakUniversalityDynamical2018|<tuple|147|?>>
-    <associate|bib-zhu_dirichlet_2017|<tuple|148|?>>
-    <associate|bib-ZZ18|<tuple|149|?>>
-    <associate|bib-tsatsoulisSpectralGapStochastic2018|<tuple|150|?>>
-    <associate|bib-shenGlauberDynamics2D2018|<tuple|151|?>>
-    <associate|bib-Shen2018|<tuple|152|?>>
-    <associate|bib-hairer_large_scale_2018|<tuple|153|?>>
-    <associate|bib-HairerMattingly2018|<tuple|154|?>>
-    <associate|bib-hairer_discretisations_2018|<tuple|155|?>>
-    <associate|bib-hairer_tightness_2018|<tuple|156|?>>
-    <associate|bib-GubinelliKochOh2018|<tuple|157|?>>
-    <associate|bib-GubinelliHofmanova2018|<tuple|158|?>>
-    <associate|bib-gubinelliPanoramaSingularSPDEs2018|<tuple|159|?>>
-    <associate|bib-chandraDynamicalSineGordonModel2018|<tuple|160|?>>
-    <associate|bib-zhangBackwardStochasticDifferential2017|<tuple|161|?>>
-    <associate|bib-shenWeakUniversalityDynamical2017|<tuple|162|?>>
-    <associate|bib-rocknerRestrictedMarkovUniqueness2017|<tuple|163|?>>
-    <associate|bib-rocknerErgodicityStochasticQuantization2017|<tuple|164|?>>
-    <associate|bib-mourratConstructionPhiDiagrams2017|<tuple|165|?>>
-    <associate|bib-MourratWeber2017|<tuple|166|?>>
-    <associate|bib-mourrat_convergence_2017|<tuple|167|?>>
-    <associate|bib-MW17|<tuple|168|?>>
-    <associate|bib-FukumaUmeda2017|<tuple|169|?>>
-    <associate|bib-fabbriStochasticOptimalControl2017|<tuple|170|?>>
-    <associate|bib-AlbeverioKusuoka2017|<tuple|171|?>>
-    <associate|bib-AartsSeilerSextyStamatescu2017|<tuple|172|?>>
-    <associate|bib-ShimasakiNagataNishimura2016|<tuple|173|?>>
-    <associate|bib-Kupiainen_16|<tuple|174|?>>
-    <associate|bib-hairerDynamicalSineGordonModel2016|<tuple|175|?>>
-    <associate|bib-hairer_regularity_2016|<tuple|176|?>>
-    <associate|bib-chandraAnalyticBPHZTheorem2016|<tuple|177|?>>
-    <associate|bib-AlexandruEtAl2016|<tuple|178|?>>
-    <associate|bib-jaffe_stochastic_2015|<tuple|179|?>>
-    <associate|bib-GubinelliImkellerPerkowski2015|<tuple|180|?>>
-    <associate|bib-nelsonStochasticMechanicsRelativistic2014|<tuple|181|?>>
-    <associate|bib-Hairer2014|<tuple|182|?>>
-    <associate|bib-Friz2014|<tuple|183|?>>
-    <associate|bib-AartsBongiovanniSeilerSexty2014|<tuple|184|?>>
-    <associate|bib-hidaWhiteNoiseInfinite2013|<tuple|185|?>>
-    <associate|bib-FujiiEtAl2013|<tuple|186|?>>
-    <associate|bib-CatellierChouk2013|<tuple|187|?>>
-    <associate|bib-AartsGiudiceSeiler2013|<tuple|188|?>>
-    <associate|bib-AartsBongiovanniSeilerSextyStamatescu2013|<tuple|189|?>>
-    <associate|bib-summers_perspective_2012|<tuple|190|?>>
-    <associate|bib-CristoforettiDiRenzoScorzato2012|<tuple|191|?>>
-    <associate|bib-Witten2011AnalyticContinuation|<tuple|192|?>>
-    <associate|bib-janMarkovPathsLoops2011|<tuple|193|?>>
-    <associate|bib-Bahouri2011|<tuple|194|?>>
-    <associate|bib-AartsSeilerStamatescu2010|<tuple|195|?>>
-    <associate|bib-bogachevEllipticParabolicEquations2009|<tuple|196|?>>
-    <associate|bib-da_prato_stochastic_2008|<tuple|197|?>>
-    <associate|bib-albeverioRemarkNonequivalenceTimezero2008|<tuple|198|?>>
-    <associate|bib-albeverioRemarkIntegrationParts2006|<tuple|199|?>>
-    <associate|bib-guerraEuclideanFieldTheory2005|<tuple|200|?>>
-    <associate|bib-Segal2004|<tuple|201|?>>
-    <associate|bib-Dimock2004|<tuple|202|?>>
-    <associate|bib-DaPratoDebussche2003|<tuple|203|?>>
-    <associate|bib-brydgesCriticalF42003|<tuple|204|?>>
-    <associate|bib-bolthausenLargeDeviationsInteracting2002|<tuple|205|?>>
-    <associate|bib-albeverioMapsEllipticSPDEs2002|<tuple|206|?>>
-    <associate|bib-wuUniquenessNelsonDiffusions2000|<tuple|207|?>>
-    <associate|bib-limingUniquenessNelsonsDiffusions1999|<tuple|208|?>>
-    <associate|bib-anderssonFiniteDimensionalApproximations1999|<tuple|209|?>>
-    <associate|bib-albeverioStochasticQuantizationTwoDimensional1999|<tuple|210|?>>
-    <associate|bib-BoueDupuis1998|<tuple|211|?>>
-    <associate|bib-Janson1997|<tuple|212|?>>
-    <associate|bib-jona-lasinioStudyStochasticDifferential1996|<tuple|213|?>>
-    <associate|bib-bourgainInvariantMeasuresDdefocusing1996|<tuple|214|?>>
-    <associate|bib-albeverioTrivialSolutionsNonlineartwospace1996|<tuple|215|?>>
-    <associate|bib-nualartMalliavinCalculusRelated1995|<tuple|216|?>>
-    <associate|bib-mckeanStatisticalMechanicsNonlinear1995|<tuple|217|?>>
-    <associate|bib-mckeanErratumStatisticalMechanics1995|<tuple|218|?>>
-    <associate|bib-kirillovReconstructionMeasuresTheir1995|<tuple|219|?>>
-    <associate|bib-kirillovInfinitedimensionalAnalysisQuantum1994|<tuple|220|?>>
-    <associate|bib-shcherbakovElementsStochasticAnalysis1993b|<tuple|221|?>>
-    <associate|bib-shcherbakovElementsStochasticAnalysis1993a|<tuple|222|?>>
-    <associate|bib-shcherbakovElementsStochasticAnalysis1993|<tuple|223|?>>
-    <associate|bib-ignatyukConvergenceMethodStochastic1993|<tuple|224|?>>
-    <associate|bib-ignatyukConvergenceStochasticQuantization1993|<tuple|225|?>>
-    <associate|bib-bertiniStochasticQuantizationStochastic1993|<tuple|226|?>>
-    <associate|bib-kirillovTwoMathematicalProblems1992a|<tuple|227|?>>
-    <associate|bib-kirillovTwoMathematicalProblems1992|<tuple|228|?>>
-    <associate|bib-Rivasseau_book|<tuple|229|?>>
-    <associate|bib-kirillovTwoMathematicalProblems1991a|<tuple|230|?>>
-    <associate|bib-kirillovTwoMathematicalProblems1991|<tuple|231|?>>
-    <associate|bib-funakiReversibleMeasuresMultidimensional1991|<tuple|232|?>>
-    <associate|bib-albeverioStochasticDifferentialEquations1991|<tuple|233|?>>
-    <associate|bib-jona-lasinioLargeDeviationsTheory1990|<tuple|234|?>>
-    <associate|bib-jona-lasinioLargeDeviationEstimates1990|<tuple|235|?>>
-    <associate|bib-jona-lasinioStochasticQuantizationGauge1988|<tuple|236|?>>
-    <associate|bib-damgaardStochasticQuantization1988|<tuple|237|?>>
-    <associate|bib-borkarStochasticQuantizationField1988|<tuple|238|?>>
-    <associate|bib-jona-lasinioStochasticQuantizationNew1987|<tuple|239|?>>
-    <associate|bib-iwataInfiniteDimensionalStochastic1987|<tuple|240|?>>
-    <associate|bib-GlimmJaffe1987|<tuple|241|?>>
-    <associate|bib-damgaardStochasticQuantization1987|<tuple|242|?>>
-    <associate|bib-ryangCanonicalStochasticQuantization1985|<tuple|243|?>>
-    <associate|bib-nelsonQuantumFluctuations1985|<tuple|244|?>>
-    <associate|bib-jona-lasinioStochasticQuantizationField1985|<tuple|245|?>>
-    <associate|bib-polchinski_renormalization_1984|<tuple|246|?>>
-    <associate|bib-klein_supersymmetry_1984|<tuple|247|?>>
-    <associate|bib-Parisi1983ComplexProbabilities|<tuple|248|?>>
-    <associate|bib-Zwanziger1981|<tuple|249|?>>
-    <associate|bib-ParisiWu1981|<tuple|250|?>>
-    <associate|bib-parisi_correlation_1981|<tuple|251|?>>
-    <associate|bib-parisi_random_1979|<tuple|252|?>>
-    <associate|bib-OsterwalderSchrader1975|<tuple|253|?>>
-    <associate|bib-guerraEuclideanQuantumField1975|<tuple|254|?>>
-    <associate|bib-Simon1974|<tuple|255|?>>
-    <associate|bib-OsterwalderSchrader1973|<tuple|256|?>>
-    <associate|bib-Osterwalder73II|<tuple|257|?>>
-    <associate|bib-NelsonFree1973|<tuple|258|?>>
-    <associate|bib-NelsonConstruction1973|<tuple|259|?>>
-    <associate|bib-Osterwalder72|<tuple|260|?>>
-    <associate|bib-Segal1970|<tuple|261|?>>
-    <associate|bib-symanzik|<tuple|262|?>>
-    <associate|bib-MR0214150|<tuple|263|?>>
-    <associate|bib-Nelson1966|<tuple|264|?>>
-    <associate|bib-Wightman1956|<tuple|265|?>>
+    <associate|bib-BahnsFredenhagenRejzner2021|<tuple|129|?>>
+    <associate|bib-albeverio2019elliptic|<tuple|130|?>>
+    <associate|bib-AizenmanDuminilCopin2021|<tuple|131|?>>
+    <associate|bib-ShenSmithZhuZhu2020|<tuple|132|?>>
+    <associate|bib-Seiler2020BoundaryTerms|<tuple|133|?>>
+    <associate|bib-OhRobertTzvetkovWang2020|<tuple|134|?>>
+    <associate|bib-MW20|<tuple|135|?>>
+    <associate|bib-KupiainenRhodesVargas2020|<tuple|136|?>>
+    <associate|bib-GuillarmouKupiainenRhodesVargas2020|<tuple|137|?>>
+    <associate|bib-GubinelliKochOhTolomeo2020|<tuple|138|?>>
+    <associate|bib-BarashkovGubinelli2020|<tuple|139|?>>
+    <associate|bib-AlbeverioDeVecchiGubinelli2020|<tuple|140|?>>
+    <associate|bib-AlbeverioBorasiDeVecchiGubinelli2020|<tuple|141|?>>
+    <associate|bib-martinParacontrolledDistributionsBravais2019|<tuple|142|?>>
+    <associate|bib-HoshinoKawabiKusuoka2019|<tuple|143|?>>
+    <associate|bib-furlan2019weak|<tuple|144|?>>
+    <associate|bib-corwin_recent_2019|<tuple|145|?>>
+    <associate|bib-brunedAlgebraicRenormalisationRegularity2019|<tuple|146|?>>
+    <associate|bib-bailleulHighOrderParacontrolled2019|<tuple|147|?>>
+    <associate|bib-zhuWeakUniversalityDynamical2018|<tuple|148|?>>
+    <associate|bib-zhu_dirichlet_2017|<tuple|149|?>>
+    <associate|bib-ZZ18|<tuple|150|?>>
+    <associate|bib-tsatsoulisSpectralGapStochastic2018|<tuple|151|?>>
+    <associate|bib-shenGlauberDynamics2D2018|<tuple|152|?>>
+    <associate|bib-Shen2018|<tuple|153|?>>
+    <associate|bib-hairer_large_scale_2018|<tuple|154|?>>
+    <associate|bib-HairerMattingly2018|<tuple|155|?>>
+    <associate|bib-hairer_discretisations_2018|<tuple|156|?>>
+    <associate|bib-hairer_tightness_2018|<tuple|157|?>>
+    <associate|bib-GubinelliKochOh2018|<tuple|158|?>>
+    <associate|bib-GubinelliHofmanova2018|<tuple|159|?>>
+    <associate|bib-gubinelliPanoramaSingularSPDEs2018|<tuple|160|?>>
+    <associate|bib-chandraDynamicalSineGordonModel2018|<tuple|161|?>>
+    <associate|bib-zhangBackwardStochasticDifferential2017|<tuple|162|?>>
+    <associate|bib-shenWeakUniversalityDynamical2017|<tuple|163|?>>
+    <associate|bib-rocknerRestrictedMarkovUniqueness2017|<tuple|164|?>>
+    <associate|bib-rocknerErgodicityStochasticQuantization2017|<tuple|165|?>>
+    <associate|bib-mourratConstructionPhiDiagrams2017|<tuple|166|?>>
+    <associate|bib-MourratWeber2017|<tuple|167|?>>
+    <associate|bib-mourrat_convergence_2017|<tuple|168|?>>
+    <associate|bib-MW17|<tuple|169|?>>
+    <associate|bib-FukumaUmeda2017|<tuple|170|?>>
+    <associate|bib-fabbriStochasticOptimalControl2017|<tuple|171|?>>
+    <associate|bib-AlbeverioKusuoka2017|<tuple|172|?>>
+    <associate|bib-AartsSeilerSextyStamatescu2017|<tuple|173|?>>
+    <associate|bib-ShimasakiNagataNishimura2016|<tuple|174|?>>
+    <associate|bib-Kupiainen_16|<tuple|175|?>>
+    <associate|bib-hairerDynamicalSineGordonModel2016|<tuple|176|?>>
+    <associate|bib-hairer_regularity_2016|<tuple|177|?>>
+    <associate|bib-chandraAnalyticBPHZTheorem2016|<tuple|178|?>>
+    <associate|bib-AlexandruEtAl2016|<tuple|179|?>>
+    <associate|bib-jaffe_stochastic_2015|<tuple|180|?>>
+    <associate|bib-GubinelliImkellerPerkowski2015|<tuple|181|?>>
+    <associate|bib-nelsonStochasticMechanicsRelativistic2014|<tuple|182|?>>
+    <associate|bib-Hairer2014|<tuple|183|?>>
+    <associate|bib-Friz2014|<tuple|184|?>>
+    <associate|bib-AartsBongiovanniSeilerSexty2014|<tuple|185|?>>
+    <associate|bib-hidaWhiteNoiseInfinite2013|<tuple|186|?>>
+    <associate|bib-FujiiEtAl2013|<tuple|187|?>>
+    <associate|bib-CatellierChouk2013|<tuple|188|?>>
+    <associate|bib-AartsGiudiceSeiler2013|<tuple|189|?>>
+    <associate|bib-AartsBongiovanniSeilerSextyStamatescu2013|<tuple|190|?>>
+    <associate|bib-summers_perspective_2012|<tuple|191|?>>
+    <associate|bib-CristoforettiDiRenzoScorzato2012|<tuple|192|?>>
+    <associate|bib-Witten2011AnalyticContinuation|<tuple|193|?>>
+    <associate|bib-janMarkovPathsLoops2011|<tuple|194|?>>
+    <associate|bib-Bahouri2011|<tuple|195|?>>
+    <associate|bib-AartsSeilerStamatescu2010|<tuple|196|?>>
+    <associate|bib-bogachevEllipticParabolicEquations2009|<tuple|197|?>>
+    <associate|bib-BenfattoFalcoMastropietro2009|<tuple|198|?>>
+    <associate|bib-Lechner2008|<tuple|199|?>>
+    <associate|bib-da_prato_stochastic_2008|<tuple|200|?>>
+    <associate|bib-albeverioRemarkNonequivalenceTimezero2008|<tuple|201|?>>
+    <associate|bib-BenfattoFalcoMastropietro2007|<tuple|202|?>>
+    <associate|bib-albeverioRemarkIntegrationParts2006|<tuple|203|?>>
+    <associate|bib-guerraEuclideanFieldTheory2005|<tuple|204|?>>
+    <associate|bib-Segal2004|<tuple|205|?>>
+    <associate|bib-Dimock2004|<tuple|206|?>>
+    <associate|bib-DaPratoDebussche2003|<tuple|207|?>>
+    <associate|bib-brydgesCriticalF42003|<tuple|208|?>>
+    <associate|bib-bolthausenLargeDeviationsInteracting2002|<tuple|209|?>>
+    <associate|bib-albeverioMapsEllipticSPDEs2002|<tuple|210|?>>
+    <associate|bib-wuUniquenessNelsonDiffusions2000|<tuple|211|?>>
+    <associate|bib-limingUniquenessNelsonsDiffusions1999|<tuple|212|?>>
+    <associate|bib-anderssonFiniteDimensionalApproximations1999|<tuple|213|?>>
+    <associate|bib-albeverioStochasticQuantizationTwoDimensional1999|<tuple|214|?>>
+    <associate|bib-BoueDupuis1998|<tuple|215|?>>
+    <associate|bib-Janson1997|<tuple|216|?>>
+    <associate|bib-jona-lasinioStudyStochasticDifferential1996|<tuple|217|?>>
+    <associate|bib-bourgainInvariantMeasuresDdefocusing1996|<tuple|218|?>>
+    <associate|bib-albeverioTrivialSolutionsNonlineartwospace1996|<tuple|219|?>>
+    <associate|bib-nualartMalliavinCalculusRelated1995|<tuple|220|?>>
+    <associate|bib-mckeanStatisticalMechanicsNonlinear1995|<tuple|221|?>>
+    <associate|bib-mckeanErratumStatisticalMechanics1995|<tuple|222|?>>
+    <associate|bib-kirillovReconstructionMeasuresTheir1995|<tuple|223|?>>
+    <associate|bib-kirillovInfinitedimensionalAnalysisQuantum1994|<tuple|224|?>>
+    <associate|bib-shcherbakovElementsStochasticAnalysis1993b|<tuple|225|?>>
+    <associate|bib-shcherbakovElementsStochasticAnalysis1993a|<tuple|226|?>>
+    <associate|bib-shcherbakovElementsStochasticAnalysis1993|<tuple|227|?>>
+    <associate|bib-ignatyukConvergenceMethodStochastic1993|<tuple|228|?>>
+    <associate|bib-ignatyukConvergenceStochasticQuantization1993|<tuple|229|?>>
+    <associate|bib-bertiniStochasticQuantizationStochastic1993|<tuple|230|?>>
+    <associate|bib-kirillovTwoMathematicalProblems1992a|<tuple|231|?>>
+    <associate|bib-kirillovTwoMathematicalProblems1992|<tuple|232|?>>
+    <associate|bib-Rivasseau_book|<tuple|233|?>>
+    <associate|bib-kirillovTwoMathematicalProblems1991a|<tuple|234|?>>
+    <associate|bib-kirillovTwoMathematicalProblems1991|<tuple|235|?>>
+    <associate|bib-funakiReversibleMeasuresMultidimensional1991|<tuple|236|?>>
+    <associate|bib-albeverioStochasticDifferentialEquations1991|<tuple|237|?>>
+    <associate|bib-jona-lasinioLargeDeviationsTheory1990|<tuple|238|?>>
+    <associate|bib-jona-lasinioLargeDeviationEstimates1990|<tuple|239|?>>
+    <associate|bib-jona-lasinioStochasticQuantizationGauge1988|<tuple|240|?>>
+    <associate|bib-damgaardStochasticQuantization1988|<tuple|241|?>>
+    <associate|bib-borkarStochasticQuantizationField1988|<tuple|242|?>>
+    <associate|bib-jona-lasinioStochasticQuantizationNew1987|<tuple|243|?>>
+    <associate|bib-iwataInfiniteDimensionalStochastic1987|<tuple|244|?>>
+    <associate|bib-GlimmJaffe1987|<tuple|245|?>>
+    <associate|bib-damgaardStochasticQuantization1987|<tuple|246|?>>
+    <associate|bib-FeldmanMagnenRivasseauSeneor1986|<tuple|247|?>>
+    <associate|bib-ryangCanonicalStochasticQuantization1985|<tuple|248|?>>
+    <associate|bib-nelsonQuantumFluctuations1985|<tuple|249|?>>
+    <associate|bib-jona-lasinioStochasticQuantizationField1985|<tuple|250|?>>
+    <associate|bib-polchinski_renormalization_1984|<tuple|251|?>>
+    <associate|bib-klein_supersymmetry_1984|<tuple|252|?>>
+    <associate|bib-Parisi1983ComplexProbabilities|<tuple|253|?>>
+    <associate|bib-Seiler1982GaugeTheories|<tuple|254|?>>
+    <associate|bib-Zwanziger1981|<tuple|255|?>>
+    <associate|bib-ParisiWu1981|<tuple|256|?>>
+    <associate|bib-parisi_correlation_1981|<tuple|257|?>>
+    <associate|bib-parisi_random_1979|<tuple|258|?>>
+    <associate|bib-MagnenSeneor1977|<tuple|259|?>>
+    <associate|bib-FeldmanOsterwalder1976|<tuple|260|?>>
+    <associate|bib-OsterwalderSchrader1975|<tuple|261|?>>
+    <associate|bib-guerraEuclideanQuantumField1975|<tuple|262|?>>
+    <associate|bib-Simon1974|<tuple|263|?>>
+    <associate|bib-GlimmJaffeSpencer1974|<tuple|264|?>>
+    <associate|bib-OsterwalderSchrader1973|<tuple|265|?>>
+    <associate|bib-Osterwalder73II|<tuple|266|?>>
+    <associate|bib-NelsonFree1973|<tuple|267|?>>
+    <associate|bib-NelsonConstruction1973|<tuple|268|?>>
+    <associate|bib-Osterwalder72|<tuple|269|?>>
+    <associate|bib-Segal1970|<tuple|270|?>>
+    <associate|bib-symanzik|<tuple|271|?>>
+    <associate|bib-GlimmJaffe1968Phi42|<tuple|272|?>>
+    <associate|bib-MR0214150|<tuple|273|?>>
+    <associate|bib-Nelson1966|<tuple|274|?>>
+    <associate|bib-Wightman1956|<tuple|275|?>>
   </collection>
 </references>

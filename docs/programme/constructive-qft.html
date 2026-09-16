@@ -1,0 +1,713 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:x="https://www.texmacs.org/2002/extensions" xmlns:m="http://www.w3.org/1998/Math/MathML">
+  <head>
+    <title>Constructive quantum field theory &ndash; StochFields</title>
+    <meta charset="utf-8" content="TeXmacs 2.1.4" name="generator"></meta>
+    <link href="/resources/notes-base.css" type="text/css" rel="stylesheet"></link>
+    <link href="/resources/favicon-32x32.png" rel="icon"></link>
+    <script src="/resources/highlight.pack.js" language="javascript" defer></script>
+    <script src="/resources/notes-base.js" language="javascript" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" language="javascript"></script>
+  </head>
+  <body>
+    <div class="notes-header">
+      <p>
+        [<a href="../main.html">home</a>] [<a href="./programme.html">programme</a>] [<a href="./qft-euclidean-qft.html">QFT/EQFT</a>]
+        [<a href="./constructive-qft.html">constructive QFT</a>] [<a href="./stochastic-quantisation.html">SQ foundations</a>] [<a
+        href="./stochastic-quantisation-literature.html">SQ literature</a>] [<a href="./complex-langevin-thimbles.html">complex Langevin / thimbles</a>]
+        [<a href="./wilson-ito.html">Wilson&ndash;It&ocirc;</a>] [<a href="./variational-method.html">variational
+        method</a>] [<a href="./probabilistic-qft.html">probabilistic QFT</a>] [<a href="./bibliography.html">bibliography</a>]<em
+        class="notes-header-name">StochFields</em>
+      </p>
+    </div>
+    <div class="sf-wide-banner">
+      <img class="image" src="../../resources/stochfields-qft-eqft-hero.png" width="768" alt=""></img>
+    </div>
+    <h1 id="auto-1">Constructive quantum field theory<span style="margin-left: 1em"></span></h1>
+    <p>
+      <font style="font-size: 90.0%">Editorial review: 16 September 2026. Historical snapshots
+      and manuscript versions are identified in the text.</font>
+    </p>
+    <div class="notes-abstract">
+      A historical and mathematical introduction to constructive QFT: how
+      exact interacting models are built, what has been proved about them,
+      which examples matter, and where the major open problems remain.
+    </div>
+    <div class="sf-wide-lede">
+      Constructive quantum field theory asks for more than a formal Lagrangian
+      or a perturbation series. It seeks a cutoff-free mathematical model
+      satisfying a precise set of quantum-field-theoretic axioms, and then
+      asks whether that model has the expected particles, phases, scattering,
+      symmetries, and classical or perturbative limits. The subject joins
+      functional analysis, probability, statistical mechanics, operator
+      algebras, and renormalisation.
+    </div>
+    <p>
+      <nav aria-label="On this page"><div class="sf-contents">
+        <a href="#reading-1">What does it mean to construct a QFT?</a>; <a href="#reading-2">A
+        historical route</a>; <a href="#reading-3">What the classical constructive
+        programme achieved</a>; <a href="#reading-4">A catalogue of instructive
+        models</a>; <a href="#reading-5">What remains open</a>; <a href="#reading-6">Bibliography</a>
+      </div></nav>
+    </p>
+    <h2 id="auto-2">What does it mean to construct a QFT?<span style="margin-left: 1em"></span></h2>
+    <p>
+      <a id="reading-1"></a>
+    </p>
+    <p>
+      There is no single construction format. A relativistic theory may be
+      presented by Wightman fields, a Haag&ndash;Kastler net of local
+      observable algebras, or Euclidean Schwinger functions from which a
+      Lorentzian theory is reconstructed. What makes the work constructive is
+      that the objects exist nonperturbatively and that the relevant axioms
+      are proved, rather than assumed order by order [<a href="#bib-summers_perspective_2012">7</a>, <a href="#bib-GlimmJaffe1987">12</a>,
+      <a href="#bib-Dedushenko2023">2</a>].
+    </p>
+    <div class="sf-message-grid">
+      <div class="sf-message-card">
+        <div class="sf-message-number">
+          DEFINE
+        </div>
+        <br />
+        Choose the target notion of QFT: fields, local algebras, or Euclidean
+        correlation functions with a reconstruction theorem.
+      </div>
+      <div class="sf-message-card">
+        <div class="sf-message-number">
+          REGULARISE
+        </div>
+        <br />
+        Introduce ultraviolet and volume cutoffs so that the interaction is
+        initially a genuine operator, measure, or finite-dimensional integral.
+      </div>
+      <div class="sf-message-card">
+        <div class="sf-message-number">
+          CONTROL
+        </div>
+        <br />
+        Prove estimates uniform in the cutoffs, including stability,
+        renormalisation, and decay or compactness.
+      </div>
+      <div class="sf-message-card">
+        <div class="sf-message-number">
+          REMOVE
+        </div>
+        <br />
+        Take the limits and verify locality, covariance, positivity, and the
+        spectral or reconstruction conditions.
+      </div>
+      <div class="sf-message-card">
+        <div class="sf-message-number">
+          INTERPRET
+        </div>
+        <br />
+        Study the mass spectrum, scattering, phases, symmetries, and the
+        relation with perturbation theory.
+      </div>
+    </div>
+    <p>
+      For a bosonic Euclidean model the regularised starting point often has
+      the schematic form
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle \mu_{\Lambda, \kappa} (\mathrm{d} \phi) = Z_{\Lambda,
+        \kappa}^{- 1} \exp (-
+V_{\Lambda, \kappa} (\phi)) \mu_{C_{\kappa}}
+        (\mathrm{d} \phi) .\)
+      </center>
+    </div>
+    <p>
+      Here \(\kappa\) is an ultraviolet scale, \(\Lambda\) is a finite region,
+      and the interaction contains the counterterms required by the model. The
+      central problem is not writing this expression but proving that its
+      correlations converge as \(\kappa \rightarrow \infty\) and \(\Lambda
+      \nearrow \mathbb{R}^d\), and that the limit retains the properties
+      needed for a quantum theory.
+    </p>
+    <h2 id="auto-3">1<span style="margin-left: 1em"></span>A historical route<span style="margin-left: 1em"></span></h2>
+    <p>
+      <a id="reading-2"></a>
+    </p>
+    <h3 id="auto-4">1.1<span style="margin-left: 1em"></span>Axioms and the first cutoff-free
+    interacting fields<span style="margin-left: 1em"></span></h3>
+    <p>
+      The axiomatic programmes of the 1950s and 1960s clarified the goal. The
+      Wightman framework described covariant operator-valued distributions on
+      a Hilbert space; the algebraic approach organised observables by
+      spacetime region. These formulations turned the vague demand that a QFT
+      &ldquo;exist&rdquo; into a list of mathematical properties.
+    </p>
+    <p>
+      The first decisive interacting examples came from the Hamiltonian
+      method. In 1968 Glimm and Jaffe constructed the local dynamics of the
+      \(\lambda \phi^4_2\) model without spatial cutoffs; later papers
+      completed its vacuum representation and covariance [<a href="#bib-GlimmJaffe1968Phi42">24</a>].
+      The work also made a conceptual point precise: after the cutoff is
+      removed, the interacting theory generally lives in a representation
+      inequivalent to the free Fock representation. The method was extended to
+      general stable \(P (\phi)_2\) and Yukawa models [<a href="#bib-GlimmJaffe1987">12</a>, <a
+      href="#bib-Simon1974">19</a>].
+    </p>
+    <h3 id="auto-5">1.2<span style="margin-left: 1em"></span>The Euclidean turn<span style="margin-left: 1em"></span></h3>
+    <p>
+      Euclidean methods reorganised the problem as one about random fields and
+      statistical mechanics. Symanzik's Euclidean formulation, Nelson's Markov
+      viewpoint, and the Osterwalder&ndash;Schrader reconstruction theorem
+      supplied the bridge back to relativistic QFT [<a href="#bib-symanzik">23</a>, <a href="#bib-NelsonConstruction1973">22</a>,
+      <a href="#bib-OsterwalderSchrader1973">21</a>, <a href="#bib-OsterwalderSchrader1975">17</a>]. Reflection positivity is crucial: a
+      positive Euclidean measure alone does not automatically produce a
+      positive Hilbert space after reconstruction.
+    </p>
+    <p>
+      Cluster expansions, correlation inequalities, and lattice approximations
+      then gave infinite-volume limits for broad classes of \(P (\phi)_2\)
+      theories. Glimm, Jaffe, and Spencer proved the Wightman axioms and
+      isolated particle masses at weak coupling; Guerra, Rosen, and Simon
+      connected the Euclidean fields to classical statistical mechanics [<a
+      href="#bib-GlimmJaffeSpencer1974">20</a>, <a href="#bib-guerraEuclideanQuantumField1975">18</a>].
+    </p>
+    <p>
+      Three-dimensional \(\phi^4_3\) required genuine ultraviolet
+      renormalisation. Feldman and Osterwalder proved the Wightman axioms and
+      a mass gap at weak coupling, while Magnen and Seneor established Borel
+      summability of the Euclidean theory [<a href="#bib-FeldmanOsterwalder1976">16</a>, <a href="#bib-MagnenSeneor1977">15</a>].
+      This was a central demonstration that counterterms, cutoff removal, and
+      quantum reconstruction could all be controlled in a model more singular
+      than Wick-ordered two-dimensional scalar theory.
+    </p>
+    <h3 id="auto-6">1.3<span style="margin-left: 1em"></span>Renormalisation groups, fermions, and the
+    dimensional boundary<span style="margin-left: 1em"></span></h3>
+    <p>
+      From the late 1970s onward, multiscale and renormalisation-group methods
+      became constructive tools rather than formal bookkeeping. They organised
+      integrations by momentum scale and controlled the flow of relevant and
+      marginal couplings. The massive Gross&ndash;Neveu model in two
+      dimensions was a landmark scaling-critical example: it is asymptotically
+      free, satisfies the Osterwalder&ndash;Schrader axioms at weak
+      renormalised coupling, and its Schwinger functions are recovered by
+      Borel summation [<a href="#bib-FeldmanMagnenRivasseauSeneor1986">13</a>, <a href="#bib-Rivasseau_book">11</a>].
+    </p>
+    <p>
+      Constructive work also revealed genuine obstructions. For scalar
+      \(\phi^4\) theory, dimensions above four lead to Gaussian continuum
+      limits under the standard scaling regimes. In four dimensions the issue
+      is marginal; a major modern theorem proves Gaussianity for the critical
+      scaling limits of the four-dimensional Ising and \(\phi^4\) models
+      covered by its hypotheses [<a href="#bib-AizenmanDuminilCopin2021">4</a>]. Such triviality theorems are
+      constructive achievements: they identify when a plausible limiting
+      procedure cannot yield the hoped-for interacting theory.
+    </p>
+    <h3 id="auto-7">1.4<span style="margin-left: 1em"></span>Algebraic and integrable constructions<span
+    style="margin-left: 1em"></span></h3>
+    <p>
+      A different branch starts from localisation and scattering rather than a
+      Lagrangian. In two dimensions, factorising scattering matrices make the
+      inverse scattering problem tractable. Lechner constructed
+      wedge-localised algebras and recovered nontrivial local
+      Haag&ndash;Kastler nets for a broad class of factorising S-matrices,
+      including examples related to the Sinh&ndash;Gordon model; the resulting
+      theories have the prescribed scattering and are asymptotically complete
+      [<a href="#bib-Lechner2008">9</a>].
+    </p>
+    <p>
+      Lorentzian algebraic methods have also returned to Lagrangian models.
+      Bahns, Fredenhagen, and Rejzner constructed local von Neumann algebras
+      for Sine&ndash;Gordon in its ultraviolet-finite regime and established
+      the corresponding massive-Thirring relation at the level treated there
+      [<a href="#bib-BahnsFredenhagenRejzner2021">3</a>]. This complements Euclidean and multiscale proofs of
+      the massive Thirring model and of Coleman's correspondence in specified
+      regimes [<a href="#bib-BenfattoFalcoMastropietro2007">10</a>, <a href="#bib-BenfattoFalcoMastropietro2009">8</a>].
+    </p>
+    <h3 id="auto-8">1.5<span style="margin-left: 1em"></span>New probabilistic constructions<span style="margin-left: 1em"></span></h3>
+    <p>
+      Singular SPDEs, stochastic quantisation, scale-dependent stochastic
+      control, and flow equations have renewed the constructive programme.
+      They give pathwise or variational access to Euclidean measures and their
+      observables [<a href="#bib-Hairer2014">6</a>, <a href="#bib-BarashkovGubinelli2020">5</a>]. Duch's construction of the
+      massive Euclidean Gross&ndash;Neveu model by a Polchinski flow is a
+      recent example: it replaces the classical cluster-expansion machinery by
+      a fixed point analysis of the effective potential [<a href="#bib-duchConstructionGrossNeveuModel2024">1</a>].
+    </p>
+    <p>
+      These newer methods construct important Euclidean objects, but the same
+      logical distinctions remain. Existence of a measure, construction of a
+      stationary dynamics, reflection positivity, infinite-volume control, and
+      reconstruction of a relativistic QFT are separate achievements. The <a
+      href="qft-euclidean-qft.html">QFT/EQFT page</a>, <a href="stochastic-quantisation.html">stochastic-quantisation review</a>,
+      and <a href="variational-method.html">variational-method review</a> develop these interfaces.
+    </p>
+    <h2 id="auto-9">2<span style="margin-left: 1em"></span>What the classical constructive programme
+    achieved<span style="margin-left: 1em"></span></h2>
+    <p>
+      <a id="reading-3"></a>
+    </p>
+    <div class="sf-status-grid">
+      <div class="sf-status-card sf-status-rigorous">
+        <div class="sf-status-label">
+          Existence and reconstruction
+        </div>
+        <ul>
+          <li>
+            <p>
+              Cutoff-free interacting scalar and fermionic models in two
+              dimensions, and scalar models in three dimensions.
+            </p>
+          </li>
+          <li>
+            <p>
+              Verification of Wightman, Osterwalder&ndash;Schrader, or
+              Haag&ndash;Kastler axioms in model-dependent regimes.
+            </p>
+          </li>
+          <li>
+            <p>
+              Mathematically controlled ultraviolet renormalisation,
+              thermodynamic limits, and inequivalent interacting
+              representations.
+            </p>
+          </li>
+        </ul>
+      </div>
+      <div class="sf-status-card sf-status-programmatic">
+        <div class="sf-status-label">
+          Physics beyond existence
+        </div>
+        <ul>
+          <li>
+            <p>
+              Mass gaps, isolated one-particle states, nontrivial scattering,
+              and in some models asymptotic completeness.
+            </p>
+          </li>
+          <li>
+            <p>
+              Phase transitions, spontaneous symmetry breaking, soliton
+              sectors, and bound-state information.
+            </p>
+          </li>
+          <li>
+            <p>
+              Asymptotic expansions and Borel summability linking exact models
+              to perturbative calculations.
+            </p>
+          </li>
+          <li>
+            <p>
+              Triviality results that delimit which continuum interactions can
+              survive a given scaling limit.
+            </p>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <p>
+      No single model exhibits every item. A construction theorem must always
+      be read with its dimension, parameter range, volume, chosen observables,
+      and target axioms in view.
+    </p>
+    <h2 id="auto-10">3<span style="margin-left: 1em"></span>A catalogue of instructive models<span style="margin-left: 1em"></span></h2>
+    <p>
+      <a id="reading-4"></a>
+    </p>
+    <div class="sf-grid">
+      <div class="sf-card">
+        <b>\(P (\phi)_2\) and \(\phi^4_2\)</b><br />The foundational family.
+        Stable polynomial interactions admit exact Euclidean and Lorentzian
+        constructions; weak-coupling results include a mass gap, particles,
+        and nontrivial scattering, while other parameter regimes exhibit phase
+        transitions and soliton sectors.
+      </div>
+      <div class="sf-card">
+        <b>\(\phi^4_3\)</b><br />The prototype requiring ultraviolet mass and
+        vacuum-energy renormalisation. Existence, reconstruction, a
+        weak-coupling mass gap, and Borel summability are among its classical
+        achievements.
+      </div>
+      <div class="sf-card">
+        <b>Exponential and Sine&ndash;Gordon fields</b><br />Periodic and
+        exponential interactions connect constructive QFT with Coulomb gases,
+        bosonisation, and topological sectors. Results depend sharply on the
+        coupling and on whether one asks for finite- or infinite-volume
+        control.
+      </div>
+      <div class="sf-card">
+        <b>Yukawa models</b><br />Coupled boson&ndash;fermion fields test
+        Grassmann integration, determinants, counterterms, and reflection
+        positivity. Constructive results exist in two dimensions and, in more
+        restricted regimes, in three.
+      </div>
+      <div class="sf-card">
+        <b>Gross&ndash;Neveu model</b><br />A two-dimensional quartic fermion
+        model that is renormalisable and asymptotically free. It is a
+        principal laboratory for rigorous fermionic renormalisation groups and
+        modern flow-equation methods.
+      </div>
+      <div class="sf-card">
+        <b>Thirring models</b><br />Current&ndash;current interactions provide
+        rigorous examples beyond superrenormalisable scalar theory and support
+        precise forms of bosonisation and the Sine&ndash;Gordon/Thirring
+        correspondence in stated regimes.
+      </div>
+      <div class="sf-card">
+        <b>Factorising S-matrix models</b><br />Two-dimensional algebraic
+        constructions start from scattering data, build wedge algebras, and
+        recover local observables. They show that a Lagrangian is not the only
+        route to an exact interacting QFT.
+      </div>
+      <div class="sf-card">
+        <b>Gauge theories</b><br />Two-dimensional Yang&ndash;Mills and
+        lattice gauge models provide rigorous benchmarks. Four-dimensional
+        non-abelian Yang&ndash;Mills with a mass gap remains the central
+        unsolved constructive problem [<a href="#bib-Seiler1982GaugeTheories">14</a>].
+      </div>
+      <div class="sf-card">
+        <b>\(\phi^4_4\) and critical Ising</b><br />Here a negative conclusion
+        is fundamental: rigorous marginal-triviality results show Gaussian
+        critical scaling limits in the regimes covered by the theorem, sharply
+        marking the four-dimensional boundary.
+      </div>
+    </div>
+    <h2 id="auto-11">4<span style="margin-left: 1em"></span>What remains open<span style="margin-left: 1em"></span></h2>
+    <p>
+      <a id="reading-5"></a>
+    </p>
+    <p>
+      The largest gap is four-dimensional gauge theory. A construction of pure
+      Yang&ndash;Mills satisfying axioms at least as strong as the standard
+      relativistic frameworks, together with a positive mass gap, is still
+      open. Full nonperturbative constructions of QED, QCD, and the Standard
+      Model are likewise unavailable [<a href="#bib-summers_perspective_2012">7</a>, <a href="#bib-Seiler1982GaugeTheories">14</a>, <a
+      href="#bib-Dedushenko2023">2</a>].
+    </p>
+    <p>
+      There are also questions internal to models already known to exist:
+      complete particle spectra, asymptotic completeness, universality between
+      different regularisations, sharp phase diagrams, local operator
+      products, and geometric or gauge-covariant formulations. Modern
+      constructive work therefore has two complementary tasks: build new
+      theories and extract more physics from the theories that have already
+      been built.
+    </p>
+    <div class="sf-wide-closing">
+      Constructive QFT is best viewed as a standard of proof. A formal action
+      suggests a model; a construction controls the removal of its regulators,
+      identifies the limiting observables, verifies the axioms, and determines
+      which physical predictions survive. Its successes in two and three
+      dimensions show that interacting relativistic QFT is mathematically
+      possible. Its open four-dimensional problems show how much remains to be
+      understood.
+    </div>
+    <h2 id="auto-12">Bibliography<span style="margin-left: 1em"></span></h2>
+    <p>
+      <a id="reading-6"></a>
+    </p>
+    <h2 id="auto-13">Bibliography<span style="margin-left: 1em"></span></h2>
+    <div class="compact-block" style="text-indent: 0em">
+      <font style="font-size: 84.0%"><dl>
+        <p>
+          <dt>
+            <strong>[1]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-duchConstructionGrossNeveuModel2024"></a>P.&nbsp;Duch. Construction of Gross-Neveu model using
+              Polchinski flow equation. mar 2024. <a href="https://doi.org/10.48550/arXiv.2403.18562">10.48550/arXiv.2403.18562</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[2]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-Dedushenko2023"></a>M.&nbsp;Dedushenko. Snowmass white paper: the quest
+              to define QFT. <i>International Journal of Modern Physics A</i>,
+              38(4&ndash;5):2330002, 2023. <a href="https://doi.org/10.1142/S0217751X23300028">10.1142/S0217751X23300028</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[3]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-BahnsFredenhagenRejzner2021"></a>D.&nbsp;Bahns, K.&nbsp;Fredenhagen, and
+              K.&nbsp;Rejzner. Local nets of von Neumann algebras in the
+              Sine&ndash;Gordon model. <i>Communications in Mathematical
+              Physics</i>, 383:1&ndash;33, 2021. <a href="https://doi.org/10.1007/s00220-021-03961-y">10.1007/s00220-021-03961-y</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[4]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-AizenmanDuminilCopin2021"></a>M.&nbsp;Aizenman and H.&nbsp;Duminil-Copin. Marginal
+              triviality of the scaling limits of critical 4d Ising and
+              \(\phi^4_4\) models. <i>Annals of Mathematics</i>,
+              194(1):163&ndash;235, 2021. <a href="https://doi.org/10.4007/annals.2021.194.1.3">10.4007/annals.2021.194.1.3</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[5]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-BarashkovGubinelli2020"></a>N.&nbsp;Barashkov and M.&nbsp;Gubinelli. A
+              variational method for \(\Phi^4_3\). <i>Duke Mathematical
+              Journal</i>, 169(17):3339&ndash;3415, 2020. <a href="https://doi.org/10.1215/00127094-2020-0029">10.1215/00127094-2020-0029</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[6]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-Hairer2014"></a>M.&nbsp;Hairer. A theory of regularity structures.
+              <i>Inventiones Mathematicae</i>, 198:269&ndash;504, 2014. <a
+              href="https://doi.org/10.1007/s00222-014-0505-4">10.1007/s00222-014-0505-4</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[7]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-summers_perspective_2012"></a>S.&nbsp;J.&nbsp;Summers. A Perspective on
+              Constructive Quantum Field Theory. <i>Fundamentals of physics,
+              Encyclopedia of Life Support Systems (EOLSS)</i>, 2012. <a href="http://arxiv.org/abs/1203.3991"><tt>http://arxiv.org/abs/1203.3991</tt></a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[8]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-BenfattoFalcoMastropietro2009"></a>G.&nbsp;Benfatto, P.&nbsp;Falco, and
+              V.&nbsp;Mastropietro. Massless Sine&ndash;Gordon and massive
+              Thirring models: proof of Coleman's equivalence.
+              <i>Communications in Mathematical Physics</i>,
+              285(2):713&ndash;762, 2009. <a href="https://doi.org/10.1007/s00220-008-0619-x">10.1007/s00220-008-0619-x</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[9]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-Lechner2008"></a>G.&nbsp;Lechner. Construction of quantum field
+              theories with factorizing \(S\)-Matrices. <i>Communications in
+              Mathematical Physics</i>, 277(3):821&ndash;860, 2008. <a href="https://doi.org/10.1007/s00220-007-0381-5">10.1007/s00220-007-0381-5</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[10]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-BenfattoFalcoMastropietro2007"></a>G.&nbsp;Benfatto, P.&nbsp;Falco, and
+              V.&nbsp;Mastropietro. Functional integral construction of the
+              massive Thirring model: verification of axioms and massless
+              limit. <i>Communications in Mathematical Physics</i>,
+              273(1):67&ndash;118, 2007. <a href="https://doi.org/10.1007/s00220-007-0254-y">10.1007/s00220-007-0254-y</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[11]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-Rivasseau_book"></a>V.&nbsp;Rivasseau. <i>From perturbative to
+              constructive renormalization</i>. Princeton Series in Physics.
+              Princeton University Press, 1991. 
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[12]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-GlimmJaffe1987"></a>J.&nbsp;Glimm and A.&nbsp;Jaffe. <i>Quantum Physics:
+              A Functional Integral Point of View</i>. Springer, 2 edition,
+              1987. <a href="https://doi.org/10.1007/978-1-4612-4728-9">10.1007/978-1-4612-4728-9</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[13]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-FeldmanMagnenRivasseauSeneor1986"></a>J.&nbsp;S.&nbsp;Feldman, J.&nbsp;Magnen,
+              V.&nbsp;Rivasseau, and R.&nbsp;S&eacute;n&eacute;or. A
+              renormalizable field theory: the massive Gross&ndash;Neveu model
+              in two dimensions. <i>Communications in Mathematical
+              Physics</i>, 103(1):67&ndash;103, 1986. <a href="https://doi.org/10.1007/BF01464282">10.1007/BF01464282</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[14]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-Seiler1982GaugeTheories"></a>E.&nbsp;Seiler. <i>Gauge Theories as a Problem of
+              Constructive Quantum Field Theory and Statistical Mechanics</i>,
+              volume 159 of <i>Lecture Notes in Physics</i>. Springer, 1982.
+              <a href="https://doi.org/10.1007/3-540-11559-5">10.1007/3-540-11559-5</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[15]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-MagnenSeneor1977"></a>J.&nbsp;Magnen and R.&nbsp;S&eacute;n&eacute;or.
+              Phase space cell expansion and Borel summability for the
+              Euclidean \(\phi^4_3\) theory. <i>Communications in Mathematical
+              Physics</i>, 56(3):237&ndash;276, 1977. <a href="https://doi.org/10.1007/BF01614211">10.1007/BF01614211</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[16]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-FeldmanOsterwalder1976"></a>J.&nbsp;S.&nbsp;Feldman and K.&nbsp;Osterwalder. The
+              Wightman axioms and the mass gap for weakly coupled
+              \((\phi^4)_3\) quantum field theories. <i>Annals of Physics</i>,
+              97(1):80&ndash;135, 1976. <a href="https://doi.org/10.1016/0003-4916(76)90223-2">10.1016/0003-4916(76)90223-2</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[17]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-OsterwalderSchrader1975"></a>K.&nbsp;Osterwalder and R.&nbsp;Schrader. Axioms for
+              Euclidean Green's functions II. <i>Communications in
+              Mathematical Physics</i>, 42(3):281&ndash;305, 1975. <a href="https://doi.org/10.1007/BF01608978">10.1007/BF01608978</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[18]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-guerraEuclideanQuantumField1975"></a>F.&nbsp;Guerra, L.&nbsp;Rosen, and B.&nbsp;Simon. The
+              \(P (\varphi)_2\) Euclidean Quantum Field Theory as Classical
+              Statistical Mechanics. <i>Annals of Mathematics</i>,
+              101(1):111&ndash;189, 1975. <a href="https://doi.org/10.2307/1970988">10.2307/1970988</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[19]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-Simon1974"></a>B.&nbsp;Simon. <i>The \(P (\phi)_2\) Euclidean
+              (Quantum) Field Theory</i>. Princeton University Press, 1974. <a
+              href="https://www.jstor.org/stable/j.ctt13x16st"><tt>https://www.jstor.org/stable/j.ctt13x16st</tt></a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[20]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-GlimmJaffeSpencer1974"></a>J.&nbsp;Glimm, A.&nbsp;Jaffe, and T.&nbsp;Spencer.
+              The Wightman axioms and particle structure in the \(P (\phi)_2\)
+              quantum field model. <i>Annals of Mathematics</i>,
+              100(3):585&ndash;632, 1974. <a href="https://doi.org/10.2307/1970959">10.2307/1970959</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[21]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-OsterwalderSchrader1973"></a>K.&nbsp;Osterwalder and R.&nbsp;Schrader. Axioms for
+              Euclidean Green's functions. <i>Communications in Mathematical
+              Physics</i>, 31:83&ndash;112, 1973. <a href="https://doi.org/10.1007/BF01645738">10.1007/BF01645738</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[22]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-NelsonConstruction1973"></a>E.&nbsp;Nelson. Construction of quantum fields from
+              Markoff fields. <i>Journal of Functional Analysis</i>,
+              12(1):97&ndash;112, 1973. <a href="https://doi.org/10.1016/0022-1236(73)90091-8">10.1016/0022-1236(73)90091-8</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[23]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-symanzik"></a>K.&nbsp;Symanzik. Euclidean quantum field theory. In
+              R.&nbsp;Jost, editor, <i>Local quantum field theory (Varenna
+              lectures)</i>, pages 152&ndash;226. Academic Press, New York,
+              1969. <a href="Https://doi.org/10.1007/978-94-009-0491-0"></a>10.1007/978-94-009-0491-0. 
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[24]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-GlimmJaffe1968Phi42"></a>J.&nbsp;Glimm and A.&nbsp;Jaffe. A \(\lambda \phi^4\)
+              quantum field theory without cutoffs. I. <i>Physical Review</i>,
+              176(5):1945&ndash;1951, 1968. <a href="https://doi.org/10.1103/PhysRev.176.1945">10.1103/PhysRev.176.1945</a>
+            </p>
+          </dd>
+        </p>
+      </dl></font>
+    </div>
+  </body>
+</html>

@@ -21,9 +21,11 @@
 
   <notes-header>
 
-  <sf-wide-banner|<image|../../resources/stochfields-probabilistic-qft-hero.png|48em|||>>
+  <sf-wide-banner|<sf-accessible-image||<image|../../resources/stochfields-probabilistic-qft-hero.png|48em|||>>>
 
   <chapter*|Probabilistic QFT>
+
+  <sf-review-date>
 
   <notes-abstract|A selective map beyond stochastic quantisation: Liouville
   CFT, Toda theory, Liouville quantum gravity, conformal welding, and
@@ -37,9 +39,18 @@
   conformal loop ensemble. Each entry states both what a paper proves and
   what remains outside its scope.>
 
+  <sf-contents|<hlink|Scope and conceptual map|#reading-1>; <hlink|Historical
+  perspective|#reading-2>; <hlink|Liouville CFT: path integrals, bootstrap,
+  and gluing|#reading-3>; <hlink|Toda theory and higher-spin
+  symmetry|#reading-4>; <hlink|Liouville quantum gravity as random metric
+  geometry|#reading-5>; <hlink|A continuum-limit constraint at the upper
+  critical dimension|#reading-6>>
+
   <section|Probabilistic QFT beyond stochastic quantisation>
 
   <subsection|Scope and conceptual map>
+
+  <label|reading-1>
 
   This review concerns continuum fields constructed with probability and the
   random geometries associated with them. Stochastic quantisation is one
@@ -68,6 +79,8 @@
   review|stochastic-quantisation-literature.tm>.
 
   <subsection|Historical perspective>
+
+  <label|reading-2>
 
   The modern programme brings together several lines of work. The physics of
   two-dimensional gravity motivated Liouville theory; conformal bootstrap
@@ -106,6 +119,8 @@
   construction in QFT and random geometry.>
 
   <subsection|Liouville CFT: path integrals, bootstrap, and gluing>
+
+  <label|reading-3>
 
   <paperreview|Two decades of probabilistic Liouville
   CFT|<cite|RhodesVargas2025>|Rhodes and Vargas trace the probabilistic
@@ -152,6 +167,8 @@
 
   <subsection|Toda theory and higher-spin symmetry>
 
+  <label|reading-4>
+
   <paperreview|Probabilistic construction of Toda
   CFT|<cite|CercleRhodesVargas2021>|Cercl\<#00E9\>, Rhodes, and Vargas
   construct Toda CFTs associated with complex simple Lie algebras from
@@ -188,6 +205,8 @@
   constants are not obtained here.>
 
   <subsection|Liouville quantum gravity as random metric geometry>
+
+  <label|reading-5>
 
   <paperreview|Existence and uniqueness of the subcritical LQG
   metric|<cite|GwynneMiller2021>|Gwynne and Miller establish the LQG metric
@@ -244,6 +263,8 @@
   following result provides a contrast to the constructions above.
 
   <subsection|A continuum-limit constraint at the upper critical dimension>
+
+  <label|reading-6>
 
   <paperreview|Marginal triviality of four-dimensional Ising and
   <math|\<phi\><rsup|4>>|<cite|AizenmanDuminilCopin2021>|Aizenman and
@@ -358,6 +379,7 @@
 
 <\initial>
   <\collection>
+    <associate|html-title|Probabilistic QFT -- StochFields>
     <associate|page-medium|papyrus>
     <associate|preamble|false>
   </collection>

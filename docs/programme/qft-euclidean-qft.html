@@ -2,7 +2,8 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:x="https://www.texmacs.org/2002/extensions" xmlns:m="http://www.w3.org/1998/Math/MathML">
   <head>
-    <title>StochFields</title>
+    <title>From Euclidean random fields to quantum fields &ndash;
+    StochFields</title>
     <meta charset="utf-8" content="TeXmacs 2.1.4" name="generator"></meta>
     <link href="/resources/notes-base.css" type="text/css" rel="stylesheet"></link>
     <link href="/resources/favicon-32x32.png" rel="icon"></link>
@@ -14,16 +15,21 @@
     <div class="notes-header">
       <p>
         [<a href="../main.html">home</a>] [<a href="./programme.html">programme</a>] [<a href="./qft-euclidean-qft.html">QFT/EQFT</a>]
-        [<a href="./stochastic-quantisation.html">SQ foundations</a>] [<a href="./stochastic-quantisation-literature.html">SQ literature</a>] [<a href="./complex-langevin-thimbles.html">complex
-        Langevin / thimbles</a>] [<a href="./wilson-ito.html">Wilson&ndash;Ito</a>] [<a href="./variational-method.html">variational
+        [<a href="./constructive-qft.html">constructive QFT</a>] [<a href="./stochastic-quantisation.html">SQ foundations</a>] [<a
+        href="./stochastic-quantisation-literature.html">SQ literature</a>] [<a href="./complex-langevin-thimbles.html">complex Langevin / thimbles</a>]
+        [<a href="./wilson-ito.html">Wilson&ndash;It&ocirc;</a>] [<a href="./variational-method.html">variational
         method</a>] [<a href="./probabilistic-qft.html">probabilistic QFT</a>] [<a href="./bibliography.html">bibliography</a>]<em
         class="notes-header-name">StochFields</em>
       </p>
     </div>
     <div class="sf-wide-banner">
-      <img class="image" src="../../resources/stochfields-qft-eqft-hero.png" width="768"></img>
+      <img class="image" src="../../resources/stochfields-qft-eqft-hero.png" width="768" alt=""></img>
     </div>
     <h1 id="auto-1">From Euclidean random fields to quantum fields<span style="margin-left: 1em"></span></h1>
+    <p>
+      <font style="font-size: 90.0%">Editorial review: 16 September 2026. Historical snapshots
+      and manuscript versions are identified in the text.</font>
+    </p>
     <div class="notes-abstract">
       How Euclidean random fields can give rise to quantum fields: analytic
       continuation, reflection positivity, spatial Markov properties, and the
@@ -39,7 +45,7 @@
       aspect of locality.
     </div>
     <div class="sf-slide-figure">
-      <img class="image" src="../../resources/qft-eqft/wick-os-bridge-artistic.svg" width="768"></img>
+      <img class="image" src="../../resources/qft-eqft/wick-os-bridge-artistic.svg" width="768" alt="Euclidean random fields and Lorentzian quantum fields are connected by analytic continuation and Osterwalder-Schrader reconstruction; this requires positivity and regularity, not just a formal change of time."></img>
       <div class="sf-slide-caption">
         Two descriptions of one theory. Analytic continuation sends suitable
         Lorentzian vacuum correlations to Euclidean Schwinger functions;
@@ -47,7 +53,22 @@
         theory when the Euclidean data satisfy the required axioms.
       </div>
     </div>
+    <p>
+      <nav aria-label="On this page"><div class="sf-contents">
+        <a href="#reading-1">Two signatures, two useful languages</a>; <a href="#reading-2">A brief
+        historical route</a>; <a href="#reading-3">Reflection positivity builds the
+        physical Hilbert space</a>; <a href="#reading-4">The Markov field hidden in local
+        Euclidean models</a>; <a href="#reading-5">Nelson: boundaries screen</a>; <a href="#reading-6">Segal:
+        cutting and gluing is composition</a>; <a href="#reading-7">Worked example: the
+        free massive scalar field</a>; <a href="#reading-8">Why a mathematical definition
+        of QFT is still open</a>; <a href="#reading-9">Where the Markov-field viewpoint
+        fits</a>
+      </div></nav>
+    </p>
     <h2 id="auto-2">Two signatures, two useful languages<span style="margin-left: 1em"></span></h2>
+    <p>
+      <a id="reading-1"></a>
+    </p>
     <p>
       In the Wightman formulation, a relativistic quantum field theory
       consists of operator-valued distributions on a Hilbert space, a vacuum,
@@ -113,6 +134,9 @@
     </p>
     <h2 id="auto-3">A brief historical route<span style="margin-left: 1em"></span></h2>
     <p>
+      <a id="reading-2"></a>
+    </p>
+    <p>
       The axiomatic and constructive approaches developed together. Wightman's
       1956 formulation made the properties of quantum fields precise, while
       Euclidean methods recast construction in terms of measures and
@@ -132,6 +156,9 @@
     </p>
     <h2 id="auto-4">Reflection positivity builds the physical Hilbert space<span
     style="margin-left: 1em"></span></h2>
+    <p>
+      <a id="reading-3"></a>
+    </p>
     <p>
       Choose one Euclidean coordinate \(\tau\) to play the role of time, and
       let \(\theta (\tau, x) = (- \tau, x)\) reflect it at the hyperplane
@@ -155,7 +182,7 @@
       expectation becomes a quantum inner product.
     </p>
     <div class="sf-slide-figure">
-      <img class="image" src="../../resources/qft-eqft/os-positivity-artistic.svg" width="768"></img>
+      <img class="image" src="../../resources/qft-eqft/os-positivity-artistic.svg" width="768" alt="Reflect positive-time observables across the time-zero boundary. Their reflected expectation defines a positive semidefinite form; quotienting its null space and completing gives the physical Hilbert space."></img>
       <div class="sf-slide-caption">
         Reflection turns a positive-time observable into its mirror partner.
         Positivity of the resulting pairing is exactly what allows Euclidean
@@ -171,6 +198,9 @@
       establishes a relativistic quantum theory.
     </p>
     <h2 id="auto-5">The Markov field hidden in local Euclidean models<span style="margin-left: 1em"></span></h2>
+    <p>
+      <a id="reading-4"></a>
+    </p>
     <p>
       The second structure is spatial rather than spectral. For an open region
       \(U\), let \(\mathcal{F} (U)\) denote the information generated by
@@ -237,7 +267,7 @@ U)], \quad A \in L^1 (\mathcal{F}(U)) .\)
       supplied by the resampling identity alone.
     </p>
     <div class="sf-slide-figure">
-      <img class="image" src="../../resources/qft-eqft/markov-specification-artistic.svg" width="768"></img>
+      <img class="image" src="../../resources/qft-eqft/markov-specification-artistic.svg" width="768" alt="A boundary separates an interior region from its exterior. Conditional on boundary data, the two regions are independent in the spatial Markov description."></img>
       <div class="sf-slide-caption">
         A Markov field is not merely a measure with a locality slogan. It is a
         compatible system of conditional laws for all regions. Restriction,
@@ -269,6 +299,9 @@ U)], \quad A \in L^1 (\mathcal{F}(U)) .\)
     </p>
     <h2 id="auto-7">Nelson: boundaries screen<span style="margin-left: 1em"></span></h2>
     <p>
+      <a id="reading-5"></a>
+    </p>
+    <p>
       Nelson's Markov-field formulation uses conditional independence across
       separating hypersurfaces [<a href="#bib-NelsonConstruction1973">9</a>, <a href="#bib-NelsonFree1973">8</a>]. Suppose
       reflection exchanges the two half-spaces, preserves the law, and acts
@@ -292,7 +325,7 @@ U)], \quad A \in L^1 (\mathcal{F}(U)) .\)
       in two dimensions [<a href="#bib-Dimock2004">3</a>].
     </p>
     <div class="sf-slide-figure">
-      <img class="image" src="../../resources/qft-eqft/markov-segal-gluing-artistic.svg" width="768"></img>
+      <img class="image" src="../../resources/qft-eqft/markov-segal-gluing-artistic.svg" width="768" alt="Cut a region along a common boundary. Conditional field laws and boundary amplitudes compose when the pieces are glued by integrating over shared boundary data."></img>
       <div class="sf-slide-caption">
         The same cut has two readings. In probability, the boundary screens
         inside from outside. In Segal's geometric language, the boundary
@@ -301,6 +334,9 @@ U)], \quad A \in L^1 (\mathcal{F}(U)) .\)
       </div>
     </div>
     <h2 id="auto-8">Segal: cutting and gluing is composition<span style="margin-left: 1em"></span></h2>
+    <p>
+      <a id="reading-6"></a>
+    </p>
     <p>
       Segal's geometric formulation, especially transparent in two-dimensional
       conformal field theory, assigns a state space \(\mathcal{H}_{\Sigma}\)
@@ -345,6 +381,9 @@ U)], \quad A \in L^1 (\mathcal{F}(U)) .\)
     </p>
     <h2 id="auto-9">Worked example: the free massive scalar field<span style="margin-left: 1em"></span></h2>
     <p>
+      <a id="reading-7"></a>
+    </p>
+    <p>
       Let \(\mu\) be the centred Gaussian field on \(\mathbb{R}^d\) with
       covariance \(C = (- \Delta + m^2)^{- 1}\). In Euclidean time its
       two-point function can be written
@@ -369,6 +408,9 @@ U)], \quad A \in L^1 (\mathcal{F}(U)) .\)
       descendants in detail [<a href="#bib-Simon1974">6</a>, <a href="#bib-GlimmJaffe1987">4</a>].
     </p>
     <h2 id="auto-10">Why a mathematical definition of QFT is still open<span style="margin-left: 1em"></span></h2>
+    <p>
+      <a id="reading-8"></a>
+    </p>
     <p>
       <a href="https://arxiv.org/abs/2203.08053">Dedushenko's survey of seven decades of axiomatics</a> reaches
       a deliberately sober conclusion: no presently available system covers
@@ -415,7 +457,7 @@ U)], \quad A \in L^1 (\mathcal{F}(U)) .\)
         <br />
         Local products, renormalisation, and gauge symmetry can be organised
         very effectively, often as formal or derived algebraic data rather
-        than a non-perturbative probability measure.
+        than a nonperturbative probability measure.
       </div>
     </div>
     <p>
@@ -436,6 +478,9 @@ U)], \quad A \in L^1 (\mathcal{F}(U)) .\)
       to understand the relations and limits of the available frameworks.
     </p>
     <h2 id="auto-11">Where the Markov-field viewpoint fits<span style="margin-left: 1em"></span></h2>
+    <p>
+      <a id="reading-9"></a>
+    </p>
     <p>
       For suitable bosonic models, conditional laws give a concrete account of
       regional locality. Reconstruction and sewing can then be studied using

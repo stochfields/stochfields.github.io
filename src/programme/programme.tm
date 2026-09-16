@@ -22,7 +22,7 @@
 
   <notes-header>
 
-  <sf-wide-banner|<image|../../resources/stochfields-research-landscape-no-formula.png|48em|||>>
+  <sf-wide-banner|<sf-accessible-image||<image|../../resources/stochfields-research-landscape-no-formula.png|48em|||>>>
 
   <chapter*|The StochFields programme>
 
@@ -37,7 +37,10 @@
   <sf-grid|<sf-card|<with|font-series|bold|QFT and Euclidean
   QFT><new-line>Wick rotation, Osterwalder--Schrader positivity, Markov
   fields, and Segal's sewing viewpoint.<new-line><notes-link|Read the
-  QFT/EQFT overview|qft-euclidean-qft.tm>><sf-card|<with|font-series|bold|Stochastic
+  QFT/EQFT overview|qft-euclidean-qft.tm>><sf-card|<with|font-series|bold|Constructive
+  QFT><new-line>History, exact constructions, landmark achievements, and a
+  map of representative models.<new-line><notes-link|Survey constructive
+  QFT|constructive-qft.tm>><sf-card|<with|font-series|bold|Stochastic
   quantisation><new-line>Foundations, constructions, analytic methods, and an
   annotated survey of recent developments.<new-line><notes-link|Read the
   foundations|stochastic-quantisation.tm> \<cdot\> <notes-link|Browse the
@@ -45,7 +48,7 @@
   Langevin and thimbles><new-line>Complex stochastic dynamics, correctness
   diagnostics, contour deformation, and the geometry of the sign
   problem.<new-line><notes-link|Compare the
-  approaches|complex-langevin-thimbles.tm>><sf-card|<with|font-series|bold|Wilson--Ito
+  approaches|complex-langevin-thimbles.tm>><sf-card|<with|font-series|bold|Wilson--Itô
   diffusions><new-line>Observables as martingales in resolution and
   renormalisation as stochastic compensation.<new-line><notes-link|Discover
   the approach|wilson-ito.tm>><sf-card|<with|font-series|bold|Variational
@@ -97,7 +100,9 @@
   observables. The representation remains meaningful even when no density
   relative to the Gaussian reference exists.
 
-  <sf-home-figure|<image|../../resources/stochfields-ito-map-final.png|42em|||>|The
+  <sf-home-figure|<sf-accessible-image|The Ito map carries a universal source
+  of noise to a diffusion process: the solution of a stochastic differential
+  equation.|<image|../../resources/stochfields-ito-map-final.png|42em|||>>|The
   classical Itô map turns Brownian noise into a diffusion. StochFields asks
   how this paradigm extends to distribution-valued fields when the solution
   map itself must be renormalised.>
@@ -119,7 +124,7 @@
   are open questions, not separate work packages or claims of completed
   constructions. Their scope depends on the model, dimension, and parameters.
 
-  <paragraph|An intrinsic calculus of fields and observables.> Can an
+  <subsubsection*|An intrinsic calculus of fields and observables.> Can an
   interacting field be characterised directly in the continuum, rather than
   through the approximation used to construct it? Renormalised
   integration-by-parts identities, singular generators, martingale problems,
@@ -138,7 +143,7 @@
   and establishing the consistency identities needed for a bootstrap
   description, requires additional analysis.
 
-  <paragraph|Scale, geometry, and universality.> How can stochastic
+  <subsubsection*|Scale, geometry, and universality.> How can stochastic
   constructions and the renormalisation group be combined beyond the
   superrenormalisable scalar setting? The aim is to understand when different
   microscopic approximations produce the same continuum observables, while
@@ -150,7 +155,7 @@
   evolution may suggest estimates, but their relation to a nonperturbative
   stochastic construction has to be established.
 
-  <paragraph|From local constructions to large-distance physics.> Which
+  <subsubsection*|From local constructions to large-distance physics.> Which
   bounds survive removal of the ultraviolet cutoff, increasing volume, and
   long stochastic times? These are distinct limits: convergence of a sampling
   dynamics does not by itself settle the spatial infrared problem. Nonlinear
@@ -162,9 +167,9 @@
   constructions and exact information. The broader question is which
   mechanisms and estimates remain useful when integrability is absent.
 
-  <paragraph|Beyond classical probability measures.> What should replace the
-  scalar probabilistic calculus for fermionic, operator-valued, or complex
-  fields? Grassmann and mixed boson--fermion models call for graded
+  <subsubsection*|Beyond classical probability measures.> What should replace
+  the scalar probabilistic calculus for fermionic, operator-valued, or
+  complex fields? Grassmann and mixed boson--fermion models call for graded
   stochastic equations and nonperturbative bounds; noncommutative equations
   raise questions about singular field operators and continuum limits of
   quantum systems. For complex weights, <notes-link|complex Langevin and
@@ -177,7 +182,7 @@
   checked. An auxiliary stochastic or hyperbolic evolution is not
   automatically physical quantum time.
 
-  <paragraph|Quantitative bridges between analysis and computation.> Can
+  <subsubsection*|Quantitative bridges between analysis and computation.> Can
   finite approximations retain enough locality, symmetry, and stability to
   support rigorous conclusions about a field theory? This includes controlled
   truncations of scale flows, error bounds for observables, and
@@ -198,35 +203,35 @@
 
   <subsection|Methods and their roles>
 
-  <paragraph|Resolve the singularities.> The Da Prato--Debussche
+  <subsubsection*|Resolve the singularities.> The Da Prato--Debussche
   decomposition, regularity structures, and paracontrolled distributions
   separate stochastic singularities from the remaining analysis
   <cite|DaPratoDebussche2003|Hairer2014|GubinelliImkellerPerkowski2015>.
   Multiscale flow equations provide a complementary organisation. The goal is
   a renormalised solution theory stable under approximation.
 
-  <paragraph|Control large fields.> Local solvability does not prevent
+  <subsubsection*|Control large fields.> Local solvability does not prevent
   explosion or give estimates uniform in volume. Coercive energy bounds,
   maximum principles, and coming-down-from-infinity estimates address these
   questions. In a direct construction, the bounds must not presuppose the
   invariant measure being sought.
 
-  <paragraph|Evolve in resolution.> Stochastic control and forward--backward
-  equations describe how an interaction changes as Gaussian fluctuations are
-  revealed. The Bou\<#00E9\>--Dupuis variational formula and Polchinski flow
-  relate this scale evolution to partition functions and effective potentials
-  <cite|BoueDupuis1998|BarashkovGubinelli2020>. Stochastic observables add a
-  language for compatible local predictions; locality of the resulting
-  coefficients remains a condition to prove.
+  <subsubsection*|Evolve in resolution.> Stochastic control and
+  forward--backward equations describe how an interaction changes as Gaussian
+  fluctuations are revealed. The Bou\<#00E9\>--Dupuis variational formula and
+  Polchinski flow relate this scale evolution to partition functions and
+  effective potentials <cite|BoueDupuis1998|BarashkovGubinelli2020>.
+  Stochastic observables add a language for compatible local predictions;
+  locality of the resulting coefficients remains a condition to prove.
 
-  <paragraph|Preserve symmetry.> Gauge fields require rough connections and
-  gauge actions to be defined on compatible state spaces. Gauge fixing can
-  make an equation parabolic, but the limiting dynamics must descend to gauge
-  orbits. Fermionic models instead require graded expectations and a
+  <subsubsection*|Preserve symmetry.> Gauge fields require rough connections
+  and gauge actions to be defined on compatible state spaces. Gauge fixing
+  can make an equation parabolic, but the limiting dynamics must descend to
+  gauge orbits. Fermionic models instead require graded expectations and a
   noncommutative calculus. Both directions extend the scalar theory rather
   than simply changing its coefficients.
 
-  <paragraph|Identify the law and its observables.> Integration-by-parts
+  <subsubsection*|Identify the law and its observables.> Integration-by-parts
   identities, generators, and coupling estimates connect a construction to
   uniqueness, correlations, and universality. Lattice and smoothed models
   remain essential for checking which identities and symmetries survive the
@@ -273,8 +278,8 @@
     <bibitem*|4><bib-year-section|2015><label|bib-GubinelliImkellerPerkowski2015>M.<nbsp>Gubinelli,
     P.<nbsp>Imkeller<localize|, and >N.<nbsp>Perkowski.
     <newblock>Paracontrolled distributions and singular PDEs.
-    <newblock><with|font-shape|italic|Forum of Mathematics, Pi>, 3:0,
-    2015.<newblock> <newblock><hlink|10.1017/fmp.2015.2|https://doi.org/10.1017/fmp.2015.2>
+    <newblock><with|font-shape|italic|Forum of Mathematics, Pi>, 3, 2015.
+    <newblock>Article e6.<newblock> <newblock><hlink|10.1017/fmp.2015.2|https://doi.org/10.1017/fmp.2015.2>
 
     <bibitem*|5><bib-year-section|2014><label|bib-Hairer2014>M.<nbsp>Hairer.
     <newblock>A theory of regularity structures.
@@ -297,6 +302,7 @@
 
 <\initial>
   <\collection>
+    <associate|html-title|The StochFields programme -- StochFields>
     <associate|page-medium|papyrus>
     <associate|preamble|false>
   </collection>

@@ -21,15 +21,25 @@
 
   <notes-header>
 
-  <sf-wide-banner|<image|../../resources/stochfields-stochastic-quantisation-literature-hero.png|48em|||>>
+  <sf-wide-banner|<sf-accessible-image||<image|../../resources/stochfields-stochastic-quantisation-literature-hero.png|48em|||>>>
 
   <chapter*|Annotated review of recent stochastic quantisation>
+
+  <sf-review-date>
 
   <notes-abstract|A structured review of forty-four works from 2016 to
   September 2026 across scalar, elliptic, gauge, fermionic, hyperbolic,
   large-N, complex-Langevin, and computational directions.>
 
-  <section|Part II: Annotated review of recent work>
+  <sf-contents|<hlink|Scalar polynomial and exponential fields|#reading-1>;
+  <hlink|Elliptic, variational, and intrinsic formulations|#reading-2>;
+  <hlink|Gauge fields|#reading-3>; <hlink|Fermionic, mixed, and
+  noncommutative fields|#reading-4>; <hlink|Large-<math|N> and mean-field
+  limits|#reading-5>; <hlink|Hyperbolic stochastic quantisation and Gibbs
+  dynamics|#reading-6>; <hlink|Complex Langevin (CL) and computational
+  extensions|#reading-7>>
+
+  <section|Annotated review of recent work>
 
   <label|sq-annotated>
 
@@ -43,6 +53,8 @@
   in the complete bibliography.
 
   <subsection|Scalar polynomial and exponential fields>
+
+  <label|reading-1>
 
   <paperreview|Global elliptic and parabolic <math|\<Phi\><rsup|4>>
   models|<cite|GubinelliHofmanova2018>|This work develops global solution
@@ -117,13 +129,17 @@
   scale-decomposed forward--backward stochastic differential equation to
   construct the full-space sine--Gordon field for
   <math|\<beta\><rsup|2>\<less\>6*\<pi\>>. The representation yields large
-  deviations, integrability and correlation information, singularity relative
-  to the Gaussian free field, and Osterwalder--Schrader-type structural
-  properties.|The scale-dependent representation yields both a construction
-  and quantitative information about the field. The endpoint <math|6*\<pi\>>
-  and the full subcritical range below <math|8*\<pi\>> are outside the
-  result; infinite-volume uniqueness also requires stability under local
-  perturbations.>
+  deviations, integrability, and Osterwalder--Schrader-type structural
+  properties. At nonzero interaction, finite-volume singularity relative to
+  the Gaussian free field holds for <math|4*\<pi\>\<leq\>\<beta\><rsup|2>\<less\>6*\<pi\>>;
+  below <math|4*\<pi\>> the finite-volume measure is absolutely continuous.
+  Infinite-volume uniqueness and exponential decay of correlations of bounded
+  Lipschitz local observables are proved at sufficiently small coupling.|The
+  scale-dependent representation yields both a construction and quantitative
+  information about the field. The endpoint <math|6*\<pi\>> and the full
+  subcritical range below <math|8*\<pi\>> are outside the result. Existence
+  at arbitrary coupling must be distinguished from the small-coupling
+  uniqueness and correlation estimates.>
 
   <paperreview|Decay of correlations for the exponential Euclidean
   field|<cite|GubinelliHofmanovaRana2024>|This work proves quantitative decay
@@ -190,6 +206,8 @@
   still be proved.>
 
   <subsection|Elliptic, variational, and intrinsic formulations>
+
+  <label|reading-2>
 
   <paperreview|Elliptic stochastic quantisation and dimensional
   reduction|<cite|AlbeverioDeVecchiGubinelli2020>|Albeverio, De Vecchi, and
@@ -271,6 +289,8 @@
 
   <subsection|Gauge fields>
 
+  <label|reading-3>
+
   <paperreview|An Abelian gauge theory|<cite|Shen2018>|Shen derives a
   continuum stochastic quantisation for an Abelian gauge theory from lattice
   dynamics. A DeTurck-type gauge produces a parabolic equation, discrete
@@ -336,6 +356,8 @@
 
   <subsection|Fermionic, mixed, and noncommutative fields>
 
+  <label|reading-4>
+
   <paperreview|Grassmannian stochastic analysis and Euclidean
   fermions|<cite|AlbeverioBorasiDeVecchiGubinelli2020>|The authors realise
   Grassmann random variables inside a noncommutative
@@ -387,11 +409,13 @@
   algebras containing <math|q>-Gaussian fields. They introduce a new
   Banach-algebra norm controlling operator insertions in noncommutative
   homogeneous chaoses.|The framework extends the local singular-SPDE calculus
-  to noncommutative settings. Concrete field constructions must additionally
-  establish their renormalised models, global estimates, and invariant
-  states.>
+  to noncommutative settings. To construct an equilibrium field with this
+  calculus, one still needs convergence of the renormalised model,
+  non-explosion, and an invariant state.>
 
   <subsection|Large-<math|N> and mean-field limits>
+
+  <label|reading-5>
 
   <paperreview|The large-<math|N> <math|O<around|(|N|)>> linear sigma
   model|<cite|ShenSmithZhuZhu2020>|Shen, Smith, Rongchan Zhu, and Xiangchan
@@ -407,6 +431,8 @@
   estimates <cite|Shen2022LargeNSurvey>.>
 
   <subsection|Hyperbolic stochastic quantisation and Gibbs dynamics>
+
+  <label|reading-6>
 
   <paperreview|Renormalised two-dimensional stochastic nonlinear
   waves|<cite|GubinelliKochOh2018>|Gubinelli, Koch, and Oh introduce
@@ -426,8 +452,8 @@
   operators compensate for the failure of standard parabolic commutator
   smoothing.|Random operators and dispersive estimates replace smoothing
   mechanisms available in parabolic equations. The theorem is local and
-  periodic; global control needs further information about energy or
-  equilibrium.>
+  periodic; extending it globally requires estimates controlling the
+  nonlinear remainder over long times.>
 
   <paperreview|Global two-dimensional stochastic nonlinear-wave
   dynamics|<cite|GubinelliKochOhTolomeo2020>|This work proves global
@@ -464,6 +490,8 @@
   uniform control.>
 
   <subsection|Complex Langevin (CL) and computational extensions>
+
+  <label|reading-7>
 
   For a conceptual introduction and a fuller review of correctness, kernels,
   and contour geometry, see <notes-link|Complex Langevin and Lefschetz
@@ -640,8 +668,8 @@
     <bibitem*|15><label|bib-SeilerSextyStamatescu2024>E.<nbsp>Seiler,
     D.<nbsp>Sexty<localize|, and >I.-O.<nbsp>Stamatescu. <newblock>Complex
     langevin: correctness criteria, boundary terms, and spectrum.
-    <newblock><with|font-shape|italic|Physical Review D>, 109:14509,
-    2024.<newblock> <newblock><hlink|10.1103/PhysRevD.109.014509|https://doi.org/10.1103/PhysRevD.109.014509>
+    <newblock><with|font-shape|italic|Physical Review D>, 109, 2024.
+    <newblock>Article 014509.<newblock> <newblock><hlink|10.1103/PhysRevD.109.014509|https://doi.org/10.1103/PhysRevD.109.014509>
 
     <bibitem*|16><label|bib-KloseMayorcas2024>T.<nbsp>Klose<localize| and
     >A.<nbsp>Mayorcas. <newblock>Large deviations of the
@@ -820,6 +848,8 @@
 
 <\initial>
   <\collection>
+    <associate|html-title|Annotated review of recent stochastic quantisation
+    -- StochFields>
     <associate|page-medium|papyrus>
   </collection>
 </initial>

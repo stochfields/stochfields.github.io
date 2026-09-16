@@ -1,4 +1,4 @@
-<section|Part I: Foundations, constructions, and techniques>
+<section|Foundations, constructions, and techniques>
 
 <label|sq-foundations>
 
@@ -11,11 +11,14 @@ global estimates, and equilibrium particularly transparent.
 
 The discussion begins with the history and basic Langevin mechanism, then
 turns to scalar fields, alternative equations, and methods for studying
-observables. The model panorama retains the May 2024 reference point; later
-developments are collected in the <notes-link|annotated review of recent
+observables. The model panorama is a historical snapshot as of May 2024,
+not a current list of open problems. Later developments are collected in
+the <notes-link|annotated review of recent
 work|stochastic-quantisation-literature.tm>.
 
 <subsection|Historical origins and turning points>
+
+<label|reading-1>
 
 The probabilistic approach to quantum field theory predates stochastic
 quantisation. In the 1960s and 1970s, Euclidean methods recast questions
@@ -96,6 +99,8 @@ broadened stochastic quantisation beyond a single Langevin prescription.
 
 <subsection|The Langevin mechanism>
 
+<label|reading-2>
+
 The finite-dimensional example contains the basic idea. Let <math|B> be
 standard Brownian motion in <math|\<bbb-R\><rsup|N>>, let <math|A> be a
 constant symmetric positive-definite matrix, and let <math|S> be a smooth
@@ -144,6 +149,8 @@ becomes shorthand for a construction using Gaussian reference measures,
 cutoffs, and renormalisation <cite|da_prato_stochastic_2008|GlimmJaffe1987>.
 
 <subsection|Euclidean fields and the three constructive problems>
+
+<label|reading-3>
 
 The scalar <math|\<Phi\><rsup|4><rsub|d>> model is the main example in this
 review. Formally, its Euclidean law is
@@ -223,6 +230,8 @@ concern particular scalar models and limits, rather than all
 four-dimensional quantum field theories.
 
 <subsection|Stochastic quantisation of the scalar field>
+
+<label|reading-4>
 
 The formal Langevin family for the quartic measure is
 
@@ -549,6 +558,8 @@ invariant laws; this is especially delicate in infinite volume.
 
 <subsection|Other equations for Euclidean fields>
 
+<label|reading-5>
+
 Several stochastic representations can produce the same Euclidean law. For
 comparison, write the target formally as
 
@@ -781,7 +792,7 @@ provide a candidate dynamics with local coefficients
 terminal nonlinear force does not automatically satisfy the required
 locality: it gives an approximate diffusion, whose local limit requires
 proof. The distinction, and examples of composite observables, are
-developed on the <notes-link|Wilson--Ito page|wilson-ito.tm>.
+developed on the <notes-link|Wilson--Itô page|wilson-ito.tm>.
 
 <subsubsection|Fermionic fields>
 
@@ -845,6 +856,8 @@ inequalities are developed in <cite|mikulincerBrownianTransportMap2021|mikulince
 
 <subsection|Extracting information from the dynamics>
 
+<label|reading-6>
+
 Constructing an invariant law is only one use of stochastic quantisation.
 Perturbing or coupling its equation can reveal integrability, dependence
 between distant regions, and asymptotic behaviour.
@@ -902,7 +915,10 @@ Funaki's coupling method instead compares solutions driven by noises that
 agree locally and are independent elsewhere
 <cite|funakiReversibleMeasuresMultidimensional1991>.
 
-<html-div-class|sf-slide-figure|<image|../../resources/funaki-coupling-diagram.svg|42em|||><html-div-class|sf-slide-caption|Funaki
+<sf-slide-figure|<sf-accessible-image|Funaki coupling: a change of measure
+on the noise relates solutions of the stochastic equation and the tilted
+field law. The formulas are explained in the surrounding
+text.|<image|../../resources/funaki-coupling-diagram.svg|42em|||>><sf-slide-caption|Funaki
 coupling: the regions <math|A<rsub|1>> and <math|A<rsub|2>> lie inside
 <math|B<rsub|1>> and <math|B<rsub|2>>, separated by a distance <math|d>.>>
 
@@ -968,6 +984,8 @@ observables|wilson-ito.tm>.
 
 <subsection|Integration-by-parts identities>
 
+<label|reading-7>
+
 An integration-by-parts identity expresses the logarithmic derivative of a
 measure. For a finite-dimensional Gibbs law it reads
 
@@ -1009,6 +1027,8 @@ complementary notions of uniqueness and ergodicity
 <cite|zhu_dirichlet_2017|rocknerRestrictedMarkovUniqueness2017|rocknerErgodicityStochasticQuantization2017>.
 
 <subsection|Model panorama (May 2024 snapshot)>
+
+<label|reading-8>
 
 The following overview records the main model classes at the May 2024
 reference point. The companion review gives the later developments and more
@@ -1124,7 +1144,7 @@ yield associated equilibrium dynamics <cite|albeverioStochasticQuantizationTwoDi
 Constructing the polymer measure directly from its stochastic equation
 would require a corresponding pathwise and global theory.
 
-<section|Part II: Annotated review of recent work>
+<section|Companion literature review>
 
 <label|sq-annotated>
 

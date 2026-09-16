@@ -11,13 +11,13 @@
   Theory|https://probabilistic-qft.org/>|Stochastic analysis of quantum
   fields|StochFields explores stochastic analysis as a language for
   interacting fields: constructing their laws, understanding their
-  observables, and connecting their behaviour across scales.|<image|../resources/stochfields-logo-gradient-v4.png|18em|||>>
+  observables, and connecting their behaviour across scales.|<sf-accessible-image|StochFields|<image|../resources/stochfields-logo-gradient-v4.png|18em|||>>>
 
   <notes-abstract|A research programme connecting singular stochastic PDEs,
   constructive quantum field theory, renormalisation, geometry,
   noncommutative probability, and computation.>
 
-  <sf-home-figure|<image|../resources/stochfields-quantisation-map-artistic.png|42em|||>|A
+  <sf-home-figure|<sf-accessible-image|Stochastic quantisation: a Gaussian source is mapped to an interacting Euclidean field through a renormalised solution map, controlled by SPDE theory.|<image|../resources/stochfields-quantisation-map-artistic.png|42em|||>>|A
   Gaussian source of noise is carried to an interacting Euclidean field by a
   renormalised solution map, with (S)PDE theory providing analytic control.>
 
@@ -41,7 +41,7 @@
   research record|https://gtr.ukri.org/projects?ref=EP/Z534328/1>>|<sf-home-card|<with|font-series|bold|Probabilistic
   Paths to Quantum Field Theory><new-line>The Simons Collaboration brings
   together probability, analysis, and mathematical physics to develop a
-  unified probabilistic foundation for Euclidean QFT and its non-perturbative
+  unified probabilistic foundation for Euclidean QFT and its nonperturbative
   problems.<new-line><hlink|Visit the collaboration
   website|https://probabilistic-qft.org/>>>
 
@@ -56,21 +56,15 @@
 
   <section*|From measures to pathwise fields>
 
-  Classical constructive field theory often starts from a Gaussian free
-  field and defines an interacting law through a renormalised Gibbs weight.
-  StochFields explores a complementary pathwise viewpoint. We seek a
-  measurable solution map <math|\<cal-I\>> such that
+  Can an interacting field be realised as a function of Gaussian noise?
+  StochFields studies such solution maps and the calculus of observables
+  they support, including when the interacting law is singular with respect
+  to its Gaussian reference. The programme connects this pathwise viewpoint
+  with locality, symmetry, and quantum reconstruction.
 
-  <\equation*>
-    \<phi\>=\<cal-I\><around|(|\<xi\>|)>,<space|2em>\<cal-I\><rsub|#>*\<bbb-P\><rsub|\<xi\>>=\<mu\>,
-  </equation*>
-
-  where the source <math|\<xi\>> is Gaussian noise and <math|\<mu\>> is the
-  law of the interacting field. Such a representation remains meaningful
-  even when the target law and its Gaussian reference are mutually singular.
-  It opens a route to couplings, estimates, and a calculus of observables.
-  Constructing the map is only part of the task: locality, symmetry, and the
-  properties needed for quantum reconstruction must also be established.
+  The <notes-link|programme overview|programme/programme.tm> explains the
+  mathematical formulation and the complementary roles of singular SPDEs,
+  stochastic control, and renormalisation.
 
   <section*|Open research directions>
 
@@ -78,8 +72,9 @@
   work packages. Their answers depend on the model, dimension, and
   parameters; they are research goals, not a list of completed constructions.
 
-  <\description>
-    <item*|An intrinsic calculus of fields and observables.> Which identities
+  <\sf-research-directions>
+    <\description>
+      <item*|An intrinsic calculus of fields and observables.> Which identities
     characterise a continuum field, and how can its local observables be
     compared across resolutions? Connecting stochastic calculus with
     short-distance operator products is part of this question.
@@ -101,36 +96,19 @@
     <item*|Quantitative bridges between analysis and computation.> Can
     controlled approximations and rigorous error bounds turn simulations and
     renormalisation calculations into reliable information about fields and
-    critical behaviour?
-  </description>
+      critical behaviour?
+    </description>
+  </sf-research-directions>
 
   The <notes-link|programme overview|programme/programme.tm> develops these
   questions, their connections, and the methods available to address them.
   Its thematic reviews separate established results from longer-term goals.
 
-  <section*|A shared approach>
-
-  Singular SPDEs, stochastic control, and renormalisation offer complementary
-  ways to construct fields and follow their observables across scales.
-  Nonlinear PDE estimates address large fields and global behaviour;
-  geometry and noncommutative probability guide extensions beyond scalar
-  models. The challenge is to connect these tools without losing the
-  locality, symmetry, or quantitative control that each problem requires.
-
-  <sf-home-callout|A common aim: connect a construction of the field with a
-  calculus of its observables and an understanding of its behaviour across
-  scales. A robust estimate, an intrinsic characterisation, or a controlled
-  approximation can be as important a step as a new model.>
-
   <section*|Research network>
 
-  The programme brings together its core team, current project researchers,
-  and collaborators across stochastic analysis, constructive QFT, geometry,
-  renormalisation, gauge theory, and noncommutative probability. The people
-  page maintains the precise, dated roster and links to public profiles.
-
-  <notes-link|Programme and research topics|programme/programme.tm> \<cdot\>
-  <notes-link|People and collaborations|people/people.tm>
+  Meet the <notes-link|researchers and collaborators|people/people.tm>
+  working across stochastic analysis, constructive QFT, geometry, and
+  noncommutative probability.
 
   \;
 
@@ -153,6 +131,7 @@
 
 <\initial>
   <\collection>
+    <associate|html-title|Stochastic analysis of quantum fields -- StochFields>
     <associate|page-medium|papyrus>
     <associate|preamble|false>
   </collection>

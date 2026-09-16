@@ -2,7 +2,8 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:x="https://www.texmacs.org/2002/extensions" xmlns:m="http://www.w3.org/1998/Math/MathML">
   <head>
-    <title>StochFields</title>
+    <title>Stochastic observables and Wilson&ndash;It&ocirc; diffusions
+    &ndash; StochFields</title>
     <meta charset="utf-8" content="TeXmacs 2.1.4" name="generator"></meta>
     <link href="/resources/notes-base.css" type="text/css" rel="stylesheet"></link>
     <link href="/resources/favicon-32x32.png" rel="icon"></link>
@@ -19,17 +20,22 @@
     <div class="notes-header">
       <p>
         [<a href="../main.html">home</a>] [<a href="./programme.html">programme</a>] [<a href="./qft-euclidean-qft.html">QFT/EQFT</a>]
-        [<a href="./stochastic-quantisation.html">SQ foundations</a>] [<a href="./stochastic-quantisation-literature.html">SQ literature</a>] [<a href="./complex-langevin-thimbles.html">complex
-        Langevin / thimbles</a>] [<a href="./wilson-ito.html">Wilson&ndash;Ito</a>] [<a href="./variational-method.html">variational
+        [<a href="./constructive-qft.html">constructive QFT</a>] [<a href="./stochastic-quantisation.html">SQ foundations</a>] [<a
+        href="./stochastic-quantisation-literature.html">SQ literature</a>] [<a href="./complex-langevin-thimbles.html">complex Langevin / thimbles</a>]
+        [<a href="./wilson-ito.html">Wilson&ndash;It&ocirc;</a>] [<a href="./variational-method.html">variational
         method</a>] [<a href="./probabilistic-qft.html">probabilistic QFT</a>] [<a href="./bibliography.html">bibliography</a>]<em
         class="notes-header-name">StochFields</em>
       </p>
     </div>
     <div class="sf-wide-banner">
-      <img class="image" src="../../resources/wilson-ito/resolution-observers.png" width="768"></img>
+      <img class="image" src="../../resources/wilson-ito/resolution-observers.png" width="768" alt=""></img>
     </div>
     <h1 id="auto-1">Stochastic observables and Wilson&ndash;It&ocirc; diffusions<span
     style="margin-left: 1em"></span></h1>
+    <p>
+      <font style="font-size: 90.0%">Editorial review: 16 September 2026. Historical snapshots
+      and manuscript versions are identified in the text.</font>
+    </p>
     <div class="notes-abstract">
       An introduction to stochastic observables: martingales indexed by
       resolution, their local products, and the scale diffusions proposed to
@@ -54,9 +60,9 @@
       This guide follows the manuscript of Bailleul, Chevyrev, and Gubinelli
       dated 24 April 2026 [<a href="#bib-BailleulChevyrevGubinelli2026">1</a>], together with the Sussex talk. It
       uses that version rather than the earlier online draft. The distinction
-      between a local Wilson&ndash;Ito diffusion and an approximate diffusion
-      with nonlocal conditional forces is central; the framework is not a
-      general construction theorem for Euclidean fields.
+      between a local Wilson&ndash;It&ocirc; diffusion and an approximate
+      diffusion with nonlocal conditional forces is central; the framework is
+      not a general construction theorem for Euclidean fields.
     </p>
     <div class="sf-message-grid">
       <div class="sf-message-card">
@@ -96,7 +102,20 @@
         stochastic evolution with force and innovation.
       </div>
     </div>
+    <p>
+      <nav aria-label="On this page"><div class="sf-contents">
+        <a href="#reading-1">From spatial Markov fields to resolution</a>; <a href="#reading-2">Stochastic
+        observables are martingales</a>; <a href="#reading-3">The Wilson&ndash;It&ocirc;
+        differential equation</a>; <a href="#reading-4">The observable RG equation</a>; <a
+        href="#reading-5">Interpreting SPDEs through stochastic observables</a>; <a href="#reading-6">Connections
+        with StochFields</a>; <a href="#reading-7">What is established, and what remains a
+        programme</a>; <a href="#reading-8">Further reading</a>
+      </div></nav>
+    </p>
     <h2 id="auto-2">From spatial Markov fields to resolution<span style="margin-left: 1em"></span></h2>
+    <p>
+      <a id="reading-1"></a>
+    </p>
     <p>
       For a Markov process, the present screens past from future. For a
       spatial Markov field, a separating boundary plays a similar role. This
@@ -105,7 +124,7 @@
       property must be proved for a given model.
     </p>
     <div class="sf-slide-figure">
-      <img class="image" src="../../resources/wilson-ito/markov-process-field.png" width="736"></img>
+      <img class="image" src="../../resources/wilson-ito/markov-process-field.png" width="736" alt="A Markov process uses a time boundary; a spatial Markov field uses the boundary of a region to screen its interior from the exterior."></img>
       <div class="sf-slide-caption">
         A time slice for a Markov process and a boundary for a Markov field
         play the same screening role.
@@ -119,6 +138,9 @@
       terminal law.
     </p>
     <h2 id="auto-3">Stochastic observables are martingales<span style="margin-left: 1em"></span></h2>
+    <p>
+      <a id="reading-2"></a>
+    </p>
     <p>
       A stochastic observable is an integrable adapted family \(\mathcal{O}=
       (\mathcal{O}_a)_{a > 0}\) whose predictions agree under conditional
@@ -224,9 +246,9 @@
     </p>
     <div class="sf-wide-equation">
       <center>
-        \(\displaystyle \mathbb{E}_a^r (x) = \exp (\operatorname{rX}_a (x) -
-        \frac{r^2}{2} G_a (0)),
-\quad r \in \mathbb{C},\)
+        \(\displaystyle \mathbb{E}_a^r (x) = \exp (rX_a (x) - \frac{r^2}{2}
+        G_a (0)), \quad r \in
+\mathbb{C},\)
       </center>
     </div>
     <p>
@@ -319,7 +341,7 @@ X_a^Q))] .\)
       scale-dependent target circle.
     </p>
     <div class="sf-slide-figure">
-      <img class="image" src="../../resources/wilson-ito/locality-markov-ope.png" width="736"></img>
+      <img class="image" src="../../resources/wilson-ito/locality-markov-ope.png" width="736" alt="Local observables are compared across resolutions; locality and conditional expectation connect Markov structure with short-distance products."></img>
       <div class="sf-slide-caption">
         Locality places observables in a region; spatial Markov screening
         isolates the boundary state; shrinking the region leads naturally
@@ -327,6 +349,9 @@ X_a^Q))] .\)
       </div>
     </div>
     <h2 id="auto-8">The Wilson&ndash;It&ocirc; differential equation<span style="margin-left: 1em"></span></h2>
+    <p>
+      <a id="reading-3"></a>
+    </p>
     <p>
       Now treat resolution itself as the time variable of a diffusion. A
       Wilson&ndash;It&ocirc; differential equation, abbreviated WIDE, has the
@@ -407,7 +432,7 @@ X_a^Q))] .\)
 2} \hat{\sigma}_t \mathrm{d} B_t\).
     </p>
     <div class="sf-slide-figure">
-      <img class="image" src="../../resources/wilson-ito/drift-innovation.png" width="736"></img>
+      <img class="image" src="../../resources/wilson-ito/drift-innovation.png" width="736" alt="A Wilson-Ito scale increment splits into an adapted drift and a new Gaussian innovation."></img>
       <div class="sf-slide-caption">
         The predictable drift reaches the centre of the conditional cloud; the
         martingale innovation is the centred fluctuation around it.
@@ -435,6 +460,9 @@ X_a^Q))] .\)
     </div>
     <h2 id="auto-9">The observable RG equation<span style="margin-left: 1em"></span></h2>
     <p>
+      <a id="reading-4"></a>
+    </p>
+    <p>
       For the WIDE displayed above, the full generator acting on a
       sufficiently regular scale-dependent functional \(F_a\) is
     </p>
@@ -447,7 +475,7 @@ X_a^Q))] .\)
       </center>
     </div>
     <p>
-      Thus a Markovian germ \(G_a (\varphi_a)\) is an local martingale when
+      Thus a Markovian germ \(G_a (\varphi_a)\) is a local martingale when
     </p>
     <div class="sf-wide-equation">
       <center>
@@ -455,8 +483,10 @@ X_a^Q))] .\)
       </center>
     </div>
     <p>
-      Integrability upgrades the local martingale to a true martingale. The
-      equation has the role of an observable RG equation: explicit scale
+      A sufficient condition for this local martingale to be a true martingale
+      on each finite scale interval is an integrable supremum of its absolute
+      value on that interval. Pointwise integrability alone is not sufficient.
+      The equation has the role of an observable RG equation: explicit scale
       dependence cancels the drift generated by new fluctuations. A local
       observable need not equal its germ at finite scale. For a coherent germ,
       the remainder is instead given, under the required integrability, by
@@ -479,7 +509,7 @@ G^{\mathcal{O}}_c (\varphi_c) \mathrm{d} c] .\)
       of Euclidean fields [<a href="#bib-BarashkovGubinelli2020">5</a>, <a href="#bib-BarashkovGubinelli2021">3</a>].
     </p>
     <div class="sf-slide-figure">
-      <img class="image" src="../../resources/wilson-ito/forward-backward-flow.png" width="752"></img>
+      <img class="image" src="../../resources/wilson-ito/forward-backward-flow.png" width="752" alt="The field evolves forward as resolution increases; conditional expectations of terminal observables propagate backward through the same scale filtration."></img>
       <div class="sf-slide-caption">
         Forward: reveal finer modes. Backward: propagate the terminal
         interaction into an effective force at every intermediate scale.
@@ -492,6 +522,9 @@ G^{\mathcal{O}}_c (\varphi_c) \mathrm{d} c] .\)
       observable.
     </p>
     <h2 id="auto-10">Interpreting SPDEs through stochastic observables<span style="margin-left: 1em"></span></h2>
+    <p>
+      <a id="reading-5"></a>
+    </p>
     <p>
       An SPDE solution can first be described by conditional observations,
       without assuming that it already has a local WIDE representation. Write
@@ -571,6 +604,9 @@ G^{\mathcal{O}}_c (\varphi_c) \mathrm{d} c] .\)
     </p>
     <h2 id="auto-11">Connections with StochFields<span style="margin-left: 1em"></span></h2>
     <p>
+      <a id="reading-6"></a>
+    </p>
+    <p>
       The scale description brings several programme themes together:
     </p>
     <div class="sf-connection-grid">
@@ -608,14 +644,14 @@ G^{\mathcal{O}}_c (\varphi_c) \mathrm{d} c] .\)
     </p>
     <div class="sf-figure-pair">
       <div class="sf-slide-figure">
-        <img class="image" src="../../resources/wilson-ito/gauge-parallel-transport.png" width="576"></img>
+        <img class="image" src="../../resources/wilson-ito/gauge-parallel-transport.png" width="576" alt="Gauge observables compare fibres by parallel transport, rather than comparing gauge-dependent representatives directly."></img>
         <div class="sf-slide-caption">
           Gauge covariance: transport along the orbit separates physical
           directions from a choice of representative.
         </div>
       </div>
       <div class="sf-slide-figure">
-        <img class="image" src="../../resources/wilson-ito/sigma-tangent-space.png" width="576"></img>
+        <img class="image" src="../../resources/wilson-ito/sigma-tangent-space.png" width="576" alt="For a manifold-valued field, increments and noise are described in tangent spaces while respecting the target geometry."></img>
         <div class="sf-slide-caption">
           Sigma-model geometry: local forces are transported and averaged in
           the tangent space of the current field.
@@ -623,6 +659,9 @@ G^{\mathcal{O}}_c (\varphi_c) \mathrm{d} c] .\)
       </div>
     </div>
     <h2 id="auto-12">What is established, and what remains a programme<span style="margin-left: 1em"></span></h2>
+    <p>
+      <a id="reading-7"></a>
+    </p>
     <div class="sf-status-grid">
       <div class="sf-status-card sf-status-rigorous">
         <div class="sf-status-label">
@@ -713,6 +752,9 @@ G^{\mathcal{O}}_c (\varphi_c) \mathrm{d} c] .\)
       the next.
     </div>
     <h2 id="auto-13">Further reading<span style="margin-left: 1em"></span></h2>
+    <p>
+      <a id="reading-8"></a>
+    </p>
     <p>
       The primary reference is the April 2026 manuscript [<a href="#bib-BailleulChevyrevGubinelli2026">1</a>]. For
       context, see the <a href="programme.html">programme overview</a>, the <a href="stochastic-quantisation.html">stochastic-quantisation

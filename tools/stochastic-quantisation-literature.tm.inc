@@ -1,19 +1,19 @@
-<section|Part II: Annotated review of recent work>
+<section|Annotated review of recent work>
 
 <label|sq-annotated>
 
-<html-div-class|sf-callout|<with|font-series|bold|Audience and method.>
-This companion review is intended for readers familiar with Euclidean
-fields and singular SPDEs. Each entry states the principal result, then
-discusses what it makes possible and which assumptions limit its scope.
-Entries are grouped by model and method so related constructions can be
-compared.>
+<sf-callout|<with|font-series|bold|Organisation.> Each entry states the
+principal result, then discusses what it makes possible and which
+assumptions limit its scope. Entries are grouped by model and method so
+related constructions can be compared.>
 
 Here \Precent\Q means 2016 onward. Older foundations are covered on the
 <notes-link|foundations and techniques page|stochastic-quantisation.tm> and
 in the complete bibliography.
 
 <subsection|Scalar polynomial and exponential fields>
+
+<label|reading-1>
 
 <paperreview|Global elliptic and parabolic <math|\<Phi\><rsup|4>>
 models|<cite|GubinelliHofmanova2018>|This work develops global solution
@@ -88,13 +88,17 @@ while the hyperbolic theorem requires <math|\<beta\><rsup|2>\<less\>2*\<pi\>>.>
 scale-decomposed forward--backward stochastic differential equation to
 construct the full-space sine--Gordon field for
 <math|\<beta\><rsup|2>\<less\>6*\<pi\>>. The representation yields large
-deviations, integrability and correlation information, singularity relative
-to the Gaussian free field, and Osterwalder--Schrader-type structural
-properties.|The scale-dependent representation yields both a construction
-and quantitative information about the field. The endpoint <math|6*\<pi\>>
-and the full subcritical range below <math|8*\<pi\>> are outside the
-result; infinite-volume uniqueness also requires stability under local
-perturbations.>
+deviations, integrability, and Osterwalder--Schrader-type structural
+properties. At nonzero interaction, finite-volume singularity relative to
+the Gaussian free field holds for <math|4*\<pi\>\<leq\>\<beta\><rsup|2>\<less\>6*\<pi\>>;
+below <math|4*\<pi\>> the finite-volume measure is absolutely continuous.
+Infinite-volume uniqueness and exponential decay of correlations of bounded
+Lipschitz local observables are proved at sufficiently small coupling.|The
+scale-dependent representation yields both a construction and quantitative
+information about the field. The endpoint <math|6*\<pi\>> and the full
+subcritical range below <math|8*\<pi\>> are outside the result. Existence
+at arbitrary coupling must be distinguished from the small-coupling
+uniqueness and correlation estimates.>
 
 <paperreview|Decay of correlations for the exponential Euclidean
 field|<cite|GubinelliHofmanovaRana2024>|This work proves quantitative decay
@@ -161,6 +165,8 @@ where global control and identification with the equilibrium process can
 still be proved.>
 
 <subsection|Elliptic, variational, and intrinsic formulations>
+
+<label|reading-2>
 
 <paperreview|Elliptic stochastic quantisation and dimensional
 reduction|<cite|AlbeverioDeVecchiGubinelli2020>|Albeverio, De Vecchi, and
@@ -242,6 +248,8 @@ and uniform estimates.>
 
 <subsection|Gauge fields>
 
+<label|reading-3>
+
 <paperreview|An Abelian gauge theory|<cite|Shen2018>|Shen derives a
 continuum stochastic quantisation for an Abelian gauge theory from lattice
 dynamics. A DeTurck-type gauge produces a parabolic equation, discrete
@@ -307,6 +315,8 @@ three-dimensional dynamics to further analysis.>
 
 <subsection|Fermionic, mixed, and noncommutative fields>
 
+<label|reading-4>
+
 <paperreview|Grassmannian stochastic analysis and Euclidean
 fermions|<cite|AlbeverioBorasiDeVecchiGubinelli2020>|The authors realise
 Grassmann random variables inside a noncommutative
@@ -358,11 +368,13 @@ locally <math|m>-convex topological algebras, including local
 algebras containing <math|q>-Gaussian fields. They introduce a new
 Banach-algebra norm controlling operator insertions in noncommutative
 homogeneous chaoses.|The framework extends the local singular-SPDE calculus
-to noncommutative settings. Concrete field constructions must additionally
-establish their renormalised models, global estimates, and invariant
-states.>
+to noncommutative settings. To construct an equilibrium field with this
+calculus, one still needs convergence of the renormalised model,
+non-explosion, and an invariant state.>
 
 <subsection|Large-<math|N> and mean-field limits>
+
+<label|reading-5>
 
 <paperreview|The large-<math|N> <math|O<around|(|N|)>> linear sigma
 model|<cite|ShenSmithZhuZhu2020>|Shen, Smith, Rongchan Zhu, and Xiangchan
@@ -378,6 +390,8 @@ avoid the critical regime; three-dimensional extensions require stronger
 estimates <cite|Shen2022LargeNSurvey>.>
 
 <subsection|Hyperbolic stochastic quantisation and Gibbs dynamics>
+
+<label|reading-6>
 
 <paperreview|Renormalised two-dimensional stochastic nonlinear
 waves|<cite|GubinelliKochOh2018>|Gubinelli, Koch, and Oh introduce
@@ -397,8 +411,8 @@ dispersive estimates construct the stochastic objects, while new random
 operators compensate for the failure of standard parabolic commutator
 smoothing.|Random operators and dispersive estimates replace smoothing
 mechanisms available in parabolic equations. The theorem is local and
-periodic; global control needs further information about energy or
-equilibrium.>
+periodic; extending it globally requires estimates controlling the
+nonlinear remainder over long times.>
 
 <paperreview|Global two-dimensional stochastic nonlinear-wave
 dynamics|<cite|GubinelliKochOhTolomeo2020>|This work proves global
@@ -435,6 +449,12 @@ Exchanging the small-inertia and long-time limits requires additional
 uniform control.>
 
 <subsection|Complex Langevin (CL) and computational extensions>
+
+<label|reading-7>
+
+For a conceptual introduction and a fuller review of correctness, kernels,
+and contour geometry, see <notes-link|Complex Langevin and Lefschetz
+thimbles|complex-langevin-thimbles.tm>.
 
 <paperreview|A drift-tail criterion for complex
 Langevin|<cite|ShimasakiNagataNishimura2016>|Shimasaki, Nagata, and
@@ -521,8 +541,3 @@ adds the question of how to establish that a stochastic procedure samples
 the intended theory. Across these directions, local solvability, global
 dynamics, invariant-law identification, and uniqueness are distinct
 achievements, each requiring its own argument.
-
-Readers interested in the conceptual background should return to
-<notes-link|QFT and Euclidean QFT|qft-euclidean-qft.tm>; for a
-scale-indexed formulation of observables and renormalisation, continue with
-<notes-link|Wilson--Ito diffusions|wilson-ito.tm>.

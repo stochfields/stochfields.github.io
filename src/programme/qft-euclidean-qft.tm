@@ -9,11 +9,9 @@
 
   <chapter*|From Euclidean random fields to quantum fields>
 
-  <notes-abstract|A guided discussion of Wick rotation, Osterwalder--Schrader
-  positivity, Nelson's Markov fields, and Segal's sewing viewpoint, placed
-  within the still-open problem of defining quantum field theory. The aim is
-  to explain how probability, locality, geometry, and reconstruction fit
-  together -- and where this picture ceases to be literal.>
+  <notes-abstract|How Euclidean random fields can give rise to quantum
+  fields: analytic continuation, reflection positivity, spatial Markov
+  properties, and the geometry of cutting and gluing.>
 
   <html-div-class|sf-callout|<with|font-series|bold|Audience and route.> This
   page assumes basic probability and functional analysis, but no prior
@@ -21,15 +19,13 @@
   continue with <notes-link|stochastic quantisation|stochastic-quantisation.tm>
   and then <notes-link|Wilson--Ito diffusions|wilson-ito.tm>.>
 
-  <html-div-class|sf-wide-lede|A Euclidean quantum field is often easier to
-  construct than its Lorentzian counterpart: elliptic operators replace
-  hyperbolic evolution, and fields can sometimes be realised as random
-  distributions. But a probability measure on distributions is not yet a
-  quantum theory. Reflection positivity supplies the Hilbert space and
-  positive energy; a Markov property expresses locality across spatial
-  boundaries; and sewing turns that same boundary locality into composition.
-  This gives a powerful definition-shaped framework for positive bosonic
-  theories, but not a universal definition of QFT.>
+  <html-div-class|sf-wide-lede|Euclidean methods bring probability and
+  elliptic analysis into quantum field theory. For some bosonic models, the
+  field can be constructed as a random distribution. Recovering a quantum
+  theory requires more: reflection positivity and the remaining
+  reconstruction axioms connect Euclidean correlations to a Hilbert space and
+  positive-energy evolution. Spatial Markov properties and sewing describe a
+  related, but distinct, aspect of locality.>
 
   <html-div-class|sf-slide-figure|<image|../../resources/qft-eqft/wick-os-bridge.svg|48em|||><html-div-class|sf-slide-caption|Two
   descriptions of one theory. Analytic continuation sends suitable Lorentzian
@@ -39,11 +35,12 @@
 
   <section*|Two signatures, two useful languages>
 
-  A relativistic quantum field theory is usually presented through a Hilbert
-  space, a vacuum vector, operator-valued distributions, a unitary action of
-  the Poincar\<#00E9\> group, positive energy, and commutation at spacelike
-  separation. Its correlation functions are boundary values of analytic
-  functions, not ordinary functions of real time <cite|Wightman1956>.
+  In the Wightman formulation, a relativistic quantum field theory consists
+  of operator-valued distributions on a Hilbert space, a vacuum, and a
+  unitary action of the Poincar\<#00E9\> group. Positive energy and
+  commutation at spacelike separation constrain its vacuum correlations
+  <cite|Wightman1956>. These are distributions; the spectral condition gives
+  them analytic continuations whose boundary values recover real-time data.
 
   In Euclidean signature one studies Schwinger functions or, when a genuine
   measure exists, a random distribution <math|\<varphi\>> on Euclidean space.
@@ -70,6 +67,23 @@
   Osterwalder--Schrader theorems give precise hypotheses under which this
   passage can be reversed <cite|OsterwalderSchrader1973|OsterwalderSchrader1975>.
 
+  <section*|A brief historical route>
+
+  The axiomatic and constructive approaches developed together. Wightman's
+  1956 formulation made the properties of quantum fields precise, while
+  Euclidean methods recast construction in terms of measures and
+  correlations. In 1973, Nelson formulated reconstruction through Markov
+  fields, and Osterwalder and Schrader introduced conditions on Euclidean
+  correlations that recover a relativistic theory; their second paper refined
+  the reconstruction theorem in 1975 <cite|Wightman1956|NelsonConstruction1973|OsterwalderSchrader1973|OsterwalderSchrader1975>.
+
+  Constructive work supplied interacting examples and the estimates needed to
+  remove cutoffs <cite|Simon1974|GlimmJaffe1987>. Segal's formulation of
+  conformal field theory brought a geometric emphasis: a theory assigns
+  states and amplitudes to boundaries and surfaces, compatibly with gluing
+  <cite|Segal2004>. These approaches ask complementary questions about
+  existence, reconstruction, and locality.
+
   <section*|Reflection positivity builds the physical Hilbert space>
 
   Choose one Euclidean coordinate <math|\<tau\>> to play the role of time,
@@ -83,26 +97,24 @@
     G<around|(|\<varphi\>|)>|]>.
   </equation*>>
 
-  Reflection positivity is the requirement
-  <math|<around|\<langle\>|F,F|\<rangle\>><rsub|OS>\<geqslant\>0>. It is
-  surprising because the formula begins with an ordinary Euclidean
-  expectation and ends as a candidate quantum inner product. After
-  quotienting by the zero-length vectors and completing, one obtains the
-  physical Hilbert space. Positive Euclidean-time translations induce a
-  contraction semigroup <math|e<rsup|-\<tau\>H>>, hence a non-negative
-  Hamiltonian <math|H>. The constant observable gives the vacuum.
+  Reflection positivity requires <math|<around|\<langle\>|F,F|\<rangle\>><rsub|OS>\<geqslant\>0>.
+  Quotienting out the null vectors and completing gives a Hilbert space. With
+  the other reconstruction hypotheses, positive Euclidean-time translations
+  induce a contraction semigroup <math|e<rsup|-\<tau\>H>> with
+  <math|H\<geqslant\>0>; the constant observable gives the vacuum. Thus a
+  reflected Euclidean expectation becomes a quantum inner product.
 
   <html-div-class|sf-slide-figure|<image|../../resources/qft-eqft/os-positivity.svg|48em|||><html-div-class|sf-slide-caption|Reflection
   turns a positive-time observable into its mirror partner. Positivity of the
   resulting pairing is exactly what allows Euclidean expectations to become
   quantum inner products.>>
 
-  Reflection positivity is indispensable, but it is not the whole OS theorem.
-  Euclidean covariance, permutation symmetry, suitable regularity and growth,
-  and usually a clustering condition are also needed. Under these hypotheses,
-  reconstruction produces Wightman distributions with positive energy and
-  relativistic locality. A positive Euclidean measure by itself does not
-  guarantee this outcome.
+  Reflection positivity is only one reconstruction hypothesis. Euclidean
+  covariance, symmetry, and suitable regularity and growth are also required.
+  Clustering encodes uniqueness of the vacuum rather than the positivity of
+  the Hilbert space itself. A positive probability measure need not satisfy
+  reflection positivity, and neither condition alone establishes a
+  relativistic quantum theory.
 
   <section*|The Markov field hidden in local Euclidean models>
 
@@ -116,7 +128,7 @@
   <html-div-class|sf-wide-equation|<\equation*>
     \<bbb-E\><around|[|A\<mid\>\<cal-F\><around|(|U<rsup|c>|)>|]>
     =\<bbb-E\><around|[|A\<mid\>\<cal-F\><around|(|\<partial\>U|)>|]>,
-    <space|1em>A\<in\>\<cal-F\><around|(|U|)>.
+    <space|1em>A\<in\>L<rsup|1><around|(|\<cal-F\><around|(|U|)>|)>.
   </equation*>>
 
   Since continuum fields are distributions, ``the field on the boundary''
@@ -124,17 +136,13 @@
   from arbitrarily small neighbourhoods of the boundary, or by an appropriate
   trace when one exists.
 
-  This is a <with|font-shape|italic|spatial> Markov property. It does not say
-  that correlations have finite range, nor that values at distinct points are
-  independent. Massless fields can have long-range correlations. The claim is
-  instead that a separating hypersurface is a sufficient interface: after
-  conditioning on its germ, information cannot pass directly from the inside
-  to the outside.
+  This is a spatial Markov property, not finite-range dependence.
+  Correlations can persist over long distances; the boundary screens the two
+  sides only after conditioning.
 
-  <subsection*|The local specification is the theory>
+  <subsection*|Local specifications and boundary conditions>
 
-  A useful way to make the slogan precise is to replace one formal global
-  path integral by a family of conditional probability kernels
+  Conditional probability kernels make this regional description explicit:
 
   <html-div-class|sf-wide-equation|<\equation*>
     K<rsub|U><around|(|d*\<varphi\><rsub|U>\<mid\>\<psi\><rsub|\<partial\>U>|)>,
@@ -152,13 +160,18 @@
     \<cal-D\>\<varphi\><rsub|U>.
   </equation*>>
 
-  More important than this mnemonic formula are two consistency rules. If
-  <math|V\<subset\>U>, resampling <math|V> with <math|K<rsub|V>> must leave
-  the law <math|K<rsub|U>> unchanged; symbolically
-  <math|K<rsub|U>K<rsub|V>=K<rsub|U>>. If two regions are glued along a
-  common boundary, their conditional kernels are composed by integrating over
-  the common boundary field. These are the continuum analogues of the
-  Dobrushin--Lanford--Ruelle consistency equations for Gibbs fields.
+  The kernels must be consistent. For <math|V\<subset\>U>, resampling
+  <math|V> must leave the law specified on <math|U> unchanged:
+  <math|K<rsub|U>K<rsub|V>=K<rsub|U>>. This is the content of the
+  Dobrushin--Lanford--Ruelle specification for Gibbs fields. A specification
+  need not determine a unique infinite-volume measure: different phases may
+  share the same local conditional laws.
+
+  Gluing requires further data, including the measure and normalisations on
+  the common boundary. Once these are specified, conditional independence
+  allows regional contributions to be combined by integrating over that
+  boundary. This is related to sewing amplitudes, but is not supplied by the
+  resampling identity alone.
 
   <html-div-class|sf-slide-figure|<image|../../resources/qft-eqft/markov-specification.svg|48em|||><html-div-class|sf-slide-caption|A
   Markov field is not merely a measure with a locality slogan. It is a
@@ -175,24 +188,23 @@
   </equation*>>
 
   where the zero-boundary field <math|\<varphi\><rsub|U><rsup|0>> is
-  independent of the exterior. Local Gibbs interactions suggest the same
-  domain-by-domain structure: condition on the boundary, then sample the
-  interior with the induced boundary condition. At a continuum limit this
-  statement is a theorem to prove, not an automatic consequence of having a
-  formal local action. Renormalised composite fields, boundary counterterms,
-  and the topology in which cutoffs are removed all matter. In this sense,
-  establishing the Markov specification is part of constructing the theory,
-  not decoration added afterwards.
+  independent of the exterior. Here harmonic means harmonic for the precision
+  operator: for the massive field the extension solves
+  <math|(-\<Delta\>+m<rsup|2>)h=0> in <math|U>.
+
+  Local interactions suggest an analogous conditional description.
+  Establishing it after renormalisation requires control of boundary data,
+  composite fields, and the topology of convergence; a formal local action is
+  not enough.
 
   <section*|Nelson: boundaries screen>
 
-  Nelson made this point foundational. In his construction of quantum fields
-  from ``Markoff fields'' (the spelling used in the original papers),
-  Euclidean locality is formulated as conditional independence across
-  separating hypersurfaces <cite|NelsonConstruction1973|NelsonFree1973>. For
-  a reflection-invariant field that is Markov across <math|\<tau\>=0>,
-  conditioning on the boundary turns the OS quadratic form schematically into
-  a square,
+  Nelson's Markov-field formulation uses conditional independence across
+  separating hypersurfaces <cite|NelsonConstruction1973|NelsonFree1973>.
+  Suppose reflection exchanges the two half-spaces, preserves the law, and
+  acts trivially on the separating boundary information
+  <math|\<cal-F\><rsub|0>>. If the two sides are conditionally independent
+  given that information, the OS form becomes
 
   <html-div-class|sf-wide-equation|<\equation*>
     <around|\<langle\>|F,F|\<rangle\>><rsub|OS>
@@ -200,12 +212,12 @@
     \<geqslant\>0.
   </equation*>>
 
-  Thus a Markov property can explain reflection positivity. The implication
-  is not an equivalence: Nelson's full spatial Markov property is stronger,
-  and it has to be established separately for an interacting continuum model.
-  Dimock gives a particularly clear geometric treatment, proving the Nelson
-  property for the massive free field on a compact manifold and using it for
-  reflection positivity and, in two dimensions, sewing <cite|Dimock2004>.
+  These boundary and reflection assumptions explain positivity; an arbitrary
+  Markov property does not imply it. Conversely, reflection positivity does
+  not require the full spatial Markov property. Dimock develops this
+  connection for massive free fields on compact manifolds, including
+  reflection positivity under a reflection symmetry and sewing in two
+  dimensions <cite|Dimock2004>.
 
   <html-div-class|sf-slide-figure|<image|../../resources/qft-eqft/markov-segal-gluing.svg|48em|||><html-div-class|sf-slide-caption|The
   same cut has two readings. In probability, the boundary screens inside from
@@ -225,13 +237,13 @@
     =Z<around|(|M<rsub|2>|)>Z<around|(|M<rsub|1>|)>.
   </equation*>>
 
-  Probabilistically, this is the tower property of conditional expectation:
-  condition on the boundary field <math|\<psi\>>, multiply the two
-  conditional amplitudes, and integrate over <math|\<psi\>>. Reflection
-  becomes the adjoint operation, and a Euclidean cylinder of length
-  <math|\<tau\>> becomes the semigroup <math|e<rsup|-\<tau\>H>>. Segal's
-  point of view packages locality as a rule for composition
-  <cite|Segal1970|Segal2004>.
+  In a probabilistic realisation, sewing integrates compatible amplitudes
+  against boundary-field data. Conditional independence explains the
+  factorisation, while the boundary Hilbert space and its normalisation
+  determine the operator composition. Reflection corresponds to the adjoint,
+  and a cylinder of length <math|\<tau\>> gives <math|e<rsup|-\<tau\>H>>.
+  Segal's formulation makes this composition law part of the theory's
+  structure <cite|Segal1970|Segal2004>.
 
   <html-div-class|sf-connection-grid|<html-div-class|sf-connection-card|<with|font-series|bold|Cut><new-line>Choose
   a separating hypersurface <math|\<Sigma\>>.><html-div-class|sf-connection-card|<with|font-series|bold|Condition><new-line>The
@@ -252,8 +264,8 @@
   Euclidean time its two-point function can be written
 
   <html-div-class|sf-wide-equation|<\equation*>
-    C<around|(|\<tau\>,x|)>=\<int\><rsub|\<bbb-R\><rsup|d-1>>
-    <frac|e<rsup|i*p\<cdot\>x>e<rsup|-\<omega\><rsub|p>|\<tau\>||>|2\<omega\><rsub|p>>
+    C<around|(|\<tau\>,x|)>=<big|int><rsub|\<bbb-R\><rsup|d-1>>
+    <frac|e<rsup|i*p\<cdot\>x>e<rsup|-\<omega\><rsub|p><around|\||\<tau\>|\|>>|2\<omega\><rsub|p>>
     <frac|d*p|<around|(|2\<pi\>|)><rsup|d-1>>,<space|1em>
     \<omega\><rsub|p>=<sqrt|<around*|\||p|\|><rsup|2>+m<rsup|2>>.
   </equation*>>
@@ -303,27 +315,20 @@
   regulators, but the existence of a cutoff model does not by itself produce
   the intended continuum QFT.
 
-  The mismatch between definitions is structural. A formulation broad enough
-  to include curved backgrounds may lack a preferred vacuum or Euclidean
-  continuation. A formulation built from Hilbert spaces on boundaries becomes
-  awkward on non-compact slices. Ordinary local nets may miss topological
-  gauge sectors; closed-manifold partition functions can have
-  background-counterterm ambiguities; and extended operators, defects,
-  corners, non-Lorentzian models, and exotic non-local theories stretch the
-  classical axioms in different directions. The problem is therefore not to
-  choose a winner from a list, but to understand how these rigorous
-  interfaces fit together.
+  The differences reflect genuine changes of setting. Curved backgrounds may
+  have no preferred vacuum or Euclidean continuation; gauge sectors and
+  extended observables require information not captured by point fields
+  alone. Boundary formulations must also handle geometry, normalisation, and
+  analytic questions on noncompact spaces. The task is to understand the
+  relations and limits of the available frameworks.
 
   <section*|Where the Markov-field viewpoint fits>
 
-  The Markov viewpoint occupies a particularly coherent Euclidean corner of
-  this landscape. It starts with <with|font-shape|italic|regional data> and
-  asks for compatibility under cutting. In positive bosonic models the data
-  are literal conditional probability kernels. Nelson's construction adds
-  reflection and Euclidean covariance; OS reconstruction then produces a
-  Hilbert space, a vacuum, positive energy, and Lorentzian correlation
-  functions. Segal's language retains the same cut-and-glue architecture
-  after replacing conditional kernels by vectors, operators, or amplitudes.
+  For suitable bosonic models, conditional laws give a concrete account of
+  regional locality. Reconstruction and sewing can then be studied using the
+  same boundary data, provided their additional hypotheses hold. For more
+  general theories, the boundary may carry a graded algebra or a state space
+  rather than an ordinary random field.
 
   <html-div-class|sf-wide-principle|<html-div-class|sf-wide-principle-part|<html-div-class|sf-wide-principle-label|WHAT
   IS LITERAL><with|font-series|bold|Positive bosonic Euclidean
@@ -335,86 +340,19 @@
   coherent gluing. The interface may carry an algebra, a graded or derived
   object, or a state space rather than an ordinary random boundary value.>>
 
-  This distinction prevents two opposite mistakes. It is too weak to say only
-  that a Euclidean action is local: a continuum field theory must actually
-  provide compatible conditional data after renormalisation. It is too strong
-  to demand an honest positive probability measure from every QFT: fermionic
-  integrals, gauge redundancy, theta terms, anomalies, and complex weights
-  require algebraic, graded, quotient, or homotopical replacements.
+  <subsection*|A working checklist>
 
-  <subsection*|A definition-shaped package>
+  A stochastic construction should specify the regional observables and
+  boundary conditions, establish any claimed Markov or sewing property, and
+  verify the positivity and symmetry needed for reconstruction. These
+  structures must survive removal of the cutoffs. Fermions, gauge redundancy,
+  and complex weights need their own algebraic or geometric treatment; they
+  cannot simply be put into a positive scalar measure.
 
-  For the part of QFT addressed by StochFields, one can organise the desired
-  structure in four layers. This is a research architecture, not a claim of a
-  universal axiom system.
-
-  <html-div-class|sf-connection-grid|<html-div-class|sf-connection-card|<with|font-series|bold|1.
-  Regional field data><new-line>For every Euclidean region, specify random
-  distributions or local observables and their boundary
-  conditions.><html-div-class|sf-connection-card|<with|font-series|bold|2.
-  Markov compatibility><new-line>Require restriction, conditioning,
-  resampling, and gluing to agree for nested and adjacent
-  regions.><html-div-class|sf-connection-card|<with|font-series|bold|3.
-  Reflection structure><new-line>Choose a time reflection and prove OS
-  positivity, regularity, covariance, and clustering at the continuum
-  level.><html-div-class|sf-connection-card|<with|font-series|bold|4.
-  Reconstruction and scale coherence><new-line>Recover the Lorentzian theory
-  while controlling renormalisation, observables, and the compatibility of
-  descriptions across scales.>>
-
-  The conceptual chain is therefore
-
-  <html-div-class|sf-wide-equation|<\equation*>
-    <text|local Euclidean data>\<longrightarrow\><text|Markov specification>
-    \<longrightarrow\><text|OS-positive reflection>
-    \<longrightarrow\><text|Lorentzian reconstruction>.
-  </equation*>>
-
-  Every arrow carries hypotheses, and none should be read as an automatic
-  equivalence. The merit of the chain is that it turns the vague phrase
-  ``Euclidean path integral'' into a sequence of mathematical tasks that can
-  be attacked separately.
-
-  <section*|What the viewpoint does -- and does not -- claim>
-
-  <html-div-class|sf-status-grid|<html-div-class|sf-status-card
-  sf-status-rigorous|<html-div-class|sf-status-label|THE STRUCTURAL
-  PICTURE><\itemize>
-    <item>OS positivity converts Euclidean correlations into a quantum inner
-    product and positive-energy evolution.
-
-    <item>A domain Markov property makes spatial locality probabilistic.
-
-    <item>Conditional independence turns cutting and gluing into operator
-    composition.
-
-    <item>Local Gaussian and Gibbs models are the natural testing ground.
-
-    <item>Compatible conditional kernels give a concrete meaning to locality
-    before reconstruction.
-  </itemize>><html-div-class|sf-status-card
-  sf-status-programmatic|<html-div-class|sf-status-label|QUALIFICATIONS><\itemize>
-    <item>A positive measure need not be reflection positive.
-
-    <item>Reflection positivity does not imply the full spatial Markov
-    property.
-
-    <item>Gauge fixing, fermions, and complex weights require modified
-    notions of positivity or probability.
-
-    <item>Continuum locality and reconstruction must survive renormalisation
-    and removal of cutoffs.
-
-    <item>The Markov-measure formulation is one rigorous chart on QFT, not a
-    definition covering every gauge, fermionic, conformal, or exotic theory.
-  </itemize>>>
-
-  <html-div-class|sf-wide-closing|<with|font-series|bold|A practical test for
-  a construction.> Ask what data live on a region and its boundary, how those
-  data compose when regions are glued, which positivity statement produces a
-  Hilbert space, and what survives removal of the cutoff. This checklist
-  keeps probabilistic locality, functorial composition, and quantum
-  reconstruction distinct while showing exactly where they have to meet.>
+  <html-div-class|sf-wide-closing|<with|font-series|bold|The distinction to
+  keep in view.> Constructing a Euclidean law, proving its locality, and
+  reconstructing a Lorentzian theory are separate achievements. Boundary data
+  help connect them, but no one step replaces the others.>
 
   <section*|A short reading path>
 

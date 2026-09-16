@@ -3,7 +3,7 @@
   <title>StochFields</title>
   <link rel="alternate" type="text/html" href="https://stochfields.github.io/"/>
   <link rel="self" type="application/atom+xml" href="https://stochfields.github.io/docs/notes.atom"/>
-  <updated>2026-09-16T08:30:56Z</updated>
+  <updated>2026-09-16T09:00:38Z</updated>
   <author>
     <name>StochFields</name>
     <uri>https://stochfields.github.io/</uri>
@@ -13,70 +13,68 @@
   <entry>
     <title>The StochFields programme</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/programme.html"/>
-    <id>stochfields.github.io/programme/programme.tm:2026-09-16T08:30:35Z</id>
-    <updated>2026-09-16T08:30:35Z</updated>
-    <published>2026-09-16T08:30:43Z</published>
+    <id>stochfields.github.io/programme/programme.tm:2026-09-16T09:00:31Z</id>
+    <updated>2026-09-16T09:00:31Z</updated>
+    <published>2026-09-16T09:00:31Z</published>
     <summary>A general introduction to the programme, its research strands,
     and the thematic reviews that develop each topic.</summary>
   </entry>
   <entry>
-    <title>Annotated review of recent stochastic quantisation</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/stochastic-quantisation-literature.html"/>
-    <id>stochfields.github.io/programme/stochastic-quantisation-literature.tm:2026-09-15T16:29:06Z</id>
-    <updated>2026-09-15T16:29:06Z</updated>
-    <published>2026-09-15T16:29:11Z</published>
-    <summary>A structured review of forty-four works from 2016 to September
-    2026 across scalar, elliptic, gauge, fermionic, hyperbolic, large-N,
-    complex-Langevin, and computational directions.</summary>
-  </entry>
-  <entry>
     <title>Stochastic observables and Wilson--Itô diffusions</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/wilson-ito.html"/>
-    <id>stochfields.github.io/programme/wilson-ito.tm:2026-09-15T16:18:33Z</id>
-    <updated>2026-09-15T16:18:33Z</updated>
-    <published>2026-09-15T16:01:18Z</published>
-    <summary>A resolution-by-resolution language for Euclidean field theory,
-    in which observables are martingales and renormalisation becomes an exact
-    stochastic compensation.</summary>
-  </entry>
-  <entry>
-    <title>Stochastic quantisation</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/stochastic-quantisation.html"/>
-    <id>stochfields.github.io/programme/stochastic-quantisation.tm:2026-09-15T16:18:33Z</id>
-    <updated>2026-09-15T16:18:33Z</updated>
-    <published>2026-09-15T16:11:26Z</published>
-    <summary>A two-part review of stochastic quantisation. This page develops
-    the foundations, constructions, and analytic techniques; a companion page
-    gives an annotated review of forty-four recent works.</summary>
+    <id>stochfields.github.io/programme/wilson-ito.tm:2026-09-16T08:58:16Z</id>
+    <updated>2026-09-16T08:58:16Z</updated>
+    <published>2026-09-16T08:58:16Z</published>
+    <summary>An introduction to stochastic observables: martingales indexed by
+    resolution, their local products, and the scale diffusions proposed to
+    construct them.</summary>
   </entry>
   <entry>
     <title>From Euclidean random fields to quantum fields</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/qft-euclidean-qft.html"/>
-    <id>stochfields.github.io/programme/qft-euclidean-qft.tm:2026-09-15T16:18:33Z</id>
-    <updated>2026-09-15T16:18:33Z</updated>
-    <published>2026-09-15T16:11:25Z</published>
-    <summary>A guided discussion of Wick rotation, Osterwalder--Schrader
-    positivity, Nelson's Markov fields, and Segal's sewing viewpoint, placed
-    within the still-open problem of defining quantum field theory. The aim is
-    to explain how probability, locality, geometry, and reconstruction fit
-    together -- and where this picture ceases to be literal.</summary>
+    <id>stochfields.github.io/programme/qft-euclidean-qft.tm:2026-09-16T08:58:13Z</id>
+    <updated>2026-09-16T08:58:13Z</updated>
+    <published>2026-09-16T08:58:13Z</published>
+    <summary>How Euclidean random fields can give rise to quantum fields:
+    analytic continuation, reflection positivity, spatial Markov properties,
+    and the geometry of cutting and gluing.</summary>
   </entry>
   <entry>
     <title>Probabilistic QFT</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/probabilistic-qft.html"/>
-    <id>stochfields.github.io/programme/probabilistic-qft.tm:2026-09-15T16:18:33Z</id>
-    <updated>2026-09-15T16:18:33Z</updated>
-    <published>2026-09-15T16:11:25Z</published>
+    <id>stochfields.github.io/programme/probabilistic-qft.tm:2026-09-16T08:58:13Z</id>
+    <updated>2026-09-16T08:58:13Z</updated>
+    <published>2026-09-16T08:58:13Z</published>
     <summary>A selective map beyond stochastic quantisation: Liouville CFT,
     Toda theory, Liouville quantum gravity, conformal welding, and
     model-specific four-dimensional triviality results.</summary>
   </entry>
   <entry>
+    <title>Stochastic quantisation</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/stochastic-quantisation.html"/>
+    <id>stochfields.github.io/programme/stochastic-quantisation.tm:2026-09-16T08:47:14Z</id>
+    <updated>2026-09-16T08:47:14Z</updated>
+    <published>2026-09-16T08:47:22Z</published>
+    <summary>A two-part review of stochastic quantisation. This page develops
+    the foundations, constructions, and analytic techniques; a companion page
+    gives an annotated review of forty-four recent works.</summary>
+  </entry>
+  <entry>
+    <title>Annotated review of recent stochastic quantisation</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/stochastic-quantisation-literature.html"/>
+    <id>stochfields.github.io/programme/stochastic-quantisation-literature.tm:2026-09-16T08:42:46Z</id>
+    <updated>2026-09-16T08:42:46Z</updated>
+    <published>2026-09-16T08:42:49Z</published>
+    <summary>A structured review of forty-four works from 2016 to September
+    2026 across scalar, elliptic, gauge, fermionic, hyperbolic, large-N,
+    complex-Langevin, and computational directions.</summary>
+  </entry>
+  <entry>
     <title>Bibliography</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/bibliography.html"/>
-    <id>stochfields.github.io/programme/bibliography.tm:2026-09-15T16:18:33Z</id>
-    <updated>2026-09-15T16:18:33Z</updated>
-    <published>2026-09-15T16:11:26Z</published>
+    <id>stochfields.github.io/programme/bibliography.tm:2026-09-16T08:40:46Z</id>
+    <updated>2026-09-16T08:40:46Z</updated>
+    <published>2026-09-16T08:40:49Z</published>
     <summary>Primary papers, books, preprints, and foundational references
     supporting the programme introduction and literature reviews.</summary>
   </entry>

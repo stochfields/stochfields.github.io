@@ -14,41 +14,38 @@
 
   <notes-entry|programme/programme.tm|The StochFields programme|A general
   introduction to the programme, its research strands, and the thematic
-  reviews that develop each topic.|Wed Sep 16 08:30:35 2026 UTC>
+  reviews that develop each topic.|Wed Sep 16 09:00:31 2026 UTC>
+
+  <notes-entry|programme/wilson-ito.tm|Stochastic observables and Wilson--Itô
+  diffusions|An introduction to stochastic observables: martingales indexed
+  by resolution, their local products, and the scale diffusions proposed to
+  construct them.|Wed Sep 16 08:58:16 2026 UTC>
+
+  <notes-entry|programme/qft-euclidean-qft.tm|From Euclidean random fields to
+  quantum fields|How Euclidean random fields can give rise to quantum fields:
+  analytic continuation, reflection positivity, spatial Markov properties,
+  and the geometry of cutting and gluing.|Wed Sep 16 08:58:13 2026 UTC>
+
+  <notes-entry|programme/probabilistic-qft.tm|Probabilistic QFT|A selective
+  map beyond stochastic quantisation: Liouville CFT, Toda theory, Liouville
+  quantum gravity, conformal welding, and model-specific four-dimensional
+  triviality results.|Wed Sep 16 08:58:13 2026 UTC>
+
+  <notes-entry|programme/stochastic-quantisation.tm|Stochastic quantisation|A
+  two-part review of stochastic quantisation. This page develops the
+  foundations, constructions, and analytic techniques; a companion page gives
+  an annotated review of forty-four recent works.|Wed Sep 16 08:47:14 2026
+  UTC>
 
   <notes-entry|programme/stochastic-quantisation-literature.tm|Annotated
   review of recent stochastic quantisation|A structured review of forty-four
   works from 2016 to September 2026 across scalar, elliptic, gauge,
   fermionic, hyperbolic, large-N, complex-Langevin, and computational
-  directions.|Tue Sep 15 16:29:06 2026 UTC>
-
-  <notes-entry|programme/wilson-ito.tm|Stochastic observables and Wilson--Itô
-  diffusions|A resolution-by-resolution language for Euclidean field theory,
-  in which observables are martingales and renormalisation becomes an exact
-  stochastic compensation.|Tue Sep 15 16:18:33 2026 UTC>
-
-  <notes-entry|programme/stochastic-quantisation.tm|Stochastic quantisation|A
-  two-part review of stochastic quantisation. This page develops the
-  foundations, constructions, and analytic techniques; a companion page gives
-  an annotated review of forty-four recent works.|Tue Sep 15 16:18:33 2026
-  UTC>
-
-  <notes-entry|programme/qft-euclidean-qft.tm|From Euclidean random fields to
-  quantum fields|A guided discussion of Wick rotation, Osterwalder--Schrader
-  positivity, Nelson's Markov fields, and Segal's sewing viewpoint, placed
-  within the still-open problem of defining quantum field theory. The aim is
-  to explain how probability, locality, geometry, and reconstruction fit
-  together -- and where this picture ceases to be literal.|Tue Sep 15
-  16:18:33 2026 UTC>
-
-  <notes-entry|programme/probabilistic-qft.tm|Probabilistic QFT|A selective
-  map beyond stochastic quantisation: Liouville CFT, Toda theory, Liouville
-  quantum gravity, conformal welding, and model-specific four-dimensional
-  triviality results.|Tue Sep 15 16:18:33 2026 UTC>
+  directions.|Wed Sep 16 08:42:46 2026 UTC>
 
   <notes-entry|programme/bibliography.tm|Bibliography|Primary papers, books,
   preprints, and foundational references supporting the programme
-  introduction and literature reviews.|Tue Sep 15 16:18:33 2026 UTC>
+  introduction and literature reviews.|Wed Sep 16 08:40:46 2026 UTC>
 
   <notes-entry|people/people.tm|People and collaborations|Current StochFields
   researchers, together with the wider collaboration network.|Tue Sep 15

@@ -18,9 +18,9 @@
   constructive quantum field theory, renormalisation, geometry,
   noncommutative probability, and computation.>
 
-  <html-div-class|sf-slide-figure|<image|../resources/stochfields-quantisation-map.svg|42em|||><html-div-class|sf-slide-caption|The
-  stochastic quantisation map from the 2024 programme slides, retained as
-  vector artwork.>>
+  <html-div-class|sf-slide-figure|<image|../resources/stochfields-quantisation-map-artistic.png|42em|||><html-div-class|sf-slide-caption|A Gaussian source of noise is carried to an
+  interacting Euclidean field by a renormalised solution map, with (S)PDE
+  theory providing analytic control.>>
 
   <html-div-class|sf-grid|<html-div-class|sf-card|<with|font-series|bold|Programme
   and research topics><new-line>The programme overview, six connected research

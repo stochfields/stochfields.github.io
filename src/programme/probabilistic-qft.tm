@@ -13,10 +13,9 @@
     <assign|paperreview|<\macro|title|reference|findings|assessment>
       <subsubsection*|<arg|title> <htab|0pt><small|<arg|reference>>>
 
-      <with|font-series|bold|Major findings.> <arg|findings>
+      <with|font-series|bold|Results.> <arg|findings>
 
-      <with|font-series|bold|Why it matters; limits and next questions.>
-      <arg|assessment>
+      <with|font-series|bold|Significance and scope.> <arg|assessment>
     </macro>>
   </hide-preamble>
 
@@ -43,30 +42,48 @@
 
   <subsection|Scope and conceptual map>
 
-  Here \Pprobabilistic QFT\Q means rigorous continuum field theory built with
-  probability, together with random geometry whose law is defined by such a
-  field. This is broader than stochastic quantisation. In Liouville theory,
-  for example, the primary construction begins with a Gaussian free field
-  <math|X>, its zero mode, curvature terms, and the Gaussian
-  multiplicative-chaos limit
+  This review concerns continuum fields constructed with probability and the
+  random geometries associated with them. Stochastic quantisation is one
+  route into this subject, but not its only organising principle. Liouville
+  theory, for example, can be defined from a Gaussian free field, its
+  constant mode, and curvature terms, using Gaussian multiplicative chaos to
+  interpret the exponential interaction.
+
+  For a log-correlated field <math|X> with covariance normalised to have
+  singular part <math|log(1/\|x-y\|)>, the subcritical chaos measure is
+  obtained schematically as
 
   <\equation*>
-    M<rsub|\<gamma\>>*<around|(|d*x|)>=lim<rsub|\<varepsilon\>*\<downarrow\>*0>
-    \<varepsilon\><rsup|\<gamma\><rsup|2>/2>*e<rsup|\<gamma\>*X<rsub|\<varepsilon\>><around|(|x|)>>*<space|0.17em>d*x,
+    M<rsub|\<gamma\>><around|(|\<mathd\>x|)>=
+    lim<rsub|\<varepsilon\>\<downarrow\>0>
+    exp<around|(|\<gamma\>X<rsub|\<varepsilon\>>(x)
+    -<frac|\<gamma\><rsup|2>|2>\<bbb-E\>[X<rsub|\<varepsilon\>>(x)<rsup|2>]|)>
+    \<mathd\>x,<space|1em>0\<less\>\<gamma\>\<less\>2.
   </equation*>
 
-  not with a fictitious-time Langevin process. The complementary Langevin
-  construction of Liouville CFT is discussed explicitly in the
-  <notes-link|annotated stochastic-quantisation
+  The limit is a random measure, not a pointwise exponential. This
+  variance-subtracted normalisation makes the regularisation explicit;
+  metric-dependent factors enter the full Liouville construction. Its
+  equation-based counterpart is discussed in the
+  <notes-link|stochastic-quantisation literature
   review|stochastic-quantisation-literature.tm>.
 
-  The recent advances are best understood as a sequence of logically distinct
-  achievements. A probabilistic path integral defines correlation functions;
-  exact structure constants identify them; conformal bootstrap reconstructs
-  higher correlations; Segal axioms control gluing across surfaces; and LQG
-  metrics or welding theorems turn the same log-correlated field into random
-  geometry. None of these implications is automatic, and the annotations
-  below state which layer each paper establishes.
+  <subsection|Historical perspective>
+
+  The modern programme brings together several lines of work. The physics of
+  two-dimensional gravity motivated Liouville theory; conformal bootstrap
+  sought to recover correlations from symmetry and three-point data; and
+  Segal's axioms expressed composition through cutting and gluing surfaces.
+  Gaussian multiplicative chaos supplied a way to define exponential fields
+  probabilistically. The recent Liouville results connect these ingredients
+  through construction, exact constants, spectral analysis, and sewing
+  <cite|RhodesVargas2025|GuillarmouKupiainenRhodesVargas2021>.
+
+  Random geometry developed alongside this field-theoretic programme. An area
+  measure does not yet define a distance, and a random metric does not by
+  itself identify a lattice scaling limit. Keeping these outputs separate
+  helps explain both the strength of the results and the work needed to
+  connect them.
 
   <\big-table>
     <\with|par-mode|center|font-size|0.84>
@@ -92,222 +109,160 @@
   <subsection|Liouville CFT: path integrals, bootstrap, and gluing>
 
   <paperreview|Two decades of probabilistic Liouville
-  CFT|<cite|RhodesVargas2025>|Rhodes and Vargas synthesise the probabilistic
-  Liouville programme from Gaussian free fields and multiplicative chaos
-  through correlation functions, the DOZZ formula, and conformal bootstrap on
-  Riemann surfaces. The review is especially useful for tracking which
-  physics formulae have become theorems and how analytic, geometric, and
-  representation-theoretic inputs fit together.|This is a field map rather
-  than a new construction theorem, so it should be read alongside the primary
-  papers below. Its retrospective also exposes the remaining frontier:
-  boundary theories, higher-rank Toda models, coupling to conformal matter,
-  random moduli, and direct links from discrete random surfaces are less
-  complete than the closed-surface scalar theory.>
+  CFT|<cite|RhodesVargas2025>|Rhodes and Vargas trace the probabilistic
+  Liouville programme from Gaussian free fields and multiplicative chaos to
+  exact correlations, conformal bootstrap, and Riemann-surface geometry.|A
+  useful guide to how the constructions fit together. It is a survey; the
+  primary papers below supply the hypotheses and proofs of the individual
+  results.>
 
   <paperreview|The DOZZ formula from probability|<cite|KupiainenRhodesVargas2020>|Kupiainen,
-  Rhodes, and Vargas prove that the three-point structure constant obtained
-  from the probabilistic Liouville path integral equals the explicit
-  Dorn--Otto--Zamolodchikov--Zamolodchikov formula. The proof converts BPZ
-  and shift relations into an exact integrability statement for Gaussian
-  multiplicative chaos.|The theorem fixes the basic numerical input of
-  Liouville bootstrap and is one of the clearest examples of probability
-  proving a nonperturbative QFT formula. It concerns the scalar
-  closed-surface theory and three-point data; reconstruction of general
-  correlations, gluing, boundaries, and higher-spin analogues require
-  additional results rather than following formally.>
+  Rhodes, and Vargas identify the three-point constant of the probabilistic
+  Liouville theory with the DOZZ formula. BPZ and shift relations turn the
+  correlation problem into exact identities for Gaussian multiplicative
+  chaos.|This supplies the three-point data used in Liouville bootstrap.
+  Higher correlations and gluing still require spectral and analytic
+  arguments.>
 
   <paperreview|A mathematical conformal bootstrap for Liouville
   theory|<cite|GuillarmouKupiainenRhodesVargas2020>|Guillarmou, Kupiainen,
-  Rhodes, and Vargas prove the conformal-bootstrap representation for
-  Liouville correlation functions throughout
-  <math|\<gamma\>\<in\><around|(|0,2|)>>. Their argument constructs Virasoro
-  highest-weight modules probabilistically and uses spectral analysis of the
-  Liouville Hamiltonian to decompose correlations into three-point constants
-  and conformal blocks.|This result passes from exact local data to higher
-  correlation functions and supplies a rigorous noncompact CFT example of the
-  physics bootstrap. The theorem is specific to the Liouville spectrum and
-  its exactly known structure constants; it is not a black-box bootstrap
-  proof for arbitrary CFTs, boundary conditions, or Toda <math|W>-algebras.>
+  Rhodes, and Vargas prove the Liouville conformal-bootstrap formula for
+  <math|0\<less\>\<gamma\>\<less\>2>. Spectral analysis of the Liouville
+  Hamiltonian and probabilistically constructed Virasoro modules decompose
+  correlations into three-point constants and conformal blocks.|The theorem
+  connects the probabilistic path integral to the bootstrap description. Its
+  proof uses the specific spectrum and structure constants of Liouville
+  theory.>
 
   <paperreview|Segal axioms and higher-genus Liouville
-  bootstrap|<cite|GuillarmouKupiainenRhodesVargas2021>|The authors give a
-  probabilistic realisation of Segal's functorial CFT axioms for Liouville
-  theory. Gluing amplitudes along boundary circles yields pant-decomposition
-  formulae in which conformal blocks depend holomorphically on moduli and the
-  spectral measure is built from the DOZZ structure constants.|The advance is
-  architectural: the path integral, Hamiltonian spectrum, Virasoro
-  representation theory, and geometry of Riemann surfaces become one
-  compatible theory. It does not eliminate analytic work near degenerating
-  surfaces, and the corresponding theory with physical boundaries and corners
-  needs new amplitudes and a boundary spectral analysis.>
+  bootstrap|<cite|GuillarmouKupiainenRhodesVargas2021>|The authors realise
+  Segal's axioms probabilistically for Liouville theory. Sewing amplitudes
+  along circles gives higher-genus bootstrap formulae, with conformal blocks
+  depending holomorphically on moduli and spectral weights determined by DOZZ
+  constants.|The result makes gluing compatible with the path integral and
+  spectral decomposition. Physical boundaries and corners require further
+  amplitudes and analysis.>
 
   <paperreview|Segal amplitudes for Liouville surfaces with
   boundary|<cite|GuillarmouRhodesWu2024>|Guillarmou, Rhodes, and Wu construct
-  Liouville Segal amplitudes on surfaces with corners and prove their gluing
-  property. They analyse the half-annulus semigroup and its generator,
-  providing the framework needed for the spectral decomposition in the
-  boundary-bootstrap programme.|The paper is Part I of that programme, and
-  the distinction matters: it establishes the boundary axiomatics and
-  analytic machinery, not in isolation the entire boundary spectral theorem
-  advertised for a companion work. Its treatment nevertheless opens
-  controlled access to boundary conformal blocks, mapping-class-group
-  representations, and random-moduli questions.>
+  Liouville amplitudes on surfaces with corners and prove their gluing
+  property. They also analyse the half-annulus semigroup and its
+  generator.|This first part of the boundary-bootstrap programme establishes
+  the amplitudes and their composition. The full boundary spectral
+  decomposition is a separate step.>
 
   <subsection|Toda theory and higher-spin symmetry>
 
   <paperreview|Probabilistic construction of Toda
-  CFT|<cite|CercleRhodesVargas2021>|Cerclé, Rhodes, and Vargas construct Toda
-  conformal field theories associated with complex simple Lie algebras by a
-  vector-valued GFF and a family of Gaussian multiplicative-chaos
-  interactions. They establish finiteness under Seiberg-type bounds and
-  recover the expected Weyl-anomaly transformation under conformal changes of
-  background metric.|Toda theory tests whether probabilistic CFT can move
-  beyond a scalar field and Virasoro symmetry to higher-rank fields and
-  <math|W>-algebras. The construction provides the path integral, but exact
-  structure constants and a full higher-spin bootstrap remain much less
-  complete than in Liouville theory.>
+  CFT|<cite|CercleRhodesVargas2021>|Cercl\<#00E9\>, Rhodes, and Vargas
+  construct Toda CFTs associated with complex simple Lie algebras from
+  vector-valued Gaussian free fields and multiplicative chaos. They prove
+  finiteness under Seiberg-type bounds and the expected Weyl-anomaly
+  transformation.|The construction extends the probabilistic path integral to
+  higher rank. Exact constants and a complete <math|W>-algebra bootstrap are
+  further questions, not consequences of existence alone.>
 
   <paperreview|Boundary Toda from the path
-  integral|<cite|CercleHuguenin2024>|Cerclé and Huguenin construct Toda
-  theories on compact hyperbolic Riemann surfaces with and without boundary
-  using GFF and GMC methods. Nontrivial outer automorphisms of the Lie
-  algebra lead to distinct boundary conditions, including Neumann- and
-  Cardy-type models, and make Cardy's doubling principle precise in this
-  probabilistic setting.|This extends constructive conformal probability
-  simultaneously in geometry, rank, and boundary structure. It is a
-  definition-and-existence result rather than a completed boundary bootstrap:
-  identifying all boundary states, structure constants, and sewing
-  constraints requires further spectral and representation-theoretic work.>
+  integral|<cite|CercleHuguenin2024>|Cercl\<#00E9\> and Huguenin construct
+  Toda theories on compact hyperbolic surfaces, including surfaces with
+  boundary. Outer automorphisms of the Lie algebra yield different boundary
+  conditions and a probabilistic form of Cardy's doubling principle.|The
+  result defines a family of boundary theories. Identifying their boundary
+  states, exact constants, and bootstrap decompositions requires additional
+  work.>
 
   <paperreview|Boundary Toda Ward identities|<cite|CercleHuguenin2024Ward>|For
-  <math|<with|math-font|Euler|s*l><rsub|3>> boundary Toda theory, Cerclé and
-  Huguenin rigorously define descendant fields and prove local and global
-  Ward identities for both the stress--energy tensor and the higher-spin
-  current. This establishes that the probabilistically constructed boundary
-  theory retains the expected <math|W>-symmetry.|The result answers a
-  structural question that is absent in scalar Liouville theory: boundary
-  conditions can interact nontrivially with higher-spin symmetry. Part I
-  stops at Ward identities; singular vectors and BPZ-type differential
-  equations are separate achievements, and neither alone supplies closed
-  formulae for all boundary structure constants.>
+  <math|<with|math-font|Euler|s*l><rsub|3>> boundary Toda theory,
+  Cercl\<#00E9\> and Huguenin define descendant fields and prove local and
+  global Ward identities for the stress tensor and higher-spin current.|These
+  identities establish the expected <math|W>-symmetry for the constructed
+  boundary theory. The companion paper develops the singular-vector and BPZ
+  consequences.>
 
   <paperreview|Boundary Toda singular vectors and BPZ
-  equations|<cite|CercleHuguenin2025BPZ>|The second paper in the series
-  computes singular vectors in <math|<with|math-font|Euler|s*l><rsub|3>>
-  boundary Toda and turns them into higher equations of motion for
-  correlation functions. Under additional assumptions, these identities
-  become BPZ-type differential equations, including equations not previously
-  available in the physics literature.|This is a concrete step toward exact
-  solvability and higher-spin bootstrap, but the conditional wording is
-  essential: the BPZ conclusions rely on extra assumptions, and the paper
-  does not yet derive the complete boundary structure constants. The pair of
-  papers shows how probabilistic definitions can support genuinely new
-  algebraic information rather than only justify existing formulae.>
+  equations|<cite|CercleHuguenin2025BPZ>|The second paper computes singular
+  vectors in <math|<with|math-font|Euler|s*l><rsub|3>> boundary Toda and
+  derives higher equations of motion for correlations. Under additional
+  assumptions, these become BPZ-type differential equations.|The identities
+  provide tools for exact correlation calculations. The additional
+  assumptions are part of the BPZ statements, and complete boundary structure
+  constants are not obtained here.>
 
   <subsection|Liouville quantum gravity as random metric geometry>
 
   <paperreview|Existence and uniqueness of the subcritical LQG
-  metric|<cite|GwynneMiller2021>|Gwynne and Miller construct, for every
-  <math|\<gamma\>\<in\><around|(|0,2|)>>, the unique LQG metric satisfying
-  locality, Weyl scaling, and coordinate-change axioms. They identify it as
-  the unique scaling limit of Liouville first-passage percolation and recover
-  the previously constructed <math|<sqrt|8/3>>-LQG metric as a special
-  case.|This turns the formal tensor <math|e<rsup|\<gamma\>*h>*<around|(|d*x<rsup|2>+d*y<rsup|2>|)>>
-  into an actual random distance function, complementing the older GMC area
-  measure. The conjectural identification with graph-distance limits of
-  general weighted planar maps is not part of the theorem, and quantitative
-  metric exponents remain unknown for most <math|\<gamma\>>.>
+  metric|<cite|GwynneMiller2021>|Gwynne and Miller establish the LQG metric
+  for every <math|0\<less\>\<gamma\>\<less\>2>, characterised up to
+  deterministic multiplicative normalisation by locality, Weyl scaling, and
+  coordinate covariance. It arises as the scaling limit of Liouville
+  first-passage percolation and agrees with the earlier <math|<sqrt|8/3>>
+  construction.|The metric adds random distance to the GMC area measure.
+  Identification with graph-distance limits of general weighted planar maps
+  is a separate universality problem.>
 
   <paperreview|Critical and supercritical LQG
-  metrics|<cite|DingGwynne2024>|Ding and Gwynne prove uniqueness of LQG
-  metrics for matter central charge <math|<math-bf|c><rsub|<math-up|M>>\<in\><around|[|1,25|)>>,
-  covering the critical case and a supercritical regime. The metrics arise
-  from Liouville first-passage percolation and are uniquely characterised by
-  axioms, extending the subcritical metric theory to the full range
-  <math|<math-bf|c><rsub|<math-up|M>>\<less\>25>.|The supercritical geometry
-  is qualitatively different and should not be described as an ordinary
-  <math|\<gamma\>\<in\><around|(|0,2|)>> metric: the usual real coupling is
-  replaced by the central-charge parametrisation and singular points appear.
-  The result establishes existence and uniqueness, not a complete description
-  of topology, geodesics, dimensions, or planar-map limits in that regime.>
+  metrics|<cite|DingGwynne2024>|Ding and Gwynne prove uniqueness of critical
+  and supercritical LQG metrics for matter central charge
+  <math|<math-up|c><rsub|M>\<in\>[1,25)>, completing the metric
+  characterisation across <math|<math-up|c><rsub|M>\<less\>25>. The metrics
+  are obtained from Liouville first-passage percolation.|In the supercritical
+  regime, singular points can lie at infinite distance from other points. The
+  central-charge formulation is therefore not an ordinary extension of the
+  subcritical real-coupling picture.>
 
-  <paperreview|Liouville CFT and the quantum zipper|<cite|Ang2023>|Ang gives
-  explicit LCFT descriptions of LQG surfaces decorated by SLE at stopping
-  times of the welding dynamics and proves boundary BPZ equations for
-  Liouville correlation functions. The work links conformal welding, SLE
-  martingales, and CFT identities within one probabilistic construction.|The
-  paper is a bridge between operator-style Liouville information and
-  random-curve geometry, not merely another welding theorem. Its statements
-  concern specified LQG/SLE surface types and stopping rules; extension to a
-  complete boundary LCFT and closure under all relevant welding operations
-  requires additional work.>
+  <paperreview|Liouville CFT and the quantum zipper|<cite|Ang2023>|Ang
+  identifies Liouville CFT descriptions of SLE-decorated LQG surfaces at
+  stopping times of the welding dynamics and proves boundary BPZ equations
+  for their correlation functions.|The construction links welding, SLE
+  martingales, and CFT identities. The specified surface types and stopping
+  rules are part of the statements.>
 
   <paperreview|Critical LQG decorated by <math|<math-up|CLE><rsub|4>>|<cite|AngGwynne2023>|Ang
   and Gwynne show that the regions cut out by an independent
-  <math|<math-up|CLE><rsub|4>> on a critical <math|\<gamma\>=2> LQG disk are
-  conditionally independent critical LQG disks given their quantum boundary
-  lengths. Those lengths are described by the jumps of a <math|3/2>-stable
-  process.|The theorem extends the mating and decomposition picture to the
-  critical endpoint using limits from subcritical LQG. It provides input for
-  supercritical couplings, but it is a statement about a particular
-  curve-decorated disk; it does not by itself classify critical LQG metrics
-  or prove scaling limits for all critical planar-map models.>
+  <math|<math-up|CLE><rsub|4>> on a critical LQG disk are conditionally
+  independent critical disks given their quantum boundary lengths. These
+  lengths are described by jumps of a <math|3/2>-stable process.|This extends
+  the disk-decomposition picture to the critical endpoint. It concerns a
+  curve-decorated surface, rather than a general metric or planar-map
+  scaling-limit theorem.>
 
   <paperreview|Radial conformal welding in LQG|<cite|AngYu2024>|Ang and Yu
   weld the two sides of a canonical three-pointed LQG surface and identify
-  the interface as a radial SLE curve described by imaginary geometry. This
-  adds a radial topology to the set of LQG welding configurations whose
-  interface law is rigorously known.|The result enlarges the dictionary
-  between quantum surfaces and SLE, with consequences for random planar maps
-  and Liouville solvability. It remains geometry-specific: changing marked
-  points, force points, boundary weights, or topology can require a new
-  welding theorem rather than a direct parameter substitution.>
+  the interface as a radial SLE curve using imaginary geometry.|The theorem
+  adds a radial configuration to the rigorous correspondence between welding
+  and SLE. Other markings or topologies can require different welding
+  statements.>
 
   <paperreview|Simultaneous conformal covariance of the LQG
-  metric|<cite|Devlin2026>|Devlin proves that the coordinate-change formula
-  for the LQG distance holds almost surely for all conformal maps
-  simultaneously, matching the corresponding all-maps statement for LQG area.
-  The result makes precise the description of a quantum surface as an
-  equivalence class carrying both area and distance.|The theorem closes a
-  subtle quantifier gap: validity for each deterministic conformal map does
-  not automatically give one event on which every map works. It strengthens
-  the intrinsic geometric formulation of LQG but does not change the open
-  problems on metric dimensions, universality from discrete maps, or fine
-  geodesic structure.>
+  metric|<cite|Devlin2026>|Devlin proves the coordinate-change formula for
+  LQG distance almost surely for all conformal maps simultaneously, matching
+  the corresponding formulation for quantum area.|The distinction is in the
+  quantifiers: a separate probability-one event for each fixed map does not
+  give a single event valid for every map. The theorem makes distance
+  intrinsic to the quantum surface in this stronger sense.>
 
-  The preceding sections concern positive constructions: fields, amplitudes,
-  metrics, and decorated surfaces are built and identified. A balanced map of
-  probabilistic QFT must also record obstruction theorems, which determine
-  when a proposed interacting continuum limit becomes Gaussian.
+  Continuum-limit theorems can also rule out a proposed interaction. The
+  following result provides a contrast to the constructions above.
 
   <subsection|A continuum-limit constraint at the upper critical dimension>
 
   <paperreview|Marginal triviality of four-dimensional Ising and
   <math|\<phi\><rsup|4>>|<cite|AizenmanDuminilCopin2021>|Aizenman and
-  Duminil-Copin prove that scaling limits of spin fluctuations for critical
-  or near-critical nearest-neighbour four-dimensional Ising-type models are
-  Gaussian, with an analogous result for lattice-regularised
-  <math|\<lambda\>*\<phi\><rsup|4>> fields as volume diverges and lattice
-  spacing vanishes. Random-current representations and a logarithmically
-  improved tree-diagram bound quantify the failure of connected four-point
-  functions to survive the limit.|This is a probabilistic QFT result of a
-  different kind: it proves a non-construction statement for the simplest
-  positive scalar interaction at its upper critical dimension. Its hypotheses
-  are ferromagnetic and model-specific, so it does not establish triviality
-  for every four-dimensional QFT; it does sharply constrain what a stochastic
-  or constructive continuum <math|\<phi\><rsup|4><rsub|4>> programme can
-  produce.>
+  Duminil-Copin prove Gaussian scaling limits for critical or near-critical
+  nearest-neighbour four-dimensional Ising models and for the lattice
+  <math|\<phi\><rsup|4>> models covered by their theorem. Random-current
+  methods control the connected four-point function through an improved
+  tree-diagram bound.|This constrains interacting continuum limits at the
+  upper critical dimension. Its ferromagnetic, model-specific hypotheses do
+  not imply triviality of all four-dimensional quantum field theories.>
 
   <section|What this map shows>
 
-  Probabilistic QFT now connects several kinds of theorem that should not be
-  conflated. Path-integral constructions establish fields and correlations;
-  bootstrap and Segal axioms identify algebraic and gluing structures; LQG
-  turns a log-correlated field into area, length, metric, and welding
-  geometry; and lattice-limit results can either identify a continuum theory
-  or prove that a proposed interaction disappears. The productive questions
-  lie in the interfaces between these layers, not in treating any one
-  construction as a complete definition of QFT.
+  The results answer different questions: how to define a field, compute its
+  correlations, compose its amplitudes, construct its geometry, or identify a
+  microscopic scaling limit. Their connections are a major part of the
+  subject. Keeping each theorem's output and assumptions explicit makes those
+  connections easier to assess.
 
   For reconstruction and locality, see <notes-link|QFT and Euclidean
   QFT|qft-euclidean-qft.tm>. For equation-based constructions, continue with

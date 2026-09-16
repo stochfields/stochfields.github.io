@@ -28,8 +28,9 @@
   <sf-contents|<hlink|What does it mean to construct a QFT?|#reading-1>;
   <hlink|A historical route|#reading-2>; <hlink|What the classical
   constructive programme achieved|#reading-3>; <hlink|A catalogue of
-  instructive models|#reading-4>; <hlink|Landmark papers|#reading-5>;
-  <hlink|What remains open|#reading-6>; <hlink|Bibliography|#reading-7>>
+  instructive models|#reading-4>; <hlink|Constructed and solved
+  models|#reading-5>; <hlink|Landmark papers|#reading-6>; <hlink|What remains
+  open|#reading-7>; <hlink|Bibliography|#reading-8>>
 
   <section*|What does it mean to construct a QFT?>
 
@@ -301,9 +302,151 @@
   in the regimes covered by the theorem, sharply marking the four-dimensional
   boundary.>>
 
-  <section|A short annotated list of landmark papers>
+  <section|Constructed, solvable, and exactly computable models>
 
   <label|reading-5>
+
+  The word "solved" is used in several inequivalent ways. A constructive
+  theorem may prove that a model exists and satisfies the field-theoretic
+  axioms without giving closed formulas for its correlation functions. An
+  exact solution may determine a partition function, spectrum, or scattering
+  matrix while leaving the construction of local observables incomplete.
+  Integrability supplies infinitely many conservation laws and often a
+  factorised <math|S>-matrix, but it is not by itself a proof of all the
+  Wightman or Haag--Kastler axioms.
+
+  <sf-message-grid|<sf-message-card|<sf-message-number|CONSTRUCTED><new-line>The
+  cutoffs are removed and the limiting fields, correlations, or local
+  algebras are shown to satisfy stated axioms.><sf-message-card|<sf-message-number|EXACT><new-line>Some
+  decisive data--for example the free energy, selected correlations,
+  spectrum, or <math|S>-matrix--are available in closed or explicitly
+  computable form.><sf-message-card|<sf-message-number|INTEGRABLE><new-line>Conservation
+  laws reduce multiparticle scattering to two-particle data. Locality and the
+  existence of enough local observables still require
+  proof.><sf-message-card|<sf-message-number|PARTIAL><new-line>A result may
+  control only finite volume, a range of couplings, selected observables, the
+  ultraviolet limit, or a fixed nonzero lattice spacing.>>
+
+  <sf-callout|A model can be rigorously constructed without being exactly
+  solvable, and an exact formula for important observables need not amount to
+  a complete construction of the quantum field theory. The most informative
+  examples state both the object that is controlled and the regime in which
+  the statement holds.>
+
+  <subsection|Polynomial scalar fields and the Ising benchmark>
+
+  The <math|P<around|(|\<phi\>|)><rsub|2>> family is constructed in the
+  strongest traditional sense: cutoff-free fields can be reconstructed, and
+  weak-coupling results identify a mass gap, isolated particles, and
+  scattering <cite|GlimmJaffe1968Phi42|GlimmJaffeSpencer1974>. This does not
+  make a generic polynomial theory exactly solvable. Its full correlation
+  functions and particle content are not known by a single closed formula.
+  Similarly, <math|\<phi\><rsup|4><rsub|3>> is a rigorously existing,
+  renormalised theory with a mass gap and Borel-summable perturbation series
+  in the classical regime of control, but it is not an exactly solved model
+  <cite|FeldmanOsterwalder1976|MagnenSeneor1977>.
+
+  The planar Ising model illustrates another meaning of solution. Onsager
+  computed the zero-field lattice free energy and located the phase
+  transition exactly <cite|Onsager1944Ising>. Much later, Chelkak, Hongler,
+  and Izyurov proved conformally covariant continuum limits for magnetisation
+  and multipoint spin correlations in simply connected critical domains
+  <cite|ChelkakHonglerIzyurov2015>. These are exceptionally explicit and
+  rigorous results for distinguished observables; they should not be read as
+  closed formulas for every off-critical, dynamical, or local-field question.
+
+  <subsection|Sine--Gordon, Thirring, and bosonisation>
+
+  The Sine--Gordon/Thirring pair is the clearest meeting point of exact and
+  constructive methods. Coleman related the Sine--Gordon field to the
+  charge-zero sector of the massive Thirring model and identified the soliton
+  with its fundamental fermion; Mandelstam constructed soliton operators that
+  obey the Thirring anticommutation relations and field equations
+  <cite|Coleman1975SineGordonThirring|Mandelstam1975Soliton>. These papers
+  supply the exact bosonisation dictionary and the special free-fermion
+  point, but their statements must be separated from a global existence
+  theorem for every coupling and volume.
+
+  Rigorous constructions fill in parts of that dictionary. Frohlich proved a
+  massive two-dimensional Sine--Gordon theory satisfying the Wightman axioms
+  in a specified small-coupling regime <cite|Frohlich1975SineGordon>. Dimock
+  and Hurd constructed the massless and massive Euclidean model in finite
+  volume for <math|0\<less\>\<beta\>\<less\>8*\<pi\>>, with analyticity in
+  the activity; their massive estimates are uniform in volume and include
+  long-distance decay <cite|DimockHurd1993SineGordon>. Benfatto, Falco, and
+  Mastropietro later constructed the massive Thirring model and proved
+  Coleman's equivalence for the massless Sine--Gordon/massive Thirring
+  correspondence in their stated regimes <cite|BenfattoFalcoMastropietro2007|BenfattoFalcoMastropietro2009>.
+  Thus "the Sine--Gordon model is solved" is best expanded into several
+  theorems with different fields, observables, and coupling ranges.
+
+  <subsection|The Schwinger and Thirring--Schwinger models>
+
+  Massless quantum electrodynamics in two dimensions is an exactly soluble
+  gauge theory. Schwinger's solution exhibits gauge-invariant mass generation
+  <cite|Schwinger1962GaugeMassII>. Lowenstein and Swieca gave operator
+  solutions in several gauges and analysed the gauge-invariant observable
+  algebra, showing in particular why physical electron excitations are absent
+  <cite|LowensteinSwieca1971>. This is much more than a partition-function
+  calculation: the physical content of the solution is identified.
+
+  Adding a fermion mass changes the situation. The massive Schwinger model is
+  not generically exactly soluble in the same elementary sense. Frohlich and
+  Seiler rigorously related its charge-zero sector to a massive Sine--Gordon
+  theory and, for sufficiently large electric charge, proved convergence of
+  the expansion in the fermion mass, one-particle bound states, and a
+  nontrivial scattering matrix <cite|FrohlichSeiler1976ThirringSchwinger>. It
+  is therefore a strong constructive solution in a parameter regime, not a
+  universal closed-form solution.
+
+  <subsection|Gross--Neveu, nonlinear sigma models, and factorised
+  scattering>
+
+  The massive two-dimensional Gross--Neveu model has a rigorous weak-coupling
+  construction and Borel-summable Schwinger functions
+  <cite|FeldmanMagnenRivasseauSeneor1986>. Independently, integrability
+  predicts detailed scattering data. Zamolodchikov and Zamolodchikov solved
+  the factorisation, crossing, and unitarity equations for
+  <math|O<around|(|N|)>> symmetry; their solutions include the exact soliton
+  <math|S>-matrix for Sine--Gordon/massive Thirring and candidate exact
+  scattering matrices for the <math|O<around|(|N|)>> nonlinear sigma and
+  Gross--Neveu models <cite|ZamolodchikovZamolodchikov1979>. The constructive
+  and bootstrap claims are complementary: one controls existence and axioms,
+  the other gives far more explicit on-shell information.
+
+  Operator-algebraic inverse scattering connects the two. For suitable
+  analytic scalar factorising <math|S>-matrices, Lechner constructed local
+  Haag--Kastler nets with the prescribed scattering and asymptotic
+  completeness <cite|Lechner2008>. When bound-state poles occur, as in more
+  realistic integrable examples, Cadamuro and Tanimoto constructed candidate
+  wedge-local fields and proved weak commutation on a domain, while
+  explicitly leaving self-adjointness and strong locality as further problems
+  <cite|CadamuroTanimoto2015>. This is a useful boundary between an exact
+  scattering ansatz and a completed local QFT.
+
+  <subsection|Gauge models: a complete solution in two dimensions, a frontier
+  in four>
+
+  Pure two-dimensional Yang--Mills is the exemplary solved continuum gauge
+  model. Its gauge-invariant content is encoded by holonomies, and the
+  Wilson-loop functional, Hamiltonian theory, and reconstruction properties
+  can be described exactly <cite|AshtekarEtAl1997YM2>. At fixed lattice
+  spacing, strong-coupling expansions also give rigorous confinement bounds
+  in any dimension <cite|Wilson1974Confinement|OsterwalderSeiler1978LatticeGauge>.
+  Neither statement solves four-dimensional continuum Yang--Mills. The
+  construction with an infrared cutoff removes the ultraviolet regulator but
+  deliberately leaves the long-distance problem open
+  <cite|MagnenRivasseauSeneor1993YM4>.
+
+  <sf-wide-closing|The practical reading rule is simple: whenever a model is
+  called solved, ask what is explicit--a measure, an algebra, selected
+  correlators, a spectrum, or an <math|S>-matrix--and which cutoffs, volumes,
+  and coupling restrictions remain. Constructive QFT is precisely the subject
+  that makes those qualifications into theorems.>
+
+  <section|A short annotated list of landmark papers>
+
+  <label|reading-6>
 
   The following selection gives a route through the main ideas and results.
   It is deliberately selective: each entry marks a change in what could be
@@ -394,6 +537,58 @@
     Hamiltonian interpretation and gauge-adapted reconstruction axioms.
   </description>
 
+  <subsection|Exact solutions and model equivalences>
+
+  <\description>
+    <item*|Onsager (1944), <with|font-shape|italic|Crystal statistics. I. A
+    two-dimensional model with an order-disorder transition>
+    <cite|Onsager1944Ising>.> Computes the zero-field planar Ising free
+    energy and transition exactly. It is the indispensable benchmark for what
+    an exact solution can mean at the level of equilibrium statistical
+    mechanics.
+
+    <item*|Schwinger (1962) and Lowenstein--Swieca (1971), the
+    two-dimensional QED solution <cite|Schwinger1962GaugeMassII|LowensteinSwieca1971>.>
+    The first paper demonstrates gauge-invariant mass generation in an
+    exactly soluble model; the second supplies detailed operator solutions
+    and isolates the gauge-invariant physical algebra and spectrum.
+
+    <item*|Coleman (1975) and Mandelstam (1975), the Sine--Gordon/Thirring
+    correspondence <cite|Coleman1975SineGordonThirring|Mandelstam1975Soliton>.>
+    Establish the bosonisation dictionary, identify Sine--Gordon solitons
+    with Thirring fermions, and construct the corresponding soliton
+    operators. These exact identities are the starting point for later
+    rigorous constructions.
+
+    <item*|Frohlich (1975), and Dimock--Hurd (1993), rigorous Sine--Gordon
+    constructions <cite|Frohlich1975SineGordon|DimockHurd1993SineGordon>.>
+    The former establishes Wightman existence in a massive small-coupling
+    regime; the latter gives a renormalisation-group construction up to the
+    <math|\<beta\>=8*\<pi\>> threshold in the paper's normalisation,
+    including analyticity and volume-uniform massive estimates.
+
+    <item*|Frohlich and Seiler (1976), <with|font-shape|italic|The massive
+    Thirring--Schwinger model> <cite|FrohlichSeiler1976ThirringSchwinger>.>
+    Proves the charge-zero equivalence with the corresponding Sine--Gordon
+    description and obtains convergent perturbation theory, bound states, and
+    nontrivial scattering in a specified large-charge regime.
+
+    <item*|Zamolodchikov and Zamolodchikov (1979),
+    <with|font-shape|italic|Factorized <math|S>-matrices in two dimensions>
+    <cite|ZamolodchikovZamolodchikov1979>.> Solves the factorisation
+    equations with <math|O<around|(|N|)>> symmetry and identifies exact
+    scattering data for several integrable models, including
+    Sine--Gordon/massive Thirring. It is also a reminder that exact on-shell
+    data and local construction are distinct achievements.
+
+    <item*|Chelkak, Hongler, and Izyurov (2015),
+    <with|font-shape|italic|Conformal invariance of spin correlations in the
+    planar Ising model> <cite|ChelkakHonglerIzyurov2015>.> Proves the
+    conformally invariant scaling limits of magnetisation and multipoint spin
+    correlations in arbitrary simply connected domains, turning exact lattice
+    structure into rigorous continuum observables.
+  </description>
+
   <subsection|Alternative constructions and modern directions>
 
   <\description>
@@ -426,7 +621,7 @@
 
   <section|What remains open>
 
-  <label|reading-6>
+  <label|reading-7>
 
   The largest gap is four-dimensional gauge theory. A construction of pure
   Yang--Mills satisfying axioms at least as strong as the standard
@@ -451,9 +646,9 @@
 
   <section*|Bibliography>
 
-  <label|reading-7>
+  <label|reading-8>
 
-  <bibliography|bib|tm-publist|stochfields-review.bib|<\bib-list|28>
+  <bibliography|bib|tm-publist|stochfields-review.bib|<\bib-list|39>
     <bibitem*|1><bib-year-section|2024><label|bib-duchConstructionGrossNeveuModel2024>P.<nbsp>Duch.
     <newblock>Construction of Gross-Neveu model using Polchinski flow
     equation. <newblock>mar 2024.<newblock>
@@ -483,147 +678,211 @@
     Mathematical Journal>, 169(17):3339\U3415, 2020.<newblock>
     <newblock><hlink|10.1215/00127094-2020-0029|https://doi.org/10.1215/00127094-2020-0029>
 
-    <bibitem*|6><bib-year-section|2014><label|bib-Hairer2014>M.<nbsp>Hairer.
+    <bibitem*|6><bib-year-section|2015><label|bib-ChelkakHonglerIzyurov2015>D.<nbsp>Chelkak,
+    C.<nbsp>Hongler<localize|, and >K.<nbsp>Izyurov. <newblock>Conformal
+    invariance of spin correlations in the planar Ising model.
+    <newblock><with|font-shape|italic|Annals of Mathematics>,
+    181(3):1087\U1138, 2015.<newblock> <newblock><hlink|10.4007/annals.2015.181.3.5|https://doi.org/10.4007/annals.2015.181.3.5>
+
+    <bibitem*|7><label|bib-CadamuroTanimoto2015>D.<nbsp>Cadamuro<localize|
+    and >Y.<nbsp>Tanimoto. <newblock>Wedge-local fields in integrable models
+    with bound states. <newblock><with|font-shape|italic|Communications in
+    Mathematical Physics>, 340(2):661\U697, 2015.<newblock>
+    <newblock><hlink|10.1007/s00220-015-2448-z|https://doi.org/10.1007/s00220-015-2448-z>
+
+    <bibitem*|8><bib-year-section|2014><label|bib-Hairer2014>M.<nbsp>Hairer.
     <newblock>A theory of regularity structures.
     <newblock><with|font-shape|italic|Inventiones Mathematicae>,
     198:269\U504, 2014.<newblock> <newblock><hlink|10.1007/s00222-014-0505-4|https://doi.org/10.1007/s00222-014-0505-4>
 
-    <bibitem*|7><bib-year-section|2012><label|bib-summers_perspective_2012>S.<nbsp>J.<nbsp>Summers.
+    <bibitem*|9><bib-year-section|2012><label|bib-summers_perspective_2012>S.<nbsp>J.<nbsp>Summers.
     <newblock>A Perspective on Constructive Quantum Field Theory.
     <newblock><with|font-shape|italic|Fundamentals of physics, Encyclopedia
     of Life Support Systems (EOLSS)>, 2012.<newblock>
     <newblock><slink|http://arxiv.org/abs/1203.3991>
 
-    <bibitem*|8><bib-year-section|2009><label|bib-BenfattoFalcoMastropietro2009>G.<nbsp>Benfatto,
+    <bibitem*|10><bib-year-section|2009><label|bib-BenfattoFalcoMastropietro2009>G.<nbsp>Benfatto,
     P.<nbsp>Falco<localize|, and >V.<nbsp>Mastropietro. <newblock>Massless
     Sine--Gordon and massive Thirring models: proof of Coleman's equivalence.
     <newblock><with|font-shape|italic|Communications in Mathematical
     Physics>, 285(2):713\U762, 2009.<newblock>
     <newblock><hlink|10.1007/s00220-008-0619-x|https://doi.org/10.1007/s00220-008-0619-x>
 
-    <bibitem*|9><bib-year-section|2008><label|bib-Lechner2008>G.<nbsp>Lechner.
+    <bibitem*|11><bib-year-section|2008><label|bib-Lechner2008>G.<nbsp>Lechner.
     <newblock>Construction of quantum field theories with factorizing
     <math|S>-Matrices. <newblock><with|font-shape|italic|Communications in
     Mathematical Physics>, 277(3):821\U860, 2008.<newblock>
     <newblock><hlink|10.1007/s00220-007-0381-5|https://doi.org/10.1007/s00220-007-0381-5>
 
-    <bibitem*|10><bib-year-section|2007><label|bib-BenfattoFalcoMastropietro2007>G.<nbsp>Benfatto,
+    <bibitem*|12><bib-year-section|2007><label|bib-BenfattoFalcoMastropietro2007>G.<nbsp>Benfatto,
     P.<nbsp>Falco<localize|, and >V.<nbsp>Mastropietro. <newblock>Functional
     integral construction of the massive Thirring model: verification of
     axioms and massless limit. <newblock><with|font-shape|italic|Communications
     in Mathematical Physics>, 273(1):67\U118, 2007.<newblock>
     <newblock><hlink|10.1007/s00220-007-0254-y|https://doi.org/10.1007/s00220-007-0254-y>
 
-    <bibitem*|11><bib-year-section|1997><label|bib-AshtekarEtAl1997YM2>A.<nbsp>Ashtekar,
+    <bibitem*|13><bib-year-section|1997><label|bib-AshtekarEtAl1997YM2>A.<nbsp>Ashtekar,
     J.<nbsp>Lewandowski, D.<nbsp>Marolf, J.<nbsp>Mourão<localize|, and
     >T.<nbsp>Thiemann. <newblock><math|S*U<around|(|N|)>> quantum Yang--Mills
     theory in two dimensions: a complete solution.
     <newblock><with|font-shape|italic|Journal of Mathematical Physics>,
     38(11):5453\U5482, 1997.<newblock> <newblock><hlink|10.1063/1.532146|https://doi.org/10.1063/1.532146>
 
-    <bibitem*|12><bib-year-section|1993><label|bib-MagnenRivasseauSeneor1993YM4>J.<nbsp>Magnen,
+    <bibitem*|14><bib-year-section|1993><label|bib-MagnenRivasseauSeneor1993YM4>J.<nbsp>Magnen,
     V.<nbsp>Rivasseau<localize|, and >R.<nbsp>Sénéor. <newblock>Construction
     of <math|Y*M<rsub|4>> with an infrared cutoff.
     <newblock><with|font-shape|italic|Communications in Mathematical
     Physics>, 155(2):325\U383, 1993.<newblock>
     <newblock><hlink|10.1007/BF02097397|https://doi.org/10.1007/BF02097397>
 
-    <bibitem*|13><bib-year-section|1991><label|bib-Rivasseau_book>V.<nbsp>Rivasseau.
+    <bibitem*|15><label|bib-DimockHurd1993SineGordon>J.<nbsp>Dimock<localize|
+    and >T.<nbsp>R.<nbsp>Hurd. <newblock>Construction of the two-dimensional
+    Sine--Gordon model for <math|\<beta\>\<less\>8*\<pi\>>.
+    <newblock><with|font-shape|italic|Communications in Mathematical
+    Physics>, 156(3):547\U580, 1993.<newblock>
+    <newblock><hlink|10.1007/BF02096863|https://doi.org/10.1007/BF02096863>
+
+    <bibitem*|16><bib-year-section|1991><label|bib-Rivasseau_book>V.<nbsp>Rivasseau.
     <newblock><with|font-shape|italic|From perturbative to constructive
     renormalization>. <newblock>Princeton Series in Physics. Princeton
     University Press, 1991.<newblock> <newblock>
 
-    <bibitem*|14><bib-year-section|1987><label|bib-GlimmJaffe1987>J.<nbsp>Glimm<localize|
+    <bibitem*|17><bib-year-section|1987><label|bib-GlimmJaffe1987>J.<nbsp>Glimm<localize|
     and >A.<nbsp>Jaffe. <newblock><with|font-shape|italic|Quantum Physics: A
     Functional Integral Point of View>. <newblock>Springer, 2<localize|
     edition>, 1987.<newblock> <newblock><hlink|10.1007/978-1-4612-4728-9|https://doi.org/10.1007/978-1-4612-4728-9>
 
-    <bibitem*|15><bib-year-section|1986><label|bib-FeldmanMagnenRivasseauSeneor1986>J.<nbsp>S.<nbsp>Feldman,
+    <bibitem*|18><bib-year-section|1986><label|bib-FeldmanMagnenRivasseauSeneor1986>J.<nbsp>S.<nbsp>Feldman,
     J.<nbsp>Magnen, V.<nbsp>Rivasseau<localize|, and >R.<nbsp>Sénéor.
     <newblock>A renormalizable field theory: the massive Gross--Neveu model
     in two dimensions. <newblock><with|font-shape|italic|Communications in
     Mathematical Physics>, 103(1):67\U103, 1986.<newblock>
     <newblock><hlink|10.1007/BF01464282|https://doi.org/10.1007/BF01464282>
 
-    <bibitem*|16><bib-year-section|1982><label|bib-Seiler1982GaugeTheories>E.<nbsp>Seiler.
+    <bibitem*|19><bib-year-section|1982><label|bib-Seiler1982GaugeTheories>E.<nbsp>Seiler.
     <newblock><with|font-shape|italic|Gauge Theories as a Problem of
     Constructive Quantum Field Theory and Statistical Mechanics>,
     <localize|volume> 159<localize| of ><with|font-shape|italic|Lecture Notes
     in Physics>. <newblock>Springer, 1982.<newblock>
     <newblock><hlink|10.1007/3-540-11559-5|https://doi.org/10.1007/3-540-11559-5>
 
-    <bibitem*|17><bib-year-section|1978><label|bib-OsterwalderSeiler1978LatticeGauge>K.<nbsp>Osterwalder<localize|
+    <bibitem*|20><bib-year-section|1979><label|bib-ZamolodchikovZamolodchikov1979>A.<nbsp>B.<nbsp>Zamolodchikov<localize|
+    and >A.<nbsp>B.<nbsp>Zamolodchikov. <newblock>Factorized
+    <math|S>-Matrices in two dimensions as the exact solutions of certain
+    relativistic quantum field theory models.
+    <newblock><with|font-shape|italic|Annals of Physics>, 120(2):253\U291,
+    1979.<newblock> <newblock><hlink|10.1016/0003-4916(79)90391-9|https://doi.org/10.1016/0003-4916(79)90391-9>
+
+    <bibitem*|21><bib-year-section|1978><label|bib-OsterwalderSeiler1978LatticeGauge>K.<nbsp>Osterwalder<localize|
     and >E.<nbsp>Seiler. <newblock>Gauge field theories on a lattice.
     <newblock><with|font-shape|italic|Annals of Physics>, 110(2):440\U471,
     1978.<newblock> <newblock><hlink|10.1016/0003-4916(78)90039-8|https://doi.org/10.1016/0003-4916(78)90039-8>
 
-    <bibitem*|18><bib-year-section|1977><label|bib-MagnenSeneor1977>J.<nbsp>Magnen<localize|
+    <bibitem*|22><bib-year-section|1977><label|bib-MagnenSeneor1977>J.<nbsp>Magnen<localize|
     and >R.<nbsp>Sénéor. <newblock>Phase space cell expansion and Borel
     summability for the Euclidean <math|\<phi\><rsup|4><rsub|3>> theory.
     <newblock><with|font-shape|italic|Communications in Mathematical
     Physics>, 56(3):237\U276, 1977.<newblock>
     <newblock><hlink|10.1007/BF01614211|https://doi.org/10.1007/BF01614211>
 
-    <bibitem*|19><bib-year-section|1976><label|bib-FeldmanOsterwalder1976>J.<nbsp>S.<nbsp>Feldman<localize|
+    <bibitem*|23><bib-year-section|1976><label|bib-FrohlichSeiler1976ThirringSchwinger>J.<nbsp>Fröhlich<localize|
+    and >E.<nbsp>Seiler. <newblock>The massive Thirring--Schwinger model
+    (QED2): convergence of perturbation theory and particle structure.
+    <newblock><with|font-shape|italic|Helvetica Physica Acta>,
+    49(6):889\U924, 1976.<newblock> <newblock><slink|https://www.e-periodica.ch/cntmng?pid=hpa-001%3A1976%3A49%3A%3A1011>
+
+    <bibitem*|24><label|bib-FeldmanOsterwalder1976>J.<nbsp>S.<nbsp>Feldman<localize|
     and >K.<nbsp>Osterwalder. <newblock>The Wightman axioms and the mass gap
     for weakly coupled <math|<around|(|\<phi\><rsup|4>|)><rsub|3>> quantum
     field theories. <newblock><with|font-shape|italic|Annals of Physics>,
     97(1):80\U135, 1976.<newblock> <newblock><hlink|10.1016/0003-4916(76)90223-2|https://doi.org/10.1016/0003-4916(76)90223-2>
 
-    <bibitem*|20><bib-year-section|1975><label|bib-OsterwalderSchrader1975>K.<nbsp>Osterwalder<localize|
+    <bibitem*|25><bib-year-section|1975><label|bib-OsterwalderSchrader1975>K.<nbsp>Osterwalder<localize|
     and >R.<nbsp>Schrader. <newblock>Axioms for Euclidean Green's functions
     II. <newblock><with|font-shape|italic|Communications in Mathematical
     Physics>, 42(3):281\U305, 1975.<newblock>
     <newblock><hlink|10.1007/BF01608978|https://doi.org/10.1007/BF01608978>
 
-    <bibitem*|21><label|bib-guerraEuclideanQuantumField1975>F.<nbsp>Guerra,
+    <bibitem*|26><label|bib-Mandelstam1975Soliton>S.<nbsp>Mandelstam.
+    <newblock>Soliton operators for the quantized Sine--Gordon equation.
+    <newblock><with|font-shape|italic|Physical Review D>, 11(10):3026\U3030,
+    1975.<newblock> <newblock><hlink|10.1103/PhysRevD.11.3026|https://doi.org/10.1103/PhysRevD.11.3026>
+
+    <bibitem*|27><label|bib-guerraEuclideanQuantumField1975>F.<nbsp>Guerra,
     L.<nbsp>Rosen<localize|, and >B.<nbsp>Simon. <newblock>The
     <math|P<around|(|\<varphi\>|)><rsub|2>> Euclidean Quantum Field Theory as
     Classical Statistical Mechanics. <newblock><with|font-shape|italic|Annals
     of Mathematics>, 101(1):111\U189, 1975.<newblock>
     <newblock><hlink|10.2307/1970988|https://doi.org/10.2307/1970988>
 
-    <bibitem*|22><bib-year-section|1974><label|bib-Wilson1974Confinement>K.<nbsp>G.<nbsp>Wilson.
+    <bibitem*|28><label|bib-Frohlich1975SineGordon>J.<nbsp>Fröhlich.
+    <newblock>Quantized Sine--Gordon equation with a nonvanishing mass term
+    in two space-time dimensions. <newblock><with|font-shape|italic|Physical
+    Review Letters>, 34(13):833\U836, 1975.<newblock>
+    <newblock><hlink|10.1103/PhysRevLett.34.833|https://doi.org/10.1103/PhysRevLett.34.833>
+
+    <bibitem*|29><label|bib-Coleman1975SineGordonThirring>S.<nbsp>Coleman.
+    <newblock>Quantum Sine--Gordon equation as the massive Thirring model.
+    <newblock><with|font-shape|italic|Physical Review D>, 11(8):2088\U2097,
+    1975.<newblock> <newblock><hlink|10.1103/PhysRevD.11.2088|https://doi.org/10.1103/PhysRevD.11.2088>
+
+    <bibitem*|30><bib-year-section|1974><label|bib-Wilson1974Confinement>K.<nbsp>G.<nbsp>Wilson.
     <newblock>Confinement of quarks. <newblock><with|font-shape|italic|Physical
     Review D>, 10(8):2445\U2459, 1974.<newblock>
     <newblock><hlink|10.1103/PhysRevD.10.2445|https://doi.org/10.1103/PhysRevD.10.2445>
 
-    <bibitem*|23><label|bib-Simon1974>B.<nbsp>Simon.
+    <bibitem*|31><label|bib-Simon1974>B.<nbsp>Simon.
     <newblock><with|font-shape|italic|The
     <math|P<around|(|\<phi\>|)><rsub|2>> Euclidean (Quantum) Field Theory>.
     <newblock>Princeton University Press, 1974.<newblock>
     <newblock><slink|https://www.jstor.org/stable/j.ctt13x16st>
 
-    <bibitem*|24><label|bib-GlimmJaffeSpencer1974>J.<nbsp>Glimm,
+    <bibitem*|32><label|bib-GlimmJaffeSpencer1974>J.<nbsp>Glimm,
     A.<nbsp>Jaffe<localize|, and >T.<nbsp>Spencer. <newblock>The Wightman
     axioms and particle structure in the <math|P<around|(|\<phi\>|)><rsub|2>>
     quantum field model. <newblock><with|font-shape|italic|Annals of
     Mathematics>, 100(3):585\U632, 1974.<newblock>
     <newblock><hlink|10.2307/1970959|https://doi.org/10.2307/1970959>
 
-    <bibitem*|25><bib-year-section|1973><label|bib-OsterwalderSchrader1973>K.<nbsp>Osterwalder<localize|
+    <bibitem*|33><bib-year-section|1973><label|bib-OsterwalderSchrader1973>K.<nbsp>Osterwalder<localize|
     and >R.<nbsp>Schrader. <newblock>Axioms for Euclidean Green's functions.
     <newblock><with|font-shape|italic|Communications in Mathematical
     Physics>, 31:83\U112, 1973.<newblock>
     <newblock><hlink|10.1007/BF01645738|https://doi.org/10.1007/BF01645738>
 
-    <bibitem*|26><label|bib-NelsonConstruction1973>E.<nbsp>Nelson.
+    <bibitem*|34><label|bib-NelsonConstruction1973>E.<nbsp>Nelson.
     <newblock>Construction of quantum fields from Markoff fields.
     <newblock><with|font-shape|italic|Journal of Functional Analysis>,
     12(1):97\U112, 1973.<newblock> <newblock><hlink|10.1016/0022-1236(73)90091-8|https://doi.org/10.1016/0022-1236(73)90091-8>
 
-    <bibitem*|27><bib-year-section|1969><label|bib-symanzik>K.<nbsp>Symanzik.
+    <bibitem*|35><bib-year-section|1971><label|bib-LowensteinSwieca1971>J.<nbsp>H.<nbsp>Lowenstein<localize|
+    and >J.<nbsp>A.<nbsp>Swieca. <newblock>Quantum electrodynamics in two
+    dimensions. <newblock><with|font-shape|italic|Annals of Physics>,
+    68(1):172\U195, 1971.<newblock> <newblock><hlink|10.1016/0003-4916(71)90246-6|https://doi.org/10.1016/0003-4916(71)90246-6>
+
+    <bibitem*|36><bib-year-section|1969><label|bib-symanzik>K.<nbsp>Symanzik.
     <newblock>Euclidean quantum field theory. <newblock><localize|In
     >R.<nbsp>Jost<localize|, editor>, <with|font-shape|italic|Local quantum
     field theory (Varenna lectures)>, <localize|pages >152\U226. Academic
     Press, New York, 1969. <newblock><hlink||Https://doi.org/10.1007/978-94-009-0491-0>10.1007/978-94-009-0491-0.<newblock>
     <newblock>
 
-    <bibitem*|28><bib-year-section|1968><label|bib-GlimmJaffe1968Phi42>J.<nbsp>Glimm<localize|
+    <bibitem*|37><bib-year-section|1968><label|bib-GlimmJaffe1968Phi42>J.<nbsp>Glimm<localize|
     and >A.<nbsp>Jaffe. <newblock>A <math|\<lambda\>*\<phi\><rsup|4>> quantum
     field theory without cutoffs. I. <newblock><with|font-shape|italic|Physical
     Review>, 176(5):1945\U1951, 1968.<newblock>
     <newblock><hlink|10.1103/PhysRev.176.1945|https://doi.org/10.1103/PhysRev.176.1945>
+
+    <bibitem*|38><bib-year-section|1962><label|bib-Schwinger1962GaugeMassII>J.<nbsp>Schwinger.
+    <newblock>Gauge invariance and mass. II.
+    <newblock><with|font-shape|italic|Physical Review>, 128(5):2425\U2429,
+    1962.<newblock> <newblock><hlink|10.1103/PhysRev.128.2425|https://doi.org/10.1103/PhysRev.128.2425>
+
+    <bibitem*|39><bib-year-section|1944><label|bib-Onsager1944Ising>L.<nbsp>Onsager.
+    <newblock>Crystal statistics. I. a two-dimensional model with an
+    order-disorder transition. <newblock><with|font-shape|italic|Physical
+    Review>, 65(3\U4):117\U149, 1944.<newblock>
+    <newblock><hlink|10.1103/PhysRev.65.117|https://doi.org/10.1103/PhysRev.65.117>
   </bib-list>>
 </body>
 
@@ -642,28 +901,39 @@
     <associate|bib-BahnsFredenhagenRejzner2021|<tuple|3|?>>
     <associate|bib-AizenmanDuminilCopin2021|<tuple|4|?>>
     <associate|bib-BarashkovGubinelli2020|<tuple|5|?>>
-    <associate|bib-Hairer2014|<tuple|6|?>>
-    <associate|bib-summers_perspective_2012|<tuple|7|?>>
-    <associate|bib-BenfattoFalcoMastropietro2009|<tuple|8|?>>
-    <associate|bib-Lechner2008|<tuple|9|?>>
-    <associate|bib-BenfattoFalcoMastropietro2007|<tuple|10|?>>
-    <associate|bib-AshtekarEtAl1997YM2|<tuple|11|?>>
-    <associate|bib-MagnenRivasseauSeneor1993YM4|<tuple|12|?>>
-    <associate|bib-Rivasseau_book|<tuple|13|?>>
-    <associate|bib-GlimmJaffe1987|<tuple|14|?>>
-    <associate|bib-FeldmanMagnenRivasseauSeneor1986|<tuple|15|?>>
-    <associate|bib-Seiler1982GaugeTheories|<tuple|16|?>>
-    <associate|bib-OsterwalderSeiler1978LatticeGauge|<tuple|17|?>>
-    <associate|bib-MagnenSeneor1977|<tuple|18|?>>
-    <associate|bib-FeldmanOsterwalder1976|<tuple|19|?>>
-    <associate|bib-OsterwalderSchrader1975|<tuple|20|?>>
-    <associate|bib-guerraEuclideanQuantumField1975|<tuple|21|?>>
-    <associate|bib-Wilson1974Confinement|<tuple|22|?>>
-    <associate|bib-Simon1974|<tuple|23|?>>
-    <associate|bib-GlimmJaffeSpencer1974|<tuple|24|?>>
-    <associate|bib-OsterwalderSchrader1973|<tuple|25|?>>
-    <associate|bib-NelsonConstruction1973|<tuple|26|?>>
-    <associate|bib-symanzik|<tuple|27|?>>
-    <associate|bib-GlimmJaffe1968Phi42|<tuple|28|?>>
+    <associate|bib-ChelkakHonglerIzyurov2015|<tuple|6|?>>
+    <associate|bib-CadamuroTanimoto2015|<tuple|7|?>>
+    <associate|bib-Hairer2014|<tuple|8|?>>
+    <associate|bib-summers_perspective_2012|<tuple|9|?>>
+    <associate|bib-BenfattoFalcoMastropietro2009|<tuple|10|?>>
+    <associate|bib-Lechner2008|<tuple|11|?>>
+    <associate|bib-BenfattoFalcoMastropietro2007|<tuple|12|?>>
+    <associate|bib-AshtekarEtAl1997YM2|<tuple|13|?>>
+    <associate|bib-MagnenRivasseauSeneor1993YM4|<tuple|14|?>>
+    <associate|bib-DimockHurd1993SineGordon|<tuple|15|?>>
+    <associate|bib-Rivasseau_book|<tuple|16|?>>
+    <associate|bib-GlimmJaffe1987|<tuple|17|?>>
+    <associate|bib-FeldmanMagnenRivasseauSeneor1986|<tuple|18|?>>
+    <associate|bib-Seiler1982GaugeTheories|<tuple|19|?>>
+    <associate|bib-ZamolodchikovZamolodchikov1979|<tuple|20|?>>
+    <associate|bib-OsterwalderSeiler1978LatticeGauge|<tuple|21|?>>
+    <associate|bib-MagnenSeneor1977|<tuple|22|?>>
+    <associate|bib-FrohlichSeiler1976ThirringSchwinger|<tuple|23|?>>
+    <associate|bib-FeldmanOsterwalder1976|<tuple|24|?>>
+    <associate|bib-OsterwalderSchrader1975|<tuple|25|?>>
+    <associate|bib-Mandelstam1975Soliton|<tuple|26|?>>
+    <associate|bib-guerraEuclideanQuantumField1975|<tuple|27|?>>
+    <associate|bib-Frohlich1975SineGordon|<tuple|28|?>>
+    <associate|bib-Coleman1975SineGordonThirring|<tuple|29|?>>
+    <associate|bib-Wilson1974Confinement|<tuple|30|?>>
+    <associate|bib-Simon1974|<tuple|31|?>>
+    <associate|bib-GlimmJaffeSpencer1974|<tuple|32|?>>
+    <associate|bib-OsterwalderSchrader1973|<tuple|33|?>>
+    <associate|bib-NelsonConstruction1973|<tuple|34|?>>
+    <associate|bib-LowensteinSwieca1971|<tuple|35|?>>
+    <associate|bib-symanzik|<tuple|36|?>>
+    <associate|bib-GlimmJaffe1968Phi42|<tuple|37|?>>
+    <associate|bib-Schwinger1962GaugeMassII|<tuple|38|?>>
+    <associate|bib-Onsager1944Ising|<tuple|39|?>>
   </collection>
 </references>

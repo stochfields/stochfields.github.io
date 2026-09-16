@@ -308,72 +308,73 @@
     for surfaces with boundary in Liouville CFT. part 1: Segal axioms.
     <newblock>2024.<newblock> <newblock><hlink|10.48550/arXiv.2408.13133|https://doi.org/10.48550/arXiv.2408.13133>
 
-    <bibitem*|5><label|bib-DingGwynne2024>J.<nbsp>Ding<localize| and
+    <bibitem*|5><label|bib-GuillarmouKupiainenRhodesVargas2020>C.<nbsp>Guillarmou,
+    A.<nbsp>Kupiainen, R.<nbsp>Rhodes<localize|, and >V.<nbsp>Vargas.
+    <newblock>Conformal bootstrap in Liouville theory.
+    <newblock><with|font-shape|italic|Acta Mathematica>, 233(1):33\U194,
+    2024.<newblock> <newblock><hlink|10.4310/ACTA.2024.v233.n1.a2|https://doi.org/10.4310/ACTA.2024.v233.n1.a2>
+
+    <bibitem*|6><label|bib-DingGwynne2024>J.<nbsp>Ding<localize| and
     >E.<nbsp>Gwynne. <newblock>Uniqueness of the critical and supercritical
     Liouville quantum gravity metrics. <newblock><with|font-shape|italic|Probability
     and Mathematical Physics>, 5(1):1\U54, 2024.<newblock>
     <newblock><hlink|10.2140/pmp.2024.5.1|https://doi.org/10.2140/pmp.2024.5.1>
 
-    <bibitem*|6><label|bib-CercleHuguenin2024Ward>B.<nbsp>Cerclé<localize|
+    <bibitem*|7><label|bib-CercleHuguenin2024Ward>B.<nbsp>Cerclé<localize|
     and >N.<nbsp>Huguenin. <newblock>Higher-spin symmetry in the
     <math|<with|math-font|Euler|s*l><rsub|3>> boundary Toda conformal field
     theory I: Ward identities. <newblock>2024. <newblock>Revised
     2025.<newblock> <newblock><hlink|10.48550/arXiv.2412.13874|https://doi.org/10.48550/arXiv.2412.13874>
 
-    <bibitem*|7><label|bib-CercleHuguenin2024>B.<nbsp>Cerclé<localize| and
+    <bibitem*|8><label|bib-CercleHuguenin2024>B.<nbsp>Cerclé<localize| and
     >N.<nbsp>Huguenin. <newblock>Boundary Toda conformal field theory from
     the path integral. <newblock>2024. <newblock>Revised 2025.<newblock>
     <newblock><hlink|10.48550/arXiv.2402.02888|https://doi.org/10.48550/arXiv.2402.02888>
 
-    <bibitem*|8><label|bib-AngYu2024>M.<nbsp>Ang<localize| and >P.<nbsp>Yu.
+    <bibitem*|9><label|bib-AngYu2024>M.<nbsp>Ang<localize| and >P.<nbsp>Yu.
     <newblock>Radial conformal welding in Liouville quantum gravity.
     <newblock>2024. <newblock>Revised 2026.<newblock>
     <newblock><hlink|10.48550/arXiv.2411.19810|https://doi.org/10.48550/arXiv.2411.19810>
 
-    <bibitem*|9><bib-year-section|2023><label|bib-AngGwynne2023>M.<nbsp>Ang<localize|
+    <bibitem*|10><bib-year-section|2023><label|bib-AngGwynne2023>M.<nbsp>Ang<localize|
     and >E.<nbsp>Gwynne. <newblock>Critical Liouville quantum gravity and
     <math|<math-up|CLE><rsub|4>>. <newblock>2023. <newblock>Revised 2024; to
     appear in Annales de l'Institut Henri Poincaré.<newblock>
     <newblock><hlink|10.48550/arXiv.2308.11835|https://doi.org/10.48550/arXiv.2308.11835>
 
-    <bibitem*|10><label|bib-Ang2023>M.<nbsp>Ang. <newblock>Liouville
+    <bibitem*|11><label|bib-Ang2023>M.<nbsp>Ang. <newblock>Liouville
     conformal field theory and the quantum zipper. <newblock>2023.
     <newblock>To appear in the Annals of Probability; revised 2024.<newblock>
     <newblock><hlink|10.48550/arXiv.2301.13200|https://doi.org/10.48550/arXiv.2301.13200>
 
-    <bibitem*|11><bib-year-section|2021><label|bib-GwynneMiller2021>E.<nbsp>Gwynne<localize|
+    <bibitem*|12><bib-year-section|2021><label|bib-GwynneMiller2021>E.<nbsp>Gwynne<localize|
     and >J.<nbsp>Miller. <newblock>Existence and uniqueness of the Liouville
     quantum gravity metric for <math|\<gamma\>\<in\><around|(|0,2|)>>.
     <newblock><with|font-shape|italic|Inventiones Mathematicae>,
     223:213\U333, 2021.<newblock> <newblock><hlink|10.1007/s00222-020-00991-6|https://doi.org/10.1007/s00222-020-00991-6>
 
-    <bibitem*|12><label|bib-GuillarmouKupiainenRhodesVargas2021>C.<nbsp>Guillarmou,
+    <bibitem*|13><label|bib-GuillarmouKupiainenRhodesVargas2021>C.<nbsp>Guillarmou,
     A.<nbsp>Kupiainen, R.<nbsp>Rhodes<localize|, and >V.<nbsp>Vargas.
     <newblock>Segal's axioms and bootstrap for Liouville theory.
-    <newblock>2021. <newblock>Revised 2025.<newblock>
-    <newblock><hlink|10.48550/arXiv.2112.14859|https://doi.org/10.48550/arXiv.2112.14859>
+    <newblock>2021. <newblock>Revised 2025; to appear in Annals of
+    Mathematics.<newblock> <newblock><hlink|10.48550/arXiv.2112.14859|https://doi.org/10.48550/arXiv.2112.14859>
 
-    <bibitem*|13><label|bib-CercleRhodesVargas2021>B.<nbsp>Cerclé,
+    <bibitem*|14><label|bib-CercleRhodesVargas2021>B.<nbsp>Cerclé,
     R.<nbsp>Rhodes<localize|, and >V.<nbsp>Vargas. <newblock>Probabilistic
     construction of Toda conformal field theories. <newblock>2021.
     <newblock>Revised 2022.<newblock> <newblock><hlink|10.48550/arXiv.2102.11219|https://doi.org/10.48550/arXiv.2102.11219>
 
-    <bibitem*|14><label|bib-AizenmanDuminilCopin2021>M.<nbsp>Aizenman<localize|
+    <bibitem*|15><label|bib-AizenmanDuminilCopin2021>M.<nbsp>Aizenman<localize|
     and >H.<nbsp>Duminil-Copin. <newblock>Marginal triviality of the scaling
     limits of critical 4d Ising and <math|\<phi\><rsup|4><rsub|4>> models.
     <newblock><with|font-shape|italic|Annals of Mathematics>,
     194(1):163\U235, 2021.<newblock> <newblock><hlink|10.4007/annals.2021.194.1.3|https://doi.org/10.4007/annals.2021.194.1.3>
 
-    <bibitem*|15><bib-year-section|2020><label|bib-KupiainenRhodesVargas2020>A.<nbsp>Kupiainen,
+    <bibitem*|16><bib-year-section|2020><label|bib-KupiainenRhodesVargas2020>A.<nbsp>Kupiainen,
     R.<nbsp>Rhodes<localize|, and >V.<nbsp>Vargas. <newblock>Integrability of
     Liouville theory: proof of the DOZZ formula.
     <newblock><with|font-shape|italic|Annals of Mathematics>, 191(1):81\U166,
     2020.<newblock> <newblock><hlink|10.4007/annals.2020.191.1.2|https://doi.org/10.4007/annals.2020.191.1.2>
-
-    <bibitem*|16><label|bib-GuillarmouKupiainenRhodesVargas2020>C.<nbsp>Guillarmou,
-    A.<nbsp>Kupiainen, R.<nbsp>Rhodes<localize|, and >V.<nbsp>Vargas.
-    <newblock>Conformal bootstrap in Liouville theory.
-    <newblock>2020.<newblock> <newblock><hlink|10.48550/arXiv.2005.11530|https://doi.org/10.48550/arXiv.2005.11530>
   </bib-list>>
 </body>
 
@@ -391,17 +392,17 @@
     <associate|bib-RhodesVargas2025|<tuple|2|?>>
     <associate|bib-CercleHuguenin2025BPZ|<tuple|3|?>>
     <associate|bib-GuillarmouRhodesWu2024|<tuple|4|?>>
-    <associate|bib-DingGwynne2024|<tuple|5|?>>
-    <associate|bib-CercleHuguenin2024Ward|<tuple|6|?>>
-    <associate|bib-CercleHuguenin2024|<tuple|7|?>>
-    <associate|bib-AngYu2024|<tuple|8|?>>
-    <associate|bib-AngGwynne2023|<tuple|9|?>>
-    <associate|bib-Ang2023|<tuple|10|?>>
-    <associate|bib-GwynneMiller2021|<tuple|11|?>>
-    <associate|bib-GuillarmouKupiainenRhodesVargas2021|<tuple|12|?>>
-    <associate|bib-CercleRhodesVargas2021|<tuple|13|?>>
-    <associate|bib-AizenmanDuminilCopin2021|<tuple|14|?>>
-    <associate|bib-KupiainenRhodesVargas2020|<tuple|15|?>>
-    <associate|bib-GuillarmouKupiainenRhodesVargas2020|<tuple|16|?>>
+    <associate|bib-GuillarmouKupiainenRhodesVargas2020|<tuple|5|?>>
+    <associate|bib-DingGwynne2024|<tuple|6|?>>
+    <associate|bib-CercleHuguenin2024Ward|<tuple|7|?>>
+    <associate|bib-CercleHuguenin2024|<tuple|8|?>>
+    <associate|bib-AngYu2024|<tuple|9|?>>
+    <associate|bib-AngGwynne2023|<tuple|10|?>>
+    <associate|bib-Ang2023|<tuple|11|?>>
+    <associate|bib-GwynneMiller2021|<tuple|12|?>>
+    <associate|bib-GuillarmouKupiainenRhodesVargas2021|<tuple|13|?>>
+    <associate|bib-CercleRhodesVargas2021|<tuple|14|?>>
+    <associate|bib-AizenmanDuminilCopin2021|<tuple|15|?>>
+    <associate|bib-KupiainenRhodesVargas2020|<tuple|16|?>>
   </collection>
 </references>

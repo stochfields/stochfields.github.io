@@ -14,13 +14,24 @@
 
   <notes-entry|programme/constructive-qft.tm|Constructive quantum field
   theory|A historical and mathematical introduction to constructive QFT: how
-  exact interacting models are built, what has been proved about them, which
-  examples matter, and where the major open problems remain.|Wed Sep 16
-  17:14:16 2026 UTC>
+  interacting models are defined nonperturbatively, what has been proved
+  about them, which examples matter, and where the major open problems
+  remain.|Wed Sep 16 22:41:39 2026 UTC>
 
   <notes-entry|programme/bibliography.tm|Bibliography|Primary papers, books,
   preprints, and foundational references supporting the programme
-  introduction and literature reviews.|Wed Sep 16 16:48:14 2026 UTC>
+  introduction and literature reviews.|Wed Sep 16 22:41:38 2026 UTC>
+
+  <notes-entry|programme/stochastic-quantisation.tm|Stochastic quantisation|A
+  two-part review of stochastic quantisation. This page develops the
+  foundations, constructions, and analytic techniques; a companion page gives
+  an annotated review of forty-four recent works.|Wed Sep 16 22:25:15 2026
+  UTC>
+
+  <notes-entry|programme/probabilistic-qft.tm|Probabilistic QFT|A selective
+  map beyond stochastic quantisation: Liouville CFT, Toda theory, Liouville
+  quantum gravity, conformal welding, and model-specific four-dimensional
+  triviality results.|Wed Sep 16 22:25:12 2026 UTC>
 
   <notes-entry|programme/wilson-ito.tm|Stochastic observables and Wilson--Itô
   diffusions|An introduction to stochastic observables: martingales indexed
@@ -33,12 +44,6 @@
   equations, large deviations, and recent applications to singular Gibbs
   fields, dispersive invariant measures, quasi-invariance, and thermodynamic
   asymptotics.|Wed Sep 16 16:37:57 2026 UTC>
-
-  <notes-entry|programme/stochastic-quantisation.tm|Stochastic quantisation|A
-  two-part review of stochastic quantisation. This page develops the
-  foundations, constructions, and analytic techniques; a companion page gives
-  an annotated review of forty-four recent works.|Wed Sep 16 16:37:57 2026
-  UTC>
 
   <notes-entry|programme/stochastic-quantisation-literature.tm|Annotated
   review of recent stochastic quantisation|A structured review of forty-four
@@ -54,11 +59,6 @@
   <notes-entry|programme/programme.tm|The StochFields programme|A general
   introduction to the programme, its open research directions, and the
   thematic reviews that develop each topic.|Wed Sep 16 16:37:57 2026 UTC>
-
-  <notes-entry|programme/probabilistic-qft.tm|Probabilistic QFT|A selective
-  map beyond stochastic quantisation: Liouville CFT, Toda theory, Liouville
-  quantum gravity, conformal welding, and model-specific four-dimensional
-  triviality results.|Wed Sep 16 16:37:57 2026 UTC>
 
   <notes-entry|programme/complex-langevin-thimbles.tm|Complex Langevin and
   Lefschetz thimbles|Two ways of using complexified field space to confront

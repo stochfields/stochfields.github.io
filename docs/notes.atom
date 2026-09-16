@@ -3,7 +3,7 @@
   <title>StochFields</title>
   <link rel="alternate" type="text/html" href="https://stochfields.github.io/"/>
   <link rel="self" type="application/atom+xml" href="https://stochfields.github.io/docs/notes.atom"/>
-  <updated>2026-09-16T17:14:38Z</updated>
+  <updated>2026-09-16T22:47:15Z</updated>
   <author>
     <name>StochFields</name>
     <uri>https://stochfields.github.io/</uri>
@@ -13,21 +13,42 @@
   <entry>
     <title>Constructive quantum field theory</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/constructive-qft.html"/>
-    <id>stochfields.github.io/programme/constructive-qft.tm:2026-09-16T17:14:16Z</id>
-    <updated>2026-09-16T17:14:16Z</updated>
-    <published>2026-09-16T17:14:23Z</published>
+    <id>stochfields.github.io/programme/constructive-qft.tm:2026-09-16T22:41:39Z</id>
+    <updated>2026-09-16T22:41:39Z</updated>
+    <published>2026-09-16T22:41:43Z</published>
     <summary>A historical and mathematical introduction to constructive QFT:
-    how exact interacting models are built, what has been proved about them,
-    which examples matter, and where the major open problems remain.</summary>
+    how interacting models are defined nonperturbatively, what has been proved
+    about them, which examples matter, and where the major open problems
+    remain.</summary>
   </entry>
   <entry>
     <title>Bibliography</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/bibliography.html"/>
-    <id>stochfields.github.io/programme/bibliography.tm:2026-09-16T16:48:14Z</id>
-    <updated>2026-09-16T16:48:14Z</updated>
-    <published>2026-09-16T16:45:33Z</published>
+    <id>stochfields.github.io/programme/bibliography.tm:2026-09-16T22:41:38Z</id>
+    <updated>2026-09-16T22:41:38Z</updated>
+    <published>2026-09-16T22:41:42Z</published>
     <summary>Primary papers, books, preprints, and foundational references
     supporting the programme introduction and literature reviews.</summary>
+  </entry>
+  <entry>
+    <title>Stochastic quantisation</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/stochastic-quantisation.html"/>
+    <id>stochfields.github.io/programme/stochastic-quantisation.tm:2026-09-16T22:25:15Z</id>
+    <updated>2026-09-16T22:25:15Z</updated>
+    <published>2026-09-16T22:25:19Z</published>
+    <summary>A two-part review of stochastic quantisation. This page develops
+    the foundations, constructions, and analytic techniques; a companion page
+    gives an annotated review of forty-four recent works.</summary>
+  </entry>
+  <entry>
+    <title>Probabilistic QFT</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/probabilistic-qft.html"/>
+    <id>stochfields.github.io/programme/probabilistic-qft.tm:2026-09-16T22:25:12Z</id>
+    <updated>2026-09-16T22:25:12Z</updated>
+    <published>2026-09-16T22:25:17Z</published>
+    <summary>A selective map beyond stochastic quantisation: Liouville CFT,
+    Toda theory, Liouville quantum gravity, conformal welding, and
+    model-specific four-dimensional triviality results.</summary>
   </entry>
   <entry>
     <title>Stochastic observables and Wilson--Itô diffusions</title>
@@ -50,16 +71,6 @@
     forward--backward equations, large deviations, and recent applications to
     singular Gibbs fields, dispersive invariant measures, quasi-invariance,
     and thermodynamic asymptotics.</summary>
-  </entry>
-  <entry>
-    <title>Stochastic quantisation</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/stochastic-quantisation.html"/>
-    <id>stochfields.github.io/programme/stochastic-quantisation.tm:2026-09-16T16:37:57Z</id>
-    <updated>2026-09-16T16:37:57Z</updated>
-    <published>2026-09-16T16:33:42Z</published>
-    <summary>A two-part review of stochastic quantisation. This page develops
-    the foundations, constructions, and analytic techniques; a companion page
-    gives an annotated review of forty-four recent works.</summary>
   </entry>
   <entry>
     <title>Annotated review of recent stochastic quantisation</title>
@@ -89,16 +100,6 @@
     <published>2026-09-16T16:33:39Z</published>
     <summary>A general introduction to the programme, its open research
     directions, and the thematic reviews that develop each topic.</summary>
-  </entry>
-  <entry>
-    <title>Probabilistic QFT</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/probabilistic-qft.html"/>
-    <id>stochfields.github.io/programme/probabilistic-qft.tm:2026-09-16T16:37:57Z</id>
-    <updated>2026-09-16T16:37:57Z</updated>
-    <published>2026-09-16T16:30:59Z</published>
-    <summary>A selective map beyond stochastic quantisation: Liouville CFT,
-    Toda theory, Liouville quantum gravity, conformal welding, and
-    model-specific four-dimensional triviality results.</summary>
   </entry>
   <entry>
     <title>Complex Langevin and Lefschetz thimbles</title>

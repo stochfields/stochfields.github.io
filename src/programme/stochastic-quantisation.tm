@@ -2152,10 +2152,11 @@
 
     <bibitem*|155><bib-year-section|1969><label|bib-symanzik>K.<nbsp>Symanzik.
     <newblock>Euclidean quantum field theory. <newblock><localize|In
-    >R.<nbsp>Jost<localize|, editor>, <with|font-shape|italic|Local quantum
-    field theory (Varenna lectures)>, <localize|pages >152\U226. Academic
-    Press, New York, 1969. <newblock><hlink||Https://doi.org/10.1007/978-94-009-0491-0>10.1007/978-94-009-0491-0.<newblock>
-    <newblock>
+    >R.<nbsp>Jost<localize|, editor>, <with|font-shape|italic|Local Quantum
+    Theory>, <localize|volume><nbsp>45<localize| of
+    ><with|font-shape|italic|Proceedings of the International School of
+    Physics Enrico Fermi>, <localize|pages >152\U226. Academic Press, New
+    York, 1969.<newblock> <newblock><slink|https://inspirehep.net/literature/1092226>
 
     <bibitem*|156><bib-year-section|1966><label|bib-Nelson1966>E.<nbsp>Nelson.
     <newblock>Derivation of the Schrödinger equation from Newtonian

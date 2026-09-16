@@ -14,17 +14,17 @@
 
   <notes-entry|programme/programme.tm|The StochFields programme|A general
   introduction to the programme, its open research directions, and the
-  thematic reviews that develop each topic.|Wed Sep 16 14:46:08 2026 UTC>
-
-  <notes-entry|programme/bibliography.tm|Bibliography|Primary papers, books,
-  preprints, and foundational references supporting the programme
-  introduction and literature reviews.|Wed Sep 16 14:44:50 2026 UTC>
+  thematic reviews that develop each topic.|Wed Sep 16 15:01:37 2026 UTC>
 
   <notes-entry|programme/complex-langevin-thimbles.tm|Complex Langevin and
   Lefschetz thimbles|Two ways of using complexified field space to confront
   the sign problem: the stochastic dynamics of complex Langevin and the
   contour geometry of Lefschetz thimbles, with an annotated review through
-  September 2026.|Wed Sep 16 14:38:57 2026 UTC>
+  September 2026.|Wed Sep 16 14:50:39 2026 UTC>
+
+  <notes-entry|programme/bibliography.tm|Bibliography|Primary papers, books,
+  preprints, and foundational references supporting the programme
+  introduction and literature reviews.|Wed Sep 16 14:50:39 2026 UTC>
 
   <notes-entry|programme/variational-method.tm|The Barashkov--Gubinelli
   variational method|Stochastic control along a scale decomposition of the

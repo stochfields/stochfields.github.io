@@ -22,7 +22,7 @@
 
   <notes-header>
 
-  <sf-wide-banner|<image|../../resources/stochfields-programme-hero.png|48em|||>>
+  <sf-wide-banner|<image|../../resources/stochfields-research-landscape-no-formula.png|48em|||>>
 
   <chapter*|The StochFields programme>
 
@@ -58,14 +58,6 @@
   field|probabilistic-qft.tm>><sf-card|<with|font-series|bold|Bibliography><new-line>The
   shared source base supporting the programme and all thematic
   reviews.<new-line><notes-link|Browse references|bibliography.tm>>>
-
-  <section*|Programme at a glance>
-
-  <\sf-slide-gallery>
-    <sf-slide-figure|<image|../../resources/stochfields-research-landscape-no-formula.png|42em|||>>
-
-    <sf-slide-figure|<image|../../resources/stochfields-ito-map-final.png|42em|||>>
-  </sf-slide-gallery>
 
   <section|The StochFields programme>
 
@@ -104,6 +96,11 @@
   compare different laws, and scale-dependent martingales describe
   observables. The representation remains meaningful even when no density
   relative to the Gaussian reference exists.
+
+  <sf-home-figure|<image|../../resources/stochfields-ito-map-final.png|42em|||>|The
+  classical Itô map turns Brownian noise into a diffusion. StochFields asks
+  how this paradigm extends to distribution-valued fields when the solution
+  map itself must be renormalised.>
 
   The aim is a calculus for distribution-valued random fields that supports
   construction, comparison, and characterisation in a common language.

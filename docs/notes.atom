@@ -3,7 +3,7 @@
   <title>StochFields</title>
   <link rel="alternate" type="text/html" href="https://stochfields.github.io/"/>
   <link rel="self" type="application/atom+xml" href="https://stochfields.github.io/docs/notes.atom"/>
-  <updated>2026-09-16T13:39:34Z</updated>
+  <updated>2026-09-16T14:24:15Z</updated>
   <author>
     <name>StochFields</name>
     <uri>https://stochfields.github.io/</uri>
@@ -11,11 +11,41 @@
   <id>stochfields.github.io/notes,2026,1</id>
   <icon>https://stochfields.github.io/resources/favicon-32x32.png</icon>
   <entry>
+    <title>Complex Langevin and Lefschetz thimbles</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/complex-langevin-thimbles.html"/>
+    <id>stochfields.github.io/programme/complex-langevin-thimbles.tm:2026-09-16T14:23:55Z</id>
+    <updated>2026-09-16T14:23:55Z</updated>
+    <published>2026-09-16T14:24:01Z</published>
+    <summary>Two ways of using complexified field space to confront the sign
+    problem: the stochastic dynamics of complex Langevin and the contour
+    geometry of Lefschetz thimbles, with an annotated review through September
+    2026.</summary>
+  </entry>
+  <entry>
+    <title>Annotated review of recent stochastic quantisation</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/stochastic-quantisation-literature.html"/>
+    <id>stochfields.github.io/programme/stochastic-quantisation-literature.tm:2026-09-16T14:17:48Z</id>
+    <updated>2026-09-16T14:17:48Z</updated>
+    <published>2026-09-16T14:17:54Z</published>
+    <summary>A structured review of forty-four works from 2016 to September
+    2026 across scalar, elliptic, gauge, fermionic, hyperbolic, large-N,
+    complex-Langevin, and computational directions.</summary>
+  </entry>
+  <entry>
+    <title>The StochFields programme</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/programme.html"/>
+    <id>stochfields.github.io/programme/programme.tm:2026-09-16T14:17:48Z</id>
+    <updated>2026-09-16T14:17:48Z</updated>
+    <published>2026-09-16T14:17:54Z</published>
+    <summary>A general introduction to the programme, its research strands,
+    and the thematic reviews that develop each topic.</summary>
+  </entry>
+  <entry>
     <title>The Barashkov--Gubinelli variational method</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/variational-method.html"/>
-    <id>stochfields.github.io/programme/variational-method.tm:2026-09-16T13:39:18Z</id>
-    <updated>2026-09-16T13:39:18Z</updated>
-    <published>2026-09-16T13:39:23Z</published>
+    <id>stochfields.github.io/programme/variational-method.tm:2026-09-16T14:17:14Z</id>
+    <updated>2026-09-16T14:17:14Z</updated>
+    <published>2026-09-16T14:17:18Z</published>
     <summary>Stochastic control along a scale decomposition of the Gaussian
     free field: the Boué--Dupuis formula, renormalisation, weak
     forward--backward equations, large deviations, and recent applications to
@@ -25,50 +55,31 @@
   <entry>
     <title>Bibliography</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/bibliography.html"/>
-    <id>stochfields.github.io/programme/bibliography.tm:2026-09-16T13:35:10Z</id>
-    <updated>2026-09-16T13:35:10Z</updated>
-    <published>2026-09-16T13:35:14Z</published>
+    <id>stochfields.github.io/programme/bibliography.tm:2026-09-16T14:17:11Z</id>
+    <updated>2026-09-16T14:17:11Z</updated>
+    <published>2026-09-16T14:17:16Z</published>
     <summary>Primary papers, books, preprints, and foundational references
     supporting the programme introduction and literature reviews.</summary>
   </entry>
   <entry>
-    <title>Stochastic quantisation</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/stochastic-quantisation.html"/>
-    <id>stochfields.github.io/programme/stochastic-quantisation.tm:2026-09-16T11:23:22Z</id>
-    <updated>2026-09-16T11:23:22Z</updated>
-    <published>2026-09-16T11:23:27Z</published>
-    <summary>A two-part review of stochastic quantisation. This page develops
-    the foundations, constructions, and analytic techniques; a companion page
-    gives an annotated review of forty-four recent works.</summary>
-  </entry>
-  <entry>
     <title>Stochastic observables and Wilson--Itô diffusions</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/wilson-ito.html"/>
-    <id>stochfields.github.io/programme/wilson-ito.tm:2026-09-16T11:21:28Z</id>
-    <updated>2026-09-16T11:21:28Z</updated>
+    <id>stochfields.github.io/programme/wilson-ito.tm:2026-09-16T13:41:27Z</id>
+    <updated>2026-09-16T13:41:27Z</updated>
     <published>2026-09-16T11:21:33Z</published>
     <summary>An introduction to stochastic observables: martingales indexed by
     resolution, their local products, and the scale diffusions proposed to
     construct them.</summary>
   </entry>
   <entry>
-    <title>Annotated review of recent stochastic quantisation</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/stochastic-quantisation-literature.html"/>
-    <id>stochfields.github.io/programme/stochastic-quantisation-literature.tm:2026-09-16T11:21:27Z</id>
-    <updated>2026-09-16T11:21:27Z</updated>
-    <published>2026-09-16T11:21:31Z</published>
-    <summary>A structured review of forty-four works from 2016 to September
-    2026 across scalar, elliptic, gauge, fermionic, hyperbolic, large-N,
-    complex-Langevin, and computational directions.</summary>
-  </entry>
-  <entry>
-    <title>The StochFields programme</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/programme.html"/>
-    <id>stochfields.github.io/programme/programme.tm:2026-09-16T11:21:26Z</id>
-    <updated>2026-09-16T11:21:26Z</updated>
-    <published>2026-09-16T11:21:30Z</published>
-    <summary>A general introduction to the programme, its research strands,
-    and the thematic reviews that develop each topic.</summary>
+    <title>Stochastic quantisation</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/stochastic-quantisation.html"/>
+    <id>stochfields.github.io/programme/stochastic-quantisation.tm:2026-09-16T13:41:27Z</id>
+    <updated>2026-09-16T13:41:27Z</updated>
+    <published>2026-09-16T11:23:27Z</published>
+    <summary>A two-part review of stochastic quantisation. This page develops
+    the foundations, constructions, and analytic techniques; a companion page
+    gives an annotated review of forty-four recent works.</summary>
   </entry>
   <entry>
     <title>From Euclidean random fields to quantum fields</title>

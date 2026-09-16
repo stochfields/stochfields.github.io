@@ -41,7 +41,11 @@
   quantisation><new-line>Foundations, constructions, analytic methods, and an
   annotated survey of recent developments.<new-line><notes-link|Read the
   foundations|stochastic-quantisation.tm> \<cdot\> <notes-link|Browse the
-  literature review|stochastic-quantisation-literature.tm>><sf-card|<with|font-series|bold|Wilson--Ito
+  literature review|stochastic-quantisation-literature.tm>><sf-card|<with|font-series|bold|Complex
+  Langevin and thimbles><new-line>Complex stochastic dynamics, correctness
+  diagnostics, contour deformation, and the geometry of the sign
+  problem.<new-line><notes-link|Compare the
+  approaches|complex-langevin-thimbles.tm>><sf-card|<with|font-series|bold|Wilson--Ito
   diffusions><new-line>Observables as martingales in resolution and
   renormalisation as stochastic compensation.<new-line><notes-link|Discover
   the approach|wilson-ito.tm>><sf-card|<with|font-series|bold|Variational

@@ -465,6 +465,10 @@
 
   <subsection|Complex Langevin (CL) and computational extensions>
 
+  For a conceptual introduction and a fuller review of correctness, kernels,
+  and contour geometry, see <notes-link|Complex Langevin and Lefschetz
+  thimbles|complex-langevin-thimbles.tm>.
+
   <paperreview|A drift-tail criterion for complex
   Langevin|<cite|ShimasakiNagataNishimura2016>|Shimasaki, Nagata, and
   Nishimura formulate a practical condition for correct complex-Langevin

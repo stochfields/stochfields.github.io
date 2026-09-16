@@ -22,9 +22,10 @@
     <div class="notes-header">
       <p>
         [<a href="../main.html">home</a>] [<a href="./programme.html">programme</a>] [<a href="./qft-euclidean-qft.html">QFT/EQFT</a>]
-        [<a href="./stochastic-quantisation.html">SQ foundations</a>] [<a href="./stochastic-quantisation-literature.html">SQ literature</a>] [<a href="./wilson-ito.html">Wilson&ndash;Ito</a>]
-        [<a href="./variational-method.html">variational method</a>] [<a href="./probabilistic-qft.html">probabilistic QFT</a>] [<a
-        href="./bibliography.html">bibliography</a>]<em class="notes-header-name">StochFields</em>
+        [<a href="./stochastic-quantisation.html">SQ foundations</a>] [<a href="./stochastic-quantisation-literature.html">SQ literature</a>] [<a href="./complex-langevin-thimbles.html">complex
+        Langevin / thimbles</a>] [<a href="./wilson-ito.html">Wilson&ndash;Ito</a>] [<a href="./variational-method.html">variational
+        method</a>] [<a href="./probabilistic-qft.html">probabilistic QFT</a>] [<a href="./bibliography.html">bibliography</a>]<em
+        class="notes-header-name">StochFields</em>
       </p>
     </div>
     <div class="sf-wide-banner">
@@ -52,8 +53,10 @@
     <h3 id="auto-3">1.1<span style="margin-left: 1em"></span>A Gaussian field revealed by scale<span
     style="margin-left: 1em"></span></h3>
     <p>
-      Let \(B\) be a cylindrical Brownian motion and choose smoothing
-      operators \(J_t\) so that a cutoff Gaussian free field can be written as
+      Let \(H\) be the Hilbert space of the driving noise, typically \(L^2\)
+      of the spatial domain. Let \(B\) be a cylindrical Brownian motion on
+      \(H\) and choose deterministic smoothing operators \(J_t\) so that a
+      cutoff Gaussian free field can be written as
     </p>
     <div class="sf-wide-equation">
       <center>
@@ -70,8 +73,11 @@
       remembers only the scales already revealed.
     </p>
     <p>
-      An adapted control \(u\) changes the Brownian increments and produces a
-      Cameron&ndash;Martin shift of the field,
+      Write \(\mathcal{A}_T\) for the progressively measurable, \(H\)-valued
+      controls with finite expected energy, \(\mathbb{E} \int_0^T \| u_t
+      \|_H^2 \mathrm{d} t < \infty\). Such a control changes the Brownian
+      increments and produces a random shift taking values in the
+      Cameron&ndash;Martin space of the cutoff field,
     </p>
     <center>
       \(\displaystyle I_T (u) = \int_0^T J_t u_t \mathrm{d} t.\)
@@ -84,25 +90,30 @@
     <h3 id="auto-4">1.2<span style="margin-left: 1em"></span>The Bou&eacute;&ndash;Dupuis identity<span
     style="margin-left: 1em"></span></h3>
     <p>
-      For a sufficiently integrable functional \(F\), the variational
-      representation of Bou&eacute; and Dupuis gives
+      For bounded measurable \(F\), the variational representation of
+      Bou&eacute; and Dupuis gives
     </p>
     <div class="sf-wide-equation">
       <center>
         \(\displaystyle - \log \hspace{0.2em} \mathbb{E} [\exp (- F (W_T))] =
-        \underset{u}{\inf}
-\mathbb{E} \left[ F (W_T + I_T (u)) + \frac{1}{2}
-        \int_0^T  u_t ^2 \mathrm{d}
-t \right] .\)
+        \underset{u \in
+\mathcal{A}_T}{\inf} \mathbb{E} \left[ F (W_T + I_T
+        (u)) + \frac{1}{2}
+\int_0^T \| u_t \|_H^2 \mathrm{d} t \right] .\)
       </center>
     </div>
     <p>
       The left side is a nonlinear Laplace transform. The right side balances
       the interaction evaluated at a controlled field against the quadratic
-      cost of changing the Gaussian law [<a href="#bib-BoueDupuis1998">33</a>]. In finite
-      dimensions this is closely related to the Gibbs variational principle
-      and relative entropy. The adapted formulation is better suited to a
-      field assembled continuously in scale.
+      cost of changing the Gaussian law [<a href="#bib-BoueDupuis1998">35</a>]. The
+      cylindrical-noise formulation is obtained by the corresponding extension
+      to the Gaussian field setting; it underlies [<a href="#bib-BarashkovGubinelli2020">34</a>]. For
+      unbounded interactions one must justify an extension or a truncation
+      limit, checking exponential integrability and the controlled
+      expectations rather than assuming the identity applies automatically.
+      The quadratic example below can also be verified directly. The
+      connection with relative entropy is exact; adapted controls make it
+      usable along a continuous scale decomposition.
     </p>
     <div class="sf-message-grid">
       <div class="sf-message-card">
@@ -148,9 +159,49 @@ t \right] .\)
       construct test drifts to prove divergence, or show that every drift pays
       enough energy to prove normalisability.
     </p>
-    <h2 id="auto-6">2<span style="margin-left: 1em"></span>Renormalisation inside the variational
+    <h3 id="auto-6">1.4<span style="margin-left: 1em"></span>Worked example: a quadratic Gaussian
+    tilt<span style="margin-left: 1em"></span></h3>
+    <p>
+      Take a real Brownian motion \(B\), \(J_t = 1\), \(T > 0\), and \(F (x) =
+      ax^2 / 2\) with \(a \geqslant 0\). The uncontrolled endpoint has law \(N
+      (0, T)\). Direct Gaussian integration gives
+    </p>
+    <center>
+      \(\displaystyle Z =\mathbb{E} [\exp (- aB_T^2 / 2)] = (1 + aT)^{- 1 /
+      2}, \qquad - \log Z =
+\frac{1}{2} \log (1 + aT) .\)
+    </center>
+    <p>
+      The remaining control problem, started from \(x\) at scale \(t\), has
+      value
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle v_t (x) = \frac{1}{2} \log D_t + \frac{ax^2}{2 D_t},
+        \qquad D_t = 1 + a (T -
+t) .\)
+      </center>
+    </div>
+    <p>
+      Its spatial derivative gives the optimal feedback:
+    </p>
+    <center>
+      \(\displaystyle u_t^{\ast} = - \frac{aX_t}{D_t}, \qquad \mathrm{d} X_t =
+      \mathrm{d} B_t -
+\frac{aX_t}{D_t} \mathrm{d} t, \quad X_0 = 0.\)
+    </center>
+    <p>
+      Solving this linear equation gives \(X_T \sim N (0, T / (1 + aT))\),
+      exactly the normalised law \(Z^{- 1} \exp (- ax^2 / 2) N (0, T)
+      (\mathrm{d} x)\). Applying the stochastic chain rule to \(v_t (X_t)\)
+      verifies that the expected terminal cost plus control energy equals
+      \(v_0 (0) = - \log Z\). The drift contracts the Gaussian fluctuations;
+      its quadratic cost accounts for the change of law. No renormalisation is
+      needed here, so the control mechanism is visible on its own.
+    </p>
+    <h2 id="auto-7">2<span style="margin-left: 1em"></span>Renormalisation inside the variational
     problem<span style="margin-left: 1em"></span></h2>
-    <h3 id="auto-7">2.1<span style="margin-left: 1em"></span>The ultraviolet difficulty<span style="margin-left: 1em"></span></h3>
+    <h3 id="auto-8">2.1<span style="margin-left: 1em"></span>The ultraviolet difficulty<span style="margin-left: 1em"></span></h3>
     <p>
       For \(\Phi^4_3\), the formal interaction \(\int \phi^4\) is not defined
       on the support of the three-dimensional free field. Wick ordering
@@ -166,7 +217,7 @@ t \right] .\)
       standard mass and vacuum counterterms cancel the divergent pieces.
       Uniform coercive estimates then control the remainder, and
       \(\Gamma\)-convergence passes the variational characterisation to the
-      limiting \(\Phi^4_3\) measure [<a href="#bib-BarashkovGubinelli2020">32</a>].
+      limiting \(\Phi^4_3\) measure [<a href="#bib-BarashkovGubinelli2020">34</a>].
     </p>
     <div class="sf-callout">
       <b>The central point.</b> The variational formula does not make
@@ -175,16 +226,37 @@ t \right] .\)
       singular stochastic part and the controlled remainder can be estimated
       separately.
     </div>
-    <h3 id="auto-8">2.2<span style="margin-left: 1em"></span>Optimisers, HJB flow, and Polchinski
+    <h3 id="auto-9">2.2<span style="margin-left: 1em"></span>Optimisers, HJB flow, and Polchinski
     flow<span style="margin-left: 1em"></span></h3>
     <p>
-      At finite cutoff, the value function obtained by stopping the control
-      problem at scale \(t\) satisfies a backward
-      Hamilton&ndash;Jacobi&ndash;Bellman equation. Under the logarithmic
-      transform, this equation is the stochastic control counterpart of the
-      Polchinski renormalisation-group flow. The effective potential evolves
-      when a covariance shell is integrated out; the optimal feedback drift is
-      its scale derivative transported through \(J_t\).
+      At finite cutoff, assume a smooth terminal potential \(V\) with the
+      integrability and regularity needed for the following derivatives and
+      optimal feedback to exist. The remaining control problem has effective
+      potential
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle v_t (x) = - \log \mathbb{E} [\exp (- V (x + W_T -
+        W_t))], \quad v_T = V.\)
+      </center>
+    </div>
+    <p>
+      Integrating out the unrevealed Gaussian increments gives the backward
+      Hamilton&ndash;Jacobi&ndash;Bellman equation, equivalently the
+      Polchinski flow in this scale convention. The optimal control uses the
+      derivative with respect to the <i>field</i>, not the scale derivative:
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle u_t^{\ast} = - J_t^{\ast} D v_t (X_t), \qquad J_t
+        u_t^{\ast} = - J_t
+J_t^{\ast} D v_t (X_t) .\)
+      </center>
+    </div>
+    <p>
+      Thus the field drift is the negative field gradient weighted by the
+      covariance increment. The scale derivative instead describes how \(v_t\)
+      evolves.
     </p>
     <p>
       Formally, an optimal controlled field satisfies a forward&ndash;backward
@@ -203,23 +275,23 @@ J_t^{\ast} \mathbb{E} [D V (X_T)
       and some products require renormalisation, and the backward component is
       often the mathematically safer object. Barashkov's thesis develops this
       HJB/Polchinski correspondence, together with applications to ultraviolet
-      stability, correlations, and semiclassical asymptotics [<a href="#bib-barashkovVariationalApproachGibbs2021">29</a>].
+      stability, correlations, and semiclassical asymptotics [<a href="#bib-barashkovVariationalApproachGibbs2021">30</a>].
     </p>
-    <h3 id="auto-9">2.3<span style="margin-left: 1em"></span>A second representation by change of
+    <h3 id="auto-10">2.3<span style="margin-left: 1em"></span>A second representation by change of
     measure<span style="margin-left: 1em"></span></h3>
     <p>
       The same control analysis can suggest a drift whose Girsanov transform
       absorbs the leading singularity. Barashkov and Gubinelli used this to
       represent the \(\Phi^4_3\) measure relative to a shifted reference law,
       even though it is singular relative to the original Gaussian free field
-      [<a href="#bib-barashkov2021phi43">31</a>]. Variational and Girsanov representations are
+      [<a href="#bib-barashkov2021phi43">33</a>]. Variational and Girsanov representations are
       therefore complementary: one controls Laplace transforms and
       compactness; the other identifies a useful probabilistic reference
       process.
     </p>
-    <h2 id="auto-10">3<span style="margin-left: 1em"></span>Weak formulations and large deviations<span
+    <h2 id="auto-11">3<span style="margin-left: 1em"></span>Weak formulations and large deviations<span
     style="margin-left: 1em"></span></h2>
-    <h3 id="auto-11">3.1<span style="margin-left: 1em"></span>Why a weak forward&ndash;backward equation
+    <h3 id="auto-12">3.1<span style="margin-left: 1em"></span>Why a weak forward&ndash;backward equation
     appears<span style="margin-left: 1em"></span></h3>
     <p>
       Finite-cutoff optimisers live on a chosen Brownian probability space. In
@@ -238,7 +310,7 @@ J_t^{\ast} \mathbb{E} [D V (X_T)
       (\varphi)_2\) models. For the exponential model \(\exp (\beta
       \varphi)_2\) in the full \(L^1\) regime \(\beta^2 < 8 \pi\), they also
       prove uniqueness of the infinite-volume limit and a variational
-      characterisation of it [<a href="#bib-BarashkovGubinelli2021">24</a>].
+      characterisation of it [<a href="#bib-BarashkovGubinelli2021">25</a>].
     </p>
     <p>
       The polynomial case exposes an important limitation. Tightness and a
@@ -247,7 +319,7 @@ J_t^{\ast} \mathbb{E} [D V (X_T)
       stability problem is precisely where the weak formulation records more
       than an ordinary partition-function estimate.
     </p>
-    <h3 id="auto-12">3.2<span style="margin-left: 1em"></span>The Laplace principle from controlled
+    <h3 id="auto-13">3.2<span style="margin-left: 1em"></span>The Laplace principle from controlled
     noise<span style="margin-left: 1em"></span></h3>
     <p>
       Let the Gaussian fluctuations have size \(\sqrt{\varepsilon}\). After
@@ -257,11 +329,12 @@ J_t^{\ast} \mathbb{E} [D V (X_T)
       <center>
         \(\displaystyle - \varepsilon \log \hspace{0.2em} \mathbb{E} \left[
         \exp (- F
-(\sqrt{\varepsilon} W) / \varepsilon) \right] =
-        \underset{u}{\inf} \mathbb{E}
-\left[ F (\sqrt{\varepsilon} W + I (u))
-        + \frac{1}{2} \int  u_t ^2 \mathrm{d}
-t \right] .\)
+(\sqrt{\varepsilon} W_T) / \varepsilon) \right] =
+        \underset{u \in
+\mathcal{A}_T}{\inf} \mathbb{E} \left[ F
+        (\sqrt{\varepsilon} W_T + I_T (u)) +
+\frac{1}{2} \int_0^T \| u_t
+        \|_H^2 \mathrm{d} t \right] .\)
       </center>
     </div>
     <p>
@@ -276,28 +349,41 @@ t \right] .\)
       cutoffs.
     </p>
     <p>
-      Gubinelli and Meyer carry the optimiser viewpoint further for the
-      full-space sine&ndash;Gordon field below \(\beta^2 = 6 \pi\). Their
-      cutoff-free FBSDE yields large deviations, integrability, decay of local
-      correlations, singularity relative to the free field, and
-      Osterwalder&ndash;Schrader properties [<a href="#bib-GubinelliMeyer2024">20</a>]. This is a
-      direct example of the control equation becoming a structural description
-      of the interacting field, rather than only a device for bounding its
-      partition function.
+      Gubinelli and Meyer's revised arXiv preprint develops a cutoff-free
+      FBSDE for the full-space sine&ndash;Gordon field with \(\beta^2 < 6
+      \pi\) [<a href="#bib-GubinelliMeyer2024">20</a>]. Existence holds at arbitrary coupling;
+      uniqueness in infinite volume and exponential decay of correlations for
+      bounded Lipschitz local observables are proved for sufficiently small
+      coupling. The finite-volume singularity theorem applies to nonzero
+      interaction in the range \(4 \pi \leqslant \beta^2 < 6 \pi\); below \(4
+      \pi\), the finite-volume law is absolutely continuous with respect to
+      the free field. These are ultraviolet statements, distinct from possible
+      singularity caused by infinite volume.
     </p>
-    <h2 id="auto-13">4<span style="margin-left: 1em"></span>What recent work has proved with the
+    <p>
+      The same work obtains a semiclassical Laplace principle in its
+      small-coupling setting. In the Osterwalder&ndash;Schrader analysis,
+      regularity and reflection positivity hold for every accumulation point;
+      Euclidean invariance is established under the additional small-coupling
+      hypothesis. The control equation therefore carries structural
+      information about the field, but each conclusion retains its own
+      assumptions (Theorems 1.1, 1.3&ndash;1.5 and 8.1).
+    </p>
+    <h2 id="auto-14">4<span style="margin-left: 1em"></span>What recent work has proved with the
     method<span style="margin-left: 1em"></span></h2>
     <p>
-      The audited core below uses a stricter test than a citation search: each
-      paper given its own review both cites the foundational Duke article and
-      uses the controlled Gaussian or Bou&eacute;&ndash;Dupuis formulation in
-      a proof. Papers that mention the method only as background are omitted.
-      The audit follows citations to the Duke paper and the references of
-      verified applications, but the conclusions always require additional
-      analytic, variational, geometric, or dynamical input specific to the
-      model.
+      Alongside the foundational Duke article, the applications below were
+      selected for their use of the controlled Gaussian or
+      Bou&eacute;&ndash;Dupuis formulation in a proof. Papers that mention the
+      method only as background are omitted. Published articles and arXiv-only
+      manuscripts are both included; titles mark the latter as <i>arXiv
+      preprint</i>. This status was checked against the arXiv
+      journal-reference and DOI records on 16 September 2026. The audit
+      follows citations to the Duke paper and the references of verified
+      applications. Each review highlights the model-specific ingredient that
+      makes the control representation effective.
     </p>
-    <h3 id="auto-14">4.1<span style="margin-left: 1em"></span>A thematic map of the literature<span
+    <h3 id="auto-15">4.1<span style="margin-left: 1em"></span>A thematic map of the literature<span
     style="margin-left: 1em"></span></h3>
     <p>
       The literature is best viewed as a branching family rather than a linear
@@ -357,12 +443,12 @@ t \right] .\)
         \(\Gamma\)-convergence can be combined.
       </div>
     </div>
-    <h3 id="auto-15">4.2<span style="margin-left: 1em"></span>Euclidean fields, coupling, and
+    <h3 id="auto-16">4.2<span style="margin-left: 1em"></span>Euclidean fields, coupling, and
     locality<span style="margin-left: 1em"></span></h3>
-    <h4 id="auto-16"><div class="left-tab">
+    <h4 id="auto-17"><div class="left-tab">
       The \(\Phi^4_3\) variational construction 
     </div><div class="right-tab">
-      <font style="font-size: 90.0%">[<a href="#bib-BarashkovGubinelli2020">32</a>]</font><span style="margin-left: 1em"></span>
+      <font style="font-size: 90.0%">[<a href="#bib-BarashkovGubinelli2020">34</a>]</font><span style="margin-left: 1em"></span>
     </div></h4>
     <div class="sf-paper-findings">
       The Laplace transform of the cutoff field is represented as a
@@ -375,10 +461,10 @@ t \right] .\)
       powerful description of the measure; locality, Markov properties,
       infinite-volume uniqueness, and dynamics require further arguments.
     </div>
-    <h4 id="auto-17"><div class="left-tab">
+    <h4 id="auto-18"><div class="left-tab">
       Infinite volume and weak FBSDEs 
     </div><div class="right-tab">
-      <font style="font-size: 90.0%">[<a href="#bib-BarashkovGubinelli2021">24</a>]</font><span style="margin-left: 1em"></span>
+      <font style="font-size: 90.0%">[<a href="#bib-BarashkovGubinelli2021">25</a>]</font><span style="margin-left: 1em"></span>
     </div></h4>
     <div class="sf-paper-findings">
       The variational description is extended to infinite-volume
@@ -391,10 +477,28 @@ t \right] .\)
       polynomial interactions, uniqueness remains tied to stability under
       local perturbations.
     </div>
-    <h4 id="auto-18"><div class="left-tab">
+    <h4 id="auto-19"><div class="left-tab">
+      Sine&ndash;Gordon in infinite volume (arXiv preprint) 
+    </div><div class="right-tab">
+      <font style="font-size: 90.0%">[<a href="#bib-BarashkovSineGordon2022">31</a>]</font><span style="margin-left: 1em"></span>
+    </div></h4>
+    <div class="sf-paper-findings">
+      Barashkov gives a stochastic-control construction of the infinite-volume
+      sine&ndash;Gordon field for \(\beta^2 < 4 \pi\). The variational
+      characterisation of its Laplace transform yields a large-deviation
+      principle and estimates strong enough to establish the
+      Osterwalder&ndash;Schrader axioms and exponential decay of correlations.
+    </div>
+    <div class="sf-paper-outlook">
+      This manuscript uses the optimiser and its Euler&ndash;Lagrange equation
+      as part of the construction, not only to bound a partition function. It
+      shows how the control formulation can reach structural QFT properties
+      once positivity and correlation estimates are supplied.
+    </div>
+    <h4 id="auto-20"><div class="left-tab">
       Multiscale coupling and extrema 
     </div><div class="right-tab">
-      <font style="font-size: 90.0%">[<a href="#bib-barashkovMultiscaleCouplingMaximum2023">23</a>]</font><span style="margin-left: 1em"></span>
+      <font style="font-size: 90.0%">[<a href="#bib-barashkovMultiscaleCouplingMaximum2023">24</a>]</font><span style="margin-left: 1em"></span>
     </div></h4>
     <div class="sf-paper-findings">
       Barashkov, Gunaratnam, and Hofstetter identify an exact correspondence
@@ -408,8 +512,8 @@ t \right] .\)
       merely a numerical value for a Laplace transform. The proof also uses
       model-specific discrete harmonic analysis.
     </div>
-    <h4 id="auto-19"><div class="left-tab">
-      The Markov property on a cylinder 
+    <h4 id="auto-21"><div class="left-tab">
+      The Markov property on a cylinder (arXiv preprint) 
     </div><div class="right-tab">
       <font style="font-size: 90.0%">[<a href="#bib-BarashkovGunaratnam2025">15</a>]</font><span style="margin-left: 1em"></span>
     </div></h4>
@@ -422,12 +526,10 @@ t \right] .\)
       derives spectral information for the associated Hamiltonian.
     </div>
     <div class="sf-paper-outlook">
-      The Markov property is not a formal consequence of a Gibbs density. The
-      proof needs control of boundary fields and sewing, so it is a
-      substantial locality theorem built on top of the variational
-      construction.
+      Control of rough boundary fields makes sewing rigorous and upgrades the
+      variational construction to a locality theorem.
     </div>
-    <h3 id="auto-20">4.3<span style="margin-left: 1em"></span>Focusing measures and sharp thresholds<span
+    <h3 id="auto-22">4.3<span style="margin-left: 1em"></span>Focusing measures and sharp thresholds<span
     style="margin-left: 1em"></span></h3>
     <p>
       In a focusing model the potential is unbounded below. The same
@@ -436,10 +538,10 @@ t \right] .\)
       function; a carefully chosen concentrating drift drives the variational
       value to \(- \infty\) and proves non-normalisability.
     </p>
-    <h4 id="auto-21"><div class="left-tab">
+    <h4 id="auto-23"><div class="left-tab">
       Optimal mass threshold for focusing NLS 
     </div><div class="right-tab">
-      <font style="font-size: 90.0%">[<a href="#bib-ohOptimalIntegrabilityThreshold2022">25</a>]</font><span style="margin-left: 1em"></span>
+      <font style="font-size: 90.0%">[<a href="#bib-ohOptimalIntegrabilityThreshold2022">26</a>]</font><span style="margin-left: 1em"></span>
     </div></h4>
     <div class="sf-paper-findings">
       Oh, Sosoe, and Tolomeo combine the variational formulation with sharp
@@ -451,10 +553,10 @@ t \right] .\)
       focusing energy. The sharp constant comes from the deterministic
       ground-state inequality, not from stochastic control alone.
     </div>
-    <h4 id="auto-22"><div class="left-tab">
+    <h4 id="auto-24"><div class="left-tab">
       Focusing fractional NLS 
     </div><div class="right-tab">
-      <font style="font-size: 90.0%">[<a href="#bib-LiangWangFocusingFractionalNLS2022">26</a>]</font><span style="margin-left: 1em"></span>
+      <font style="font-size: 90.0%">[<a href="#bib-LiangWangFocusingFractionalNLS2022">27</a>]</font><span style="margin-left: 1em"></span>
     </div></h4>
     <div class="sf-paper-findings">
       Liang and Wang apply the variational formula to the mass-critical
@@ -469,7 +571,7 @@ t \right] .\)
       the threshold is fixed by the associated deterministic ground-state
       problem.
     </div>
-    <h4 id="auto-23"><div class="left-tab">
+    <h4 id="auto-25"><div class="left-tab">
       Log-correlated focusing fields 
     </div><div class="right-tab">
       <font style="font-size: 90.0%">[<a href="#bib-ohRemarkGibbsMeasures2024">18</a>]</font><span style="margin-left: 1em"></span>
@@ -485,7 +587,7 @@ t \right] .\)
       only construct it. The chosen control must reproduce the relevant
       concentration profile.
     </div>
-    <h4 id="auto-24"><div class="left-tab">
+    <h4 id="auto-26"><div class="left-tab">
       Hartree-type \(\Phi^4_3\) and a critical transition 
     </div><div class="right-tab">
       <font style="font-size: 90.0%">[<a href="#bib-OhOkamotoTolomeoHartree2024">19</a>]</font><span style="margin-left: 1em"></span>
@@ -502,7 +604,7 @@ t \right] .\)
       variational drift remains the mechanism for deciding whether the
       partition function can be finite.
     </div>
-    <h4 id="auto-25"><div class="left-tab">
+    <h4 id="auto-27"><div class="left-tab">
       The singular \(\Phi^3_3\) measure and its dynamics 
     </div><div class="right-tab">
       <font style="font-size: 90.0%">[<a href="#bib-OhOkamotoTolomeo2021">11</a>]</font><span style="margin-left: 1em"></span>
@@ -519,7 +621,7 @@ t \right] .\)
       distinguishes regimes for the measure, while singular PDE analysis
       supplies the dynamics.
     </div>
-    <h4 id="auto-26"><div class="left-tab">
+    <h4 id="auto-28"><div class="left-tab">
       Harmonic confinement 
     </div><div class="right-tab">
       <font style="font-size: 90.0%">[<a href="#bib-RobertSeongTolomeoWang2025">10</a>]</font><span style="margin-left: 1em"></span>
@@ -536,7 +638,7 @@ t \right] .\)
       estimates for the harmonic oscillator replace Fourier estimates from the
       torus.
     </div>
-    <h4 id="auto-27"><div class="left-tab">
+    <h4 id="auto-29"><div class="left-tab">
       A large-volume focusing phase transition 
     </div><div class="right-tab">
       <font style="font-size: 90.0%">[<a href="#bib-tolomeoPhaseTransitionInvariant2023">1</a>]</font><span style="margin-left: 1em"></span>
@@ -553,7 +655,7 @@ t \right] .\)
       construction. It illustrates how the same control formula detects
       macroscopic concentration and phase selection.
     </div>
-    <h4 id="auto-28"><div class="left-tab">
+    <h4 id="auto-30"><div class="left-tab">
       Grand canonical \(\Phi^3_2\) at the critical chemical potential 
     </div><div class="right-tab">
       <font style="font-size: 90.0%">[<a href="#bib-BarashkovSeongSosoeGrandCanonical2026">8</a>]</font><span style="margin-left: 1em"></span>
@@ -571,7 +673,7 @@ t \right] .\)
       needs optimal inequalities and a genuinely infrared Gaussian-extrema
       argument.
     </div>
-    <h4 id="auto-29"><div class="left-tab">
+    <h4 id="auto-31"><div class="left-tab">
       Exponential NLS Gibbs measures 
     </div><div class="right-tab">
       <font style="font-size: 90.0%">[<a href="#bib-RobertExponentialNLS2024">17</a>]</font><span style="margin-left: 1em"></span>
@@ -589,12 +691,12 @@ t \right] .\)
       proves failure in the focusing case, while coercive estimates strengthen
       probabilistic tails in the defocusing case.
     </div>
-    <h3 id="auto-30">4.4<span style="margin-left: 1em"></span>From construction to invariant
+    <h3 id="auto-32">4.4<span style="margin-left: 1em"></span>From construction to invariant
     dynamics<span style="margin-left: 1em"></span></h3>
-    <h4 id="auto-31"><div class="left-tab">
-      Fractional wave Gibbs dynamics 
+    <h4 id="auto-33"><div class="left-tab">
+      Fractional wave Gibbs dynamics (arXiv preprint) 
     </div><div class="right-tab">
-      <font style="font-size: 90.0%">[<a href="#bib-ForcellaPocovnicu2023">22</a>]</font><span style="margin-left: 1em"></span>
+      <font style="font-size: 90.0%">[<a href="#bib-ForcellaPocovnicu2023">23</a>]</font><span style="margin-left: 1em"></span>
     </div></h4>
     <div class="sf-paper-findings">
       Forcella and Pocovnicu first construct the Gibbs measure for a
@@ -608,10 +710,30 @@ t \right] .\)
       structures. The variational method supplies the probabilistic initial
       ensemble but does not by itself solve the nonlinear wave equation.
     </div>
-    <h4 id="auto-32"><div class="left-tab">
+    <h4 id="auto-34"><div class="left-tab">
+      Fractional hyperbolic \(\Phi^4_3\) (arXiv preprint) 
+    </div><div class="right-tab">
+      <font style="font-size: 90.0%">[<a href="#bib-LiuTzvetkovWangFractionalPhi2023">22</a>]</font><span style="margin-left: 1em"></span>
+    </div></h4>
+    <div class="sf-paper-findings">
+      Liu, Tzvetkov, and Wang construct the fractional \(\Phi^4_3\) measure
+      for every \(\alpha > 1\) with the Barashkov&ndash;Gubinelli variational
+      method. They identify singularity with respect to the Gaussian reference
+      for \(\alpha \leqslant 9 / 8\), then prove almost-sure global
+      well-posedness and invariance for the associated stochastic damped wave
+      equation; above \(9 / 8\) they also prove weak universality.
+    </div>
+    <div class="sf-paper-outlook">
+      The control argument constructs and compares the measures, while
+      second-order expansions and a separate globalisation scheme establish
+      the dynamics. The paper therefore links measure construction,
+      singularity, invariance, and universality without conflating their
+      proofs.
+    </div>
+    <h4 id="auto-35"><div class="left-tab">
       Three-dimensional Hartree wave measure 
     </div><div class="right-tab">
-      <font style="font-size: 90.0%">[<a href="#bib-BringmannHartreeMeasures2022">28</a>]</font><span style="margin-left: 1em"></span>
+      <font style="font-size: 90.0%">[<a href="#bib-BringmannHartreeMeasures2022">29</a>]</font><span style="margin-left: 1em"></span>
     </div></h4>
     <div class="sf-paper-findings">
       Bringmann adapts the Barashkov&ndash;Gubinelli construction to a
@@ -620,15 +742,13 @@ t \right] .\)
       absolute continuity with respect to the Gaussian free field.
     </div>
     <div class="sf-paper-outlook">
-      The stochastic control architecture survives, but the nonlocal
-      interaction requires new multilinear and renormalisation estimates. This
-      measure is then tailored to the invariant wave dynamics developed in the
-      sequel.
+      Nonlocal multilinear and renormalisation estimates adapt the
+      construction to the invariant wave dynamics developed in the sequel.
     </div>
-    <h4 id="auto-33"><div class="left-tab">
+    <h4 id="auto-36"><div class="left-tab">
       Dynamical sine&ndash;Gordon 
     </div><div class="right-tab">
-      <font style="font-size: 90.0%">[<a href="#bib-ohInvariantGibbsDynamics2021">30</a>]</font><span style="margin-left: 1em"></span>
+      <font style="font-size: 90.0%">[<a href="#bib-ohInvariantGibbsDynamics2021">32</a>]</font><span style="margin-left: 1em"></span>
     </div></h4>
     <div class="sf-paper-findings">
       Oh, Robert, Sosoe, and Wang use the variational approach to obtain the
@@ -638,11 +758,11 @@ t \right] .\)
       subcritical regime.
     </div>
     <div class="sf-paper-outlook">
-      This was an early demonstration that the method applies beyond
-      polynomial interactions. The field construction and the dynamical
-      well-posedness remain logically separate steps.
+      This was an early application to a non-polynomial interaction, with the
+      controlled exponential estimate providing the link to hyperbolic
+      dynamics.
     </div>
-    <h4 id="auto-34"><div class="left-tab">
+    <h4 id="auto-37"><div class="left-tab">
       Zakharov&ndash;Yukawa phase transition and dynamics 
     </div><div class="right-tab">
       <font style="font-size: 90.0%">[<a href="#bib-SeongZakharovYukawa2024">16</a>]</font><span style="margin-left: 1em"></span>
@@ -656,11 +776,10 @@ t \right] .\)
       dynamics in a smaller range.
     </div>
     <div class="sf-paper-outlook">
-      This example combines a complex Schr&ouml;dinger field and a real wave
-      field. The control method decides measure construction, while
-      random-operator estimates control the coupled evolution.
+      This example couples a complex Schr&ouml;dinger field to a real wave
+      field; random-operator estimates explain the narrower dynamical range.
     </div>
-    <h4 id="auto-35"><div class="left-tab">
+    <h4 id="auto-38"><div class="left-tab">
       Equilibrium limits for the intermediate long wave equation 
     </div><div class="right-tab">
       <font style="font-size: 90.0%">[<a href="#bib-LiOhZhengILW2025">12</a>, <a href="#bib-ChapoutoLiOhILW2024">21</a>]</font><span style="margin-left: 1em"></span>
@@ -669,10 +788,10 @@ t \right] .\)
       Li, Oh, and Zheng use the Barashkov&ndash;Gubinelli variational approach
       to obtain cutoff-uniform integrability for singular Gibbs densities and
       to pass from intermediate long wave equilibria to Benjamin&ndash;Ono and
-      KdV equilibria in the deep- and shallow-water limits. Chapouto, Li, and
-      Oh extend the strategy to the full hierarchy of higher-order
-      conservation laws, generalised Gibbs measures, and the corresponding
-      invariant dynamics.
+      KdV equilibria in the deep- and shallow-water limits. In an arXiv-only
+      sequel, Chapouto, Li, and Oh extend the strategy to the full hierarchy
+      of higher-order conservation laws, generalised Gibbs measures, and the
+      corresponding invariant dynamics.
     </div>
     <div class="sf-paper-outlook">
       Here the method controls a family of measures whose Gaussian references
@@ -681,7 +800,7 @@ t \right] .\)
       deterministic convergence of the flows supply the model-specific
       structure.
     </div>
-    <h3 id="auto-36">4.5<span style="margin-left: 1em"></span>Quasi-invariance and transported Gaussian
+    <h3 id="auto-39">4.5<span style="margin-left: 1em"></span>Quasi-invariance and transported Gaussian
     measures<span style="margin-left: 1em"></span></h3>
     <p>
       Invariance means that an evolution leaves a measure unchanged.
@@ -693,25 +812,42 @@ t \right] .\)
       says that the Gaussian measure is invariant.
     </p>
     <p>
-      The recurring proof architecture starts with a finite-dimensional flow
-      and its density
+      For a smooth, invertible finite-dimensional flow generated by \(b_N\),
+      the transported density satisfies
     </p>
     <div class="sf-wide-equation">
       <center>
         \(\displaystyle f^N_t = \frac{\mathrm{d} (\Phi^N_t)_{\#}
         \mu_N}{\mathrm{d} \mu_N}, \qquad \log
-f^N_t = \int_0^t Q_N (\Phi^N_{-
-        s} u) \mathrm{d} s.\)
+f^N_t (u) = \int_0^t Q_N
+        (\Phi^N_{- s} u) \mathrm{d} s.\)
       </center>
     </div>
     <p>
-      Here \(Q_N\) is the logarithmic divergence of the vector field relative
-      to the Gaussian law. The difficult step is to keep \(f^N_t\) uniformly
-      integrable as \(N \rightarrow \infty\). A Bou&eacute;&ndash;Dupuis
-      estimate converts exponential moments of the time-integrated \(Q_N\)
-      into a supremum over Cameron&ndash;Martin shifts. Model-specific
-      smoothing, modified energies, or normal forms must then absorb the
-      shift. Uniform \(L^p\) bounds give compactness of the densities;
+      Fix the sign convention by writing \(\mu_N (\mathrm{d} u) = \rho_N (u)
+      \mathrm{d} u\) and defining
+    </p>
+    <div class="sf-wide-equation">
+      <center>
+        \(\displaystyle Q_N = -\operatorname{div}_{\mu_N} b_N =
+        -\operatorname{div}b_N - b_N \cdot
+\nabla \log \rho_N .\)
+      </center>
+    </div>
+    <p>
+      Thus \(Q_N\) is the <i>negative</i> divergence relative to the reference
+      law. For example, translation \(\Phi_t (u) = u + t\) of a standard
+      Gaussian gives \(Q (u) = u\) and \(\log f_t (u) = tu - t^2 / 2\),
+      confirming the sign. This deterministic change-of-variables formula does
+      not directly describe a noise-averaged stochastic flow.
+    </p>
+    <p>
+      The difficult step is to keep \(f^N_t\) uniformly integrable as \(N
+      \rightarrow \infty\). A Bou&eacute;&ndash;Dupuis estimate converts
+      exponential moments of the time-integrated \(Q_N\) into a supremum over
+      Cameron&ndash;Martin shifts. Model-specific smoothing, modified
+      energies, or normal forms must then absorb the shift. Uniform \(L^p\)
+      bounds for some \(p > 1\) give weak compactness of the densities;
       convergence of the truncated flows identifies the limit. For
       deterministic groups, the reverse flow usually supplies the converse
       absolute-continuity statement.
@@ -722,7 +858,7 @@ f^N_t = \int_0^t Q_N (\Phi^N_{-
       does not construct the underlying flow, derive the density formula, or
       by itself globalise a local solution.
     </div>
-    <h4 id="auto-37"><div class="left-tab">
+    <h4 id="auto-40"><div class="left-tab">
       Negative-regularity fractional NLS 
     </div><div class="right-tab">
       <font style="font-size: 90.0%">[<a href="#bib-ForlanoTolomeoFNLS2025">13</a>]</font><span style="margin-left: 1em"></span>
@@ -742,7 +878,7 @@ f^N_t = \int_0^t Q_N (\Phi^N_{-
       smoothing, probabilistic local theory, and a Bourgain-type iteration are
       all essential to the globalisation argument.
     </div>
-    <h4 id="auto-38"><div class="left-tab">
+    <h4 id="auto-41"><div class="left-tab">
       A stochastic wave flow 
     </div><div class="right-tab">
       <font style="font-size: 90.0%">[<a href="#bib-ForlanoTolomeoStochasticWave2026">4</a>]</font><span style="margin-left: 1em"></span>
@@ -764,7 +900,7 @@ f^N_t = \int_0^t Q_N (\Phi^N_{-
     <p>
       
     </p>
-    <h4 id="auto-39"><div class="left-tab">
+    <h4 id="auto-42"><div class="left-tab">
       Critical-dispersion BO&ndash;BBM 
     </div><div class="right-tab">
       <font style="font-size: 90.0%">[<a href="#bib-ForlanoBOBBM2026">5</a>]</font><span style="margin-left: 1em"></span>
@@ -785,7 +921,7 @@ f^N_t = \int_0^t Q_N (\Phi^N_{-
     <p>
       
     </p>
-    <h4 id="auto-40"><div class="left-tab">
+    <h4 id="auto-43"><div class="left-tab">
       Quantitative quasi-invariance below the energy level 
     </div><div class="right-tab">
       <font style="font-size: 90.0%">[<a href="#bib-KnezevitchQuasiInvariance2026">3</a>]</font><span style="margin-left: 1em"></span>
@@ -804,12 +940,12 @@ f^N_t = \int_0^t Q_N (\Phi^N_{-
       derivative generated by a nonlinear flow. Resonance analysis and local
       well-posedness remain indispensable.
     </div>
-    <h3 id="auto-41">4.6<span style="margin-left: 1em"></span>Free energy, metastability, and new
+    <h3 id="auto-44">4.6<span style="margin-left: 1em"></span>Free energy, metastability, and new
     geometric energies<span style="margin-left: 1em"></span></h3>
-    <h4 id="auto-42"><div class="left-tab">
+    <h4 id="auto-45"><div class="left-tab">
       Low-temperature phase segregation for \(\phi^4_3\) 
     </div><div class="right-tab">
-      <font style="font-size: 90.0%">[<a href="#bib-chandraPhaseTransitionsPhi2022">27</a>]</font><span style="margin-left: 1em"></span>
+      <font style="font-size: 90.0%">[<a href="#bib-chandraPhaseTransitionsPhi2022">28</a>]</font><span style="margin-left: 1em"></span>
     </div></h4>
     <div class="sf-paper-findings">
       Chandra, Gunaratnam, and Weber separate coarse and ultraviolet scales
@@ -824,7 +960,7 @@ f^N_t = \int_0^t Q_N (\Phi^N_{-
       positivity, chessboard estimates, and geometric contour arguments
       provide the macroscopic phase information.
     </div>
-    <h4 id="auto-43"><div class="left-tab">
+    <h4 id="auto-46"><div class="left-tab">
       Nonlocal tensor field theories 
     </div><div class="right-tab">
       <font style="font-size: 90.0%">[<a href="#bib-ChandraFerdinandTensor2026">7</a>]</font><span style="margin-left: 1em"></span>
@@ -842,7 +978,7 @@ f^N_t = \int_0^t Q_N (\Phi^N_{-
       Random-operator and stranded-graph estimates replace the local product
       estimates of the original model.
     </div>
-    <h4 id="auto-44"><div class="left-tab">
+    <h4 id="auto-47"><div class="left-tab">
       Infinite-volume free energy and collapse of \(\Phi^3_2\) 
     </div><div class="right-tab">
       <font style="font-size: 90.0%">[<a href="#bib-SeongSosoePhiThreeLargeDeviations2026">2</a>]</font><span style="margin-left: 1em"></span>
@@ -859,7 +995,7 @@ f^N_t = \int_0^t Q_N (\Phi^N_{-
       supplies ultraviolet stability and a variational free energy, while the
       thermodynamic analysis identifies the macroscopic rate function.
     </div>
-    <h4 id="auto-45"><div class="left-tab">
+    <h4 id="auto-48"><div class="left-tab">
       Transition-state theory for hyperbolic \(\phi^4\) 
     </div><div class="right-tab">
       <font style="font-size: 90.0%">[<a href="#bib-BarashkovLaarneTransitionState2026">9</a>]</font><span style="margin-left: 1em"></span>
@@ -876,8 +1012,8 @@ f^N_t = \int_0^t Q_N (\Phi^N_{-
       representation enters a quantitative metastable asymptotic. Dynamical
       recrossing still requires a separate analysis.
     </div>
-    <h4 id="auto-46"><div class="left-tab">
-      An Aviles&ndash;Giga Gibbs measure 
+    <h4 id="auto-49"><div class="left-tab">
+      An Aviles&ndash;Giga Gibbs measure (arXiv preprint) 
     </div><div class="right-tab">
       <font style="font-size: 90.0%">[<a href="#bib-DeuschelThierbachZwicknaglAvilesGiga2026">6</a>]</font><span style="margin-left: 1em"></span>
     </div></h4>
@@ -893,7 +1029,7 @@ f^N_t = \int_0^t Q_N (\Phi^N_{-
       standard scalar polynomial Euclidean fields: derivative interactions and
       vectorial renormalisation can also fit the control framework.
     </div>
-    <h2 id="auto-47">5<span style="margin-left: 1em"></span>Capabilities and limits<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-50">5<span style="margin-left: 1em"></span>Capabilities and limits<span style="margin-left: 1em"></span></h2>
     <div class="sf-status-grid">
       <div class="sf-status-card sf-status-rigorous">
         <div class="sf-status-label">
@@ -945,7 +1081,7 @@ f^N_t = \int_0^t Q_N (\Phi^N_{-
         </p>
       </li>
     </ol>
-    <h2 id="auto-48">6<span style="margin-left: 1em"></span>Current mathematical directions<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-51">6<span style="margin-left: 1em"></span>Current mathematical directions<span style="margin-left: 1em"></span></h2>
     <p>
       The recent literature suggests several precise next steps: stability and
       uniqueness for polynomial wFBSDEs in infinite volume; boundary and
@@ -964,7 +1100,7 @@ f^N_t = \int_0^t Q_N (\Phi^N_{-
       scale-dependent couplings&ndash;while making explicit which genuinely
       field-theoretic properties still require new ideas.
     </div>
-    <h2 id="auto-49">Related pages<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-52">Related pages<span style="margin-left: 1em"></span></h2>
     <p>
       See the <a href="qft-euclidean-qft.html">QFT and Euclidean-QFT overview</a> for Markov fields
       and reconstruction, the <a href="stochastic-quantisation.html">stochastic- quantisation
@@ -972,7 +1108,7 @@ f^N_t = \int_0^t Q_N (\Phi^N_{-
       stochastic-quantisation literature</a>, and the <a href="wilson-ito.html">Wilson&ndash;Ito
       page</a> for a complementary scale-martingale viewpoint.
     </p>
-    <h2 id="auto-50">Bibliography<span style="margin-left: 1em"></span></h2>
+    <h2 id="auto-53">Bibliography<span style="margin-left: 1em"></span></h2>
     <div class="compact-block" style="text-indent: 0em">
       <font style="font-size: 84.0%"><dl>
         <p>
@@ -1252,6 +1388,18 @@ f^N_t = \int_0^t Q_N (\Phi^N_{-
           </dt>
           <dd>
             <p>
+              <a id="bib-LiuTzvetkovWangFractionalPhi2023"></a>R.&nbsp;Liu, N.&nbsp;Tzvetkov, and Y.&nbsp;Wang.
+              Existence, uniqueness, and universality of global dynamics for
+              the fractional hyperbolic \(\Phi^4_3\)-Model. 2023. <a href="https://doi.org/10.48550/arXiv.2311.00543">10.48550/arXiv.2311.00543</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[23]  </strong>
+          </dt>
+          <dd>
+            <p>
               <a id="bib-ForcellaPocovnicu2023"></a>L.&nbsp;Forcella and O.&nbsp;Pocovnicu. Invariant
               Gibbs dynamics for two-dimensional fractional wave equations in
               negative Sobolev spaces. 2023. <a href="https://doi.org/10.48550/arXiv.2306.07857">10.48550/arXiv.2306.07857</a>
@@ -1260,7 +1408,7 @@ f^N_t = \int_0^t Q_N (\Phi^N_{-
         </p>
         <p>
           <dt>
-            <strong>[23]  </strong>
+            <strong>[24]  </strong>
           </dt>
           <dd>
             <p>
@@ -1273,7 +1421,7 @@ f^N_t = \int_0^t Q_N (\Phi^N_{-
         </p>
         <p>
           <dt>
-            <strong>[24]  </strong>
+            <strong>[25]  </strong>
           </dt>
           <dd>
             <p>
@@ -1286,7 +1434,7 @@ f^N_t = \int_0^t Q_N (\Phi^N_{-
         </p>
         <p>
           <dt>
-            <strong>[25]  </strong>
+            <strong>[26]  </strong>
           </dt>
           <dd>
             <p>
@@ -1299,7 +1447,7 @@ f^N_t = \int_0^t Q_N (\Phi^N_{-
         </p>
         <p>
           <dt>
-            <strong>[26]  </strong>
+            <strong>[27]  </strong>
           </dt>
           <dd>
             <p>
@@ -1311,7 +1459,7 @@ f^N_t = \int_0^t Q_N (\Phi^N_{-
         </p>
         <p>
           <dt>
-            <strong>[27]  </strong>
+            <strong>[28]  </strong>
           </dt>
           <dd>
             <p>
@@ -1324,7 +1472,7 @@ f^N_t = \int_0^t Q_N (\Phi^N_{-
         </p>
         <p>
           <dt>
-            <strong>[28]  </strong>
+            <strong>[29]  </strong>
           </dt>
           <dd>
             <p>
@@ -1337,7 +1485,7 @@ f^N_t = \int_0^t Q_N (\Phi^N_{-
         </p>
         <p>
           <dt>
-            <strong>[29]  </strong>
+            <strong>[30]  </strong>
           </dt>
           <dd>
             <p>
@@ -1349,7 +1497,18 @@ f^N_t = \int_0^t Q_N (\Phi^N_{-
         </p>
         <p>
           <dt>
-            <strong>[30]  </strong>
+            <strong>[31]  </strong>
+          </dt>
+          <dd>
+            <p>
+              <a id="bib-BarashkovSineGordon2022"></a>N.&nbsp;Barashkov. A stochastic control approach to
+              sine&ndash;Gordon EQFT. 2022. <a href="https://doi.org/10.48550/arXiv.2203.06626">10.48550/arXiv.2203.06626</a>
+            </p>
+          </dd>
+        </p>
+        <p>
+          <dt>
+            <strong>[32]  </strong>
           </dt>
           <dd>
             <p>
@@ -1363,7 +1522,7 @@ f^N_t = \int_0^t Q_N (\Phi^N_{-
         </p>
         <p>
           <dt>
-            <strong>[31]  </strong>
+            <strong>[33]  </strong>
           </dt>
           <dd>
             <p>
@@ -1375,7 +1534,7 @@ f^N_t = \int_0^t Q_N (\Phi^N_{-
         </p>
         <p>
           <dt>
-            <strong>[32]  </strong>
+            <strong>[34]  </strong>
           </dt>
           <dd>
             <p>
@@ -1387,7 +1546,7 @@ f^N_t = \int_0^t Q_N (\Phi^N_{-
         </p>
         <p>
           <dt>
-            <strong>[33]  </strong>
+            <strong>[35]  </strong>
           </dt>
           <dd>
             <p>

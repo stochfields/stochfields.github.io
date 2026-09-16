@@ -22,6 +22,7 @@
   [<hlink|QFT/EQFT|./qft-euclidean-qft.tm>]
   [<hlink|SQ foundations|./stochastic-quantisation.tm>]
   [<hlink|SQ literature|./stochastic-quantisation-literature.tm>]
+  [<hlink|complex Langevin / thimbles|./complex-langevin-thimbles.tm>]
   [<hlink|Wilson--Ito|./wilson-ito.tm>]
   [<hlink|variational method|./variational-method.tm>]
   [<hlink|probabilistic QFT|./probabilistic-qft.tm>]

@@ -12,6 +12,10 @@
 
   <hrule>
 
+  <notes-entry|programme/programme.tm|The StochFields programme|A general
+  introduction to the programme, its research strands, and the thematic
+  reviews that develop each topic.|Wed Sep 16 09:26:19 2026 UTC>
+
   <notes-entry|programme/wilson-ito.tm|Stochastic observables and Wilson--Itô
   diffusions|An introduction to stochastic observables: martingales indexed
   by resolution, their local products, and the scale diffusions proposed to
@@ -33,10 +37,6 @@
   quantum fields|How Euclidean random fields can give rise to quantum fields:
   analytic continuation, reflection positivity, spatial Markov properties,
   and the geometry of cutting and gluing.|Wed Sep 16 09:12:25 2026 UTC>
-
-  <notes-entry|programme/programme.tm|The StochFields programme|A general
-  introduction to the programme, its research strands, and the thematic
-  reviews that develop each topic.|Wed Sep 16 09:12:25 2026 UTC>
 
   <notes-entry|programme/probabilistic-qft.tm|Probabilistic QFT|A selective
   map beyond stochastic quantisation: Liouville CFT, Toda theory, Liouville

@@ -1,6 +1,6 @@
 <TeXmacs|2.1.4>
 
-<style|<tuple|notes|notes-meta>>
+<style|<tuple|notes|stochfields|notes-meta>>
 
 <\body>
   <\hide-preamble>
@@ -22,7 +22,7 @@
 
   <notes-header>
 
-  <html-div-class|sf-wide-banner|<image|../../resources/stochfields-bibliography-hero.png|48em|||>>
+  <sf-wide-banner|<image|../../resources/stochfields-bibliography-hero.png|48em|||>>
 
   <chapter*|Bibliography>
 

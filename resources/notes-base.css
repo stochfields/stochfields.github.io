@@ -496,6 +496,115 @@ a:active, a:focus, a:hover {
     padding: 1.25rem 1.4rem;
 }
 
+.sf-pi-profile {
+    background: linear-gradient(135deg, #f8f4ed, #eef3f7);
+    border: 1px solid #d9d2dc;
+    border-left: 0.3rem solid var(--color-accent);
+    border-radius: 0.55rem;
+    box-shadow: 0 0.4rem 1.2rem rgba(42, 48, 61, 0.06);
+    margin: 1.2rem 0 2.5rem;
+    padding: 1.1rem 1.3rem;
+}
+
+.sf-pi-name {
+    font-family: var(--title-family);
+    font-size: 1.28rem;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 0.25rem;
+}
+
+.sf-pi-role {
+    color: #334155;
+    font-weight: 700;
+    line-height: 1.45;
+    margin-bottom: 0.45rem;
+}
+
+.sf-pi-bio {
+    color: #44505f;
+    line-height: 1.55;
+}
+
+.sf-people-grid {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 1.75rem 0 3rem;
+}
+
+.sf-person-card {
+    align-items: start;
+    background: linear-gradient(145deg, #fbfaf7, var(--color-pale));
+    border: 1px solid #ddd7df;
+    border-radius: 0.55rem;
+    box-shadow: 0 0.4rem 1.2rem rgba(42, 48, 61, 0.06);
+    display: grid;
+    gap: 0.95rem;
+    grid-template-columns: 5.25rem minmax(0, 1fr);
+    padding: 1rem;
+}
+
+.sf-person-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+}
+
+.sf-person-photo {
+    background: #e7e2e9;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px #cbc2d0, 0 0.35rem 0.9rem rgba(48, 45, 65, 0.16);
+    height: 5.25rem;
+    overflow: hidden;
+    width: 5.25rem;
+}
+
+.sf-person-photo img {
+    display: block;
+    height: 100%;
+    margin: 0;
+    max-width: none;
+    object-fit: cover;
+    object-position: center 28%;
+    width: 100%;
+}
+
+.sf-person-photo img[src$="andreas-koller.jpg"] {
+    height: 150%;
+    transform: translateX(-33%);
+    width: 150%;
+}
+
+.sf-person-copy {
+    min-width: 0;
+}
+
+.sf-person-name {
+    font-family: var(--title-family);
+    font-size: 1.08rem;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 0.2rem;
+}
+
+.sf-person-role {
+    color: #334155;
+    font-size: 0.92rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.sf-person-bio {
+    color: #44505f;
+    font-size: 0.93rem;
+    line-height: 1.48;
+    margin-top: 0.45rem;
+}
+
+.sf-person-card p {
+    margin: 0;
+}
+
 .sf-grid {
     display: grid;
     gap: 1rem;
@@ -584,6 +693,14 @@ a:active, a:focus, a:hover {
 
     .sf-grid {
         grid-template-columns: 1fr;
+    }
+
+    .sf-people-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sf-person-card:last-child:nth-child(odd) {
+        grid-column: auto;
     }
 
     .sf-grid .sf-card:last-child:nth-child(odd) {

@@ -1,6 +1,6 @@
 <TeXmacs|2.1.4>
 
-<style|<tuple|notes|html-font-size|notes-meta>>
+<style|<tuple|notes|html-font-size|stochfields|notes-meta>>
 
 <\body>
   <\hide-preamble>
@@ -9,7 +9,7 @@
 
   <notes-header>
 
-  <html-div-class|sf-wide-banner|<image|../../resources/wilson-ito/resolution-observers.png|48em|||>>
+  <sf-wide-banner|<image|../../resources/wilson-ito/resolution-observers.png|48em|||>>
 
   <chapter*|Stochastic observables and Wilson--Itô diffusions>
 
@@ -17,22 +17,22 @@
   indexed by resolution, their local products, and the scale diffusions
   proposed to construct them.>
 
-  <html-div-class|sf-callout|<with|font-series|bold|Audience and notation.>
-  This advanced guide assumes conditional expectation, stochastic calculus,
-  and the Gaussian free field. A <WIDE> is abbreviated WIDE; RG means
-  renormalisation group; and FBSDE means forward--backward stochastic
-  differential equation. Resolution <math|a> increases from coarse to fine,
-  <math|\<cal-F\><rsub|a>> is the corresponding filtration,
-  <math|\<bbb-E\><rsub|a><around|[|\<cdot\>|]>> means conditional expectation
-  given <math|\<cal-F\><rsub|a>>, and <math|A<rsub|a>> is the local averaging
-  family. Readers new to the Euclidean setting may begin with <notes-link|QFT
-  and Euclidean QFT|qft-euclidean-qft.tm> and <notes-link|stochastic
+  <sf-callout|<with|font-series|bold|Audience and notation.> This advanced
+  guide assumes conditional expectation, stochastic calculus, and the
+  Gaussian free field. A <WIDE> is abbreviated WIDE; RG means renormalisation
+  group; and FBSDE means forward--backward stochastic differential equation.
+  Resolution <math|a> increases from coarse to fine, <math|\<cal-F\><rsub|a>>
+  is the corresponding filtration, <math|\<bbb-E\><rsub|a><around|[|\<cdot\>|]>>
+  means conditional expectation given <math|\<cal-F\><rsub|a>>, and
+  <math|A<rsub|a>> is the local averaging family. Readers new to the
+  Euclidean setting may begin with <notes-link|QFT and Euclidean
+  QFT|qft-euclidean-qft.tm> and <notes-link|stochastic
   quantisation|stochastic-quantisation.tm>.>
 
-  <html-div-class|sf-wide-lede|Wilson's scale-by-scale description of a field
-  meets It\<#00F4\>'s calculus of drift and fluctuation. Rather than starting
-  only from a limiting law, the observable viewpoint asks how predictions
-  change as finer information is revealed. Martingale consistency and spatial
+  <sf-wide-lede|Wilson's scale-by-scale description of a field meets
+  It\<#00F4\>'s calculus of drift and fluctuation. Rather than starting only
+  from a limiting law, the observable viewpoint asks how predictions change
+  as finer information is revealed. Martingale consistency and spatial
   locality give this idea a mathematical form.>
 
   This guide follows the manuscript of Bailleul, Chevyrev, and Gubinelli
@@ -42,15 +42,15 @@
   diffusion with nonlocal conditional forces is central; the framework is not
   a general construction theorem for Euclidean fields.
 
-  <html-div-class|sf-message-grid|<html-div-class|sf-message-card|<html-div-class|sf-message-number|01><with|font-series|bold|Keep
+  <sf-message-grid|<sf-message-card|<sf-message-number|01><with|font-series|bold|Keep
   the information flow><new-line>The terminal law is important, but it hides
   how local information is revealed and reorganised across
-  scales.><html-div-class|sf-message-card|<html-div-class|sf-message-number|02><with|font-series|bold|Observables
+  scales.><sf-message-card|<sf-message-number|02><with|font-series|bold|Observables
   are martingales><new-line>A physical observable is a family of compatible
-  predictions, one at every finite resolution.><html-div-class|sf-message-card|<html-div-class|sf-message-number|03><with|font-series|bold|Renormalisation
+  predictions, one at every finite resolution.><sf-message-card|<sf-message-number|03><with|font-series|bold|Renormalisation
   is compensation><new-line>Nonlinear local observables need precisely the
   counterterms that cancel the drift created by finer
-  fluctuations.><html-div-class|sf-message-card|<html-div-class|sf-message-number|04><with|font-series|bold|RG
+  fluctuations.><sf-message-card|<sf-message-number|04><with|font-series|bold|RG
   becomes dynamics><new-line>A local scale diffusion turns Wilsonian
   coarse-graining into a stochastic evolution with force and innovation.>>
 
@@ -62,7 +62,7 @@
   <math|\<cal-F\><around|(|U|)>> attached to regions <math|U>, while keeping
   in mind that the Markov property must be proved for a given model.
 
-  <html-div-class|sf-slide-figure|<image|../../resources/wilson-ito/markov-process-field.png|46em|||><html-div-class|sf-slide-caption|A
+  <sf-slide-figure|<image|../../resources/wilson-ito/markov-process-field.png|46em|||><sf-slide-caption|A
   time slice for a Markov process and a boundary for a Markov field play the
   same screening role.>>
 
@@ -78,7 +78,7 @@
   <math|\<cal-O\>=<around|(|\<cal-O\><rsub|a>|)><rsub|a\<gtr\>0>> whose
   predictions agree under conditional expectation:
 
-  <html-div-class|sf-wide-equation|<\equation*>
+  <sf-wide-equation|<\equation*>
     \<cal-O\><rsub|b>=\<bbb-E\><around|[|\<cal-O\><rsub|a><mid|\|>\<cal-F\><rsub|b>|]>,
     <space|1em>0\<leqslant\>b\<leqslant\>a.
   </equation*>>
@@ -90,7 +90,7 @@
   on the <math|a<rsup|-1>>-enlargement of <math|U>, for all sufficiently
   large <math|a>, and
 
-  <html-div-class|sf-wide-equation|<\equation*>
+  <sf-wide-equation|<\equation*>
     \<bbb-E\><around|[|<around*|\||\<cal-O\><rsub|a>-G<rsup|\<cal-O\>><rsub|a><around|(|\<varphi\><rsub|a>|)>|\|>|]>
     \<longrightarrow\>0<space|1em><text|as><space|1em>a\<longrightarrow\>\<infty\>.
   </equation*>>
@@ -113,7 +113,7 @@
   Every integrable terminal functional gives a
   <with|font-shape|italic|closed> observable,
 
-  <html-div-class|sf-wide-equation|<\equation*>
+  <sf-wide-equation|<\equation*>
     \<cal-O\><rsub|a><rsup|F>=\<bbb-E\><around|[|F<around|(|\<varphi\><rsub|\<infty\>>|)><mid|\|>\<cal-F\><rsub|a>|]>.
   </equation*>>
 
@@ -122,7 +122,7 @@
   generally a semimartingale, not an observable. For a finite terminal scale
   <math|A>, define the tail averaging operator and its compensated field by
 
-  <html-div-class|sf-wide-equation|<\equation*>
+  <sf-wide-equation|<\equation*>
     \<cal-A\><rsub|A,a>=<big|int><rsub|a><rsup|A>A<rsub|b><frac|\<mathd\>b|b>,
     <space|1em>\<Phi\><rsub|a><rsup|A>=\<varphi\><rsub|a>
     +\<cal-A\><rsub|A,a><around|(|f<rsub|a>|)>.
@@ -143,7 +143,7 @@
   quadratic-variation drift. Wick subtraction cancels it. Writing Wick powers
   with colons, the simplest example is
 
-  <html-div-class|sf-wide-equation|<\equation*>
+  <sf-wide-equation|<\equation*>
     <around|:|X<rsub|a><around|(|x|)><rsup|n>|:>, <space|1em>n\<geqslant\>1,
     <space|1em><around|:|X<rsub|a><around|(|x|)><rsup|2>|:>
     =X<rsub|a><around|(|x|)><rsup|2>-G<rsub|a><around|(|0|)>.
@@ -154,7 +154,7 @@
   <math|\<bbb-X\><rsup|(n)>(x)>. Its observable product at separated points
   has correlation
 
-  <html-div-class|sf-wide-equation|<\equation*>
+  <sf-wide-equation|<\equation*>
     <around|\<langle\>|\<bbb-X\><rsup|(n)><around|(|x|)>
     \<ast\>\<bbb-X\><rsup|(n)><around|(|y|)>|\<rangle\>>
     =n!<around|(|G<rsub|\<infty\>><around|(|x-y|)>|)><rsup|n>,
@@ -163,14 +163,14 @@
 
   The exponential local observables are
 
-  <html-div-class|sf-wide-equation|<\equation*>
+  <sf-wide-equation|<\equation*>
     \<bbb-E\><rsub|a><rsup|r><around|(|x|)>=exp<around|(|rX<rsub|a><around|(|x|)>-
     <frac|r<rsup|2>|2>G<rsub|a><around|(|0|)>|)>,<space|1em>r\<in\>\<bbb-C\>,
   </equation*>>
 
   and, again for separated points,
 
-  <html-div-class|sf-wide-equation|<\equation*>
+  <sf-wide-equation|<\equation*>
     <around|\<langle\>|\<bbb-E\><rsup|r<rsub|1>><around|(|x|)>\<ast\>
     \<bbb-E\><rsup|r<rsub|2>><around|(|y|)>|\<rangle\>>
     =exp<around|(|r<rsub|1>r<rsub|2>G<rsub|\<infty\>><around|(|x-y|)>|)>.
@@ -187,13 +187,13 @@
   <math|X<rsub|a><rsup|Q>> be the Gaussian scale field and define the
   effective potential
 
-  <html-div-class|sf-wide-equation|<\equation*>
+  <sf-wide-equation|<\equation*>
     V<rsub|a><around|(|\<psi\>|)>=-log \<bbb-E\><around|[|exp<around|(|-V<rsub|\<infty\>><around|(|\<psi\>+X<rsub|\<infty\>><rsup|Q>-X<rsub|a><rsup|Q>|)>|)>|]>.
   </equation*>>
 
   Then the normalised density process
 
-  <html-div-class|sf-wide-equation|<\equation*>
+  <sf-wide-equation|<\equation*>
     Z<rsub|a>=<frac|exp<around|(|-V<rsub|a><around|(|X<rsub|a><rsup|Q>|)>|)>|
     \<bbb-E\><around|[|exp<around|(|-V<rsub|\<infty\>><around|(|X<rsub|\<infty\>><rsup|Q>|)>|)>|]>>
     =<frac|\<bbb-E\><rsub|a><around|[|exp<around|(|-V<rsub|\<infty\>><around|(|X<rsub|\<infty\>><rsup|Q>|)>|)>|]>|
@@ -213,7 +213,7 @@
   martingale. Under the manuscript's covariation and integrability
   hypotheses, that martingale is
 
-  <html-div-class|sf-wide-equation|<\equation*>
+  <sf-wide-equation|<\equation*>
     <around|(|\<cal-O\><rsup|1>\<ast\>\<cal-O\><rsup|2>|)><rsub|a>
     =\<cal-O\><rsub|a><rsup|1>\<cal-O\><rsub|a><rsup|2>
     +\<bbb-E\><rsub|a><around|[|<big|int><rsub|a><rsup|\<infty\>>
@@ -228,7 +228,7 @@
   A particularly geometric Gaussian example is the renormalised
   <math|U<around|(|1|)>> observable
 
-  <html-div-class|sf-wide-equation|<\equation*>
+  <sf-wide-equation|<\equation*>
     \<bbb-U\><rsub|a><rsup|\<beta\>><around|(|x|)>=exp<around|(|i\<beta\>X<rsub|a><around|(|x|)>
     +<frac|\<beta\><rsup|2>|2>G<rsub|a><around|(|0|)>|)>.
   </equation*>>
@@ -239,7 +239,7 @@
   rather than one. In this precise sense the renormalised observable takes
   values in a scale-dependent target circle.
 
-  <html-div-class|sf-slide-figure|<image|../../resources/wilson-ito/locality-markov-ope.png|46em|||><html-div-class|sf-slide-caption|Locality
+  <sf-slide-figure|<image|../../resources/wilson-ito/locality-markov-ope.png|46em|||><sf-slide-caption|Locality
   places observables in a region; spatial Markov screening isolates the
   boundary state; shrinking the region leads naturally toward an
   operator-product expansion.>>
@@ -249,7 +249,7 @@
   Now treat resolution itself as the time variable of a diffusion. A
   Wilson--Itô differential equation, abbreviated WIDE, has the form
 
-  <html-div-class|sf-wide-equation|<\equation*>
+  <sf-wide-equation|<\equation*>
     \<mathd\>\<varphi\><rsub|a>=A<rsub|a><around|(|f<rsub|a>|)>
     <frac|\<mathd\>a|a>+A<rsub|a><rsup|1/2>\<sigma\><rsub|a>
     <frac|\<mathd\>W<rsub|a>|<sqrt|a>>.
@@ -288,14 +288,14 @@
   form <math|\<mathd\><wide|\<varphi\>|^><rsub|t>=<wide|A|^><rsub|t><wide|f|^><rsub|t>\<mathd\>t
   +<wide|A|^><rsub|t><rsup|1/2><wide|\<sigma\>|^><rsub|t>\<mathd\>B<rsub|t>>.
 
-  <html-div-class|sf-slide-figure|<image|../../resources/wilson-ito/drift-innovation.png|46em|||><html-div-class|sf-slide-caption|The
+  <sf-slide-figure|<image|../../resources/wilson-ito/drift-innovation.png|46em|||><sf-slide-caption|The
   predictable drift reaches the centre of the conditional cloud; the
   martingale innovation is the centred fluctuation around it.>>
 
-  <html-div-class|sf-wide-principle|<html-div-class|sf-wide-principle-part|<html-div-class|sf-wide-principle-label|Wilson><with|font-series|bold|Integrate
+  <sf-wide-principle|<sf-wide-principle-part|<sf-wide-principle-label|Wilson><with|font-series|bold|Integrate
   information scale by scale.><new-line>Local averaging determines which
   spatial structures are visible at resolution
-  <math|a>.><html-div-class|sf-wide-principle-part|<html-div-class|sf-wide-principle-label|Itô><with|font-series|bold|Enforce
+  <math|a>.><sf-wide-principle-part|<sf-wide-principle-label|Itô><with|font-series|bold|Enforce
   exact stochastic compensation.><new-line>Drift and quadratic variation
   determine which scale-dependent quantities are genuine observables.>>
 
@@ -304,7 +304,7 @@
   For the WIDE displayed above, the full generator acting on a sufficiently
   regular scale-dependent functional <math|F<rsub|a>> is
 
-  <html-div-class|sf-wide-equation|<\equation*>
+  <sf-wide-equation|<\equation*>
     \<cal-L\><rsub|a>F=\<partial\><rsub|a>F +<frac|1|a>D
     F<around|[|A<rsub|a><around|(|f<rsub|a>|)>|]>
     +<frac|1|2a>Tr<rsub|L<rsup|2>><around|[|A<rsub|a><rsup|1/2>
@@ -314,7 +314,7 @@
   Thus a Markovian germ <math|G<rsub|a><around|(|\<varphi\><rsub|a>|)>> is an
   local martingale when
 
-  <html-div-class|sf-wide-equation|<\equation*>
+  <sf-wide-equation|<\equation*>
     \<cal-L\><rsub|a>G<rsub|a>=0.
   </equation*>>
 
@@ -324,7 +324,7 @@
   observable need not equal its germ at finite scale. For a coherent germ,
   the remainder is instead given, under the required integrability, by
 
-  <html-div-class|sf-wide-equation|<\equation*>
+  <sf-wide-equation|<\equation*>
     R<rsup|\<cal-O\>><rsub|b>=\<bbb-E\><rsub|b><around|[|
     <big|int><rsub|b><rsup|\<infty\>>\<cal-L\><rsub|c>
     G<rsup|\<cal-O\>><rsub|c><around|(|\<varphi\><rsub|c>|)>\<mathd\>c|]>.
@@ -339,7 +339,7 @@
   connects the WIDE language with rigorous variational constructions of
   Euclidean fields <cite|BarashkovGubinelli2020|BarashkovGubinelli2021>.
 
-  <html-div-class|sf-slide-figure|<image|../../resources/wilson-ito/forward-backward-flow.png|47em|||><html-div-class|sf-slide-caption|Forward:
+  <sf-slide-figure|<image|../../resources/wilson-ito/forward-backward-flow.png|47em|||><sf-slide-caption|Forward:
   reveal finer modes. Backward: propagate the terminal interaction into an
   effective force at every intermediate scale.>>
 
@@ -353,7 +353,7 @@
   An SPDE solution can first be described by conditional observations,
   without assuming that it already has a local WIDE representation. Write
 
-  <html-div-class|sf-wide-equation|<\equation*>
+  <sf-wide-equation|<\equation*>
     \<cal-L\>u=F(u)+\<xi\>,
   </equation*>>
 
@@ -366,7 +366,7 @@
   Choose a filtration revealing the driving noise from coarse to fine
   resolution. Each test function <math|h> gives a closed observable
 
-  <html-div-class|sf-wide-equation|<\equation*>
+  <sf-wide-equation|<\equation*>
     \<cal-O\><rsub|a><rsup|h>=\<bbb-E\><rsub|a>
     [<around|\<langle\>|u,h|\<rangle\>>].
   </equation*>>
@@ -377,7 +377,7 @@
   corresponding tested families. Conditional expectation commutes with the
   deterministic linear operator, giving the weak identity
 
-  <html-div-class|sf-wide-equation|<\equation*>
+  <sf-wide-equation|<\equation*>
     \<cal-L\>u<rsub|a>=f<rsub|a>+\<xi\><rsub|a>.
   </equation*>>
 
@@ -388,10 +388,10 @@
   conditional mean. Martingale consistency alone does not establish locality
   of this force.
 
-  <html-div-class|sf-callout|<with|font-series|bold|Two parameters, two
-  roles.> The time <math|t> is an argument of the SPDE solution. Resolution
-  <math|a> indexes information about that solution. The martingale property
-  discussed here is in <math|a>, not in <math|t>.>
+  <sf-callout|<with|font-series|bold|Two parameters, two roles.> The time
+  <math|t> is an argument of the SPDE solution. Resolution <math|a> indexes
+  information about that solution. The martingale property discussed here is
+  in <math|a>, not in <math|t>.>
 
   The harder question is constructive: can these observations be realised by
   a scale process with local effective coefficients? The manuscript explores
@@ -399,7 +399,7 @@
   <math|F<rsub|a>>, a smoothing family <math|J<rsub|a>>, and an
   unresolved-scale remainder <math|R<rsub|a>>:
 
-  <html-div-class|sf-wide-equation|<\equation*>
+  <sf-wide-equation|<\equation*>
     \<cal-L\>\<varphi\><rsub|a>=J<rsub|a>
     <around|(|F<rsub|a>(\<varphi\><rsub|a>)+R<rsub|a>|)> +\<xi\><rsub|a>.
   </equation*>>
@@ -420,17 +420,17 @@
 
   The scale description brings several programme themes together:
 
-  <html-div-class|sf-connection-grid|<html-div-class|sf-connection-card|<with|font-series|bold|Constructive
+  <sf-connection-grid|<sf-connection-card|<with|font-series|bold|Constructive
   stochastic quantisation><new-line>The scale process is a candidate
   construction of the field, with locality imposed on its interaction
-  characteristics.><html-div-class|sf-connection-card|<with|font-series|bold|Variational
+  characteristics.><sf-connection-card|<with|font-series|bold|Variational
   methods and RG><new-line>Forward--backward equations, stochastic control,
   and Wilson--Polchinski flow become views of the same scale
-  dynamics.><html-div-class|sf-connection-card|<with|font-series|bold|Kolmogorov
-  and intrinsic identities><new-line>Observable martingales produce generator
+  dynamics.><sf-connection-card|<with|font-series|bold|Kolmogorov and
+  intrinsic identities><new-line>Observable martingales produce generator
   equations, Dyson--Schwinger identities, and characterisation
-  questions.><html-div-class|sf-connection-card|<with|font-series|bold|Geometry
-  and noncommutativity><new-line>Local tangent dynamics offers a route toward
+  questions.><sf-connection-card|<with|font-series|bold|Geometry and
+  noncommutativity><new-line>Local tangent dynamics offers a route toward
   gauge fields, manifold-valued fields, and settings where no scalar density
   is primary.>>
 
@@ -444,16 +444,15 @@
   constructions, such as the related gauge-field work discussed in the
   stochastic-quantisation review <cite|ChandraChevyrevHairerShen2024>.
 
-  <html-div-class|sf-figure-pair|<html-div-class|sf-slide-figure|<image|../../resources/wilson-ito/gauge-parallel-transport.png|36em|||><html-div-class|sf-slide-caption|Gauge
+  <sf-figure-pair|<sf-slide-figure|<image|../../resources/wilson-ito/gauge-parallel-transport.png|36em|||><sf-slide-caption|Gauge
   covariance: transport along the orbit separates physical directions from a
-  choice of representative.>><html-div-class|sf-slide-figure|<image|../../resources/wilson-ito/sigma-tangent-space.png|36em|||><html-div-class|sf-slide-caption|Sigma-model
+  choice of representative.>><sf-slide-figure|<image|../../resources/wilson-ito/sigma-tangent-space.png|36em|||><sf-slide-caption|Sigma-model
   geometry: local forces are transported and averaged in the tangent space of
   the current field.>>>
 
   <section*|What is established, and what remains a programme>
 
-  <html-div-class|sf-status-grid|<html-div-class|sf-status-card
-  sf-status-rigorous|<html-div-class|sf-status-label|Rigorous
+  <sf-status-grid|<sf-status-card-rigorous|<sf-status-label|Rigorous
   anchors><\itemize>
     <item>Exact Gaussian point, Wick-power, and exponential observable
     martingales, including their off-diagonal product correlations.
@@ -472,8 +471,7 @@
 
     <item>Rigorous stochastic-quantisation inputs for singular scalar, gauge,
     and fermionic models.
-  </itemize>><html-div-class|sf-status-card
-  sf-status-programmatic|<html-div-class|sf-status-label|Open
+  </itemize>><sf-status-card-programmatic|<sf-status-label|Open
   programme><\itemize>
     <item>Construct exact local Wilson--Itô dynamics for wider classes of
     interacting fields.
@@ -493,10 +491,10 @@
     terminal field or a coherent family of observables.
   </itemize>>>
 
-  <html-div-class|sf-wide-closing|<with|font-series|bold|The main message.> A
-  Euclidean field theory is not exhausted by the law at infinite resolution.
-  It also lives in the compatible local predictions, innovations, and
-  identities that connect one resolution to the next.>
+  <sf-wide-closing|<with|font-series|bold|The main message.> A Euclidean
+  field theory is not exhausted by the law at infinite resolution. It also
+  lives in the compatible local predictions, innovations, and identities that
+  connect one resolution to the next.>
 
   <section*|Further reading>
 

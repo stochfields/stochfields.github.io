@@ -1,11 +1,11 @@
 <TeXmacs|2.1.4>
 
-<style|<tuple|notes|html-font-size|notes-meta>>
+<style|<tuple|notes|html-font-size|stochfields|notes-meta>>
 
 <\body>
   <notes-header>
 
-  <html-div-class|sf-wide-banner|<image|../../resources/stochfields-qft-eqft-hero.png|48em|||>>
+  <sf-wide-banner|<image|../../resources/stochfields-qft-eqft-hero.png|48em|||>>
 
   <chapter*|From Euclidean random fields to quantum fields>
 
@@ -13,21 +13,21 @@
   fields: analytic continuation, reflection positivity, spatial Markov
   properties, and the geometry of cutting and gluing.>
 
-  <html-div-class|sf-callout|<with|font-series|bold|Audience and route.> This
-  page assumes basic probability and functional analysis, but no prior
-  knowledge of axiomatic quantum field theory. For the constructive dynamics,
-  continue with <notes-link|stochastic quantisation|stochastic-quantisation.tm>
-  and then <notes-link|Wilson--Ito diffusions|wilson-ito.tm>.>
+  <sf-callout|<with|font-series|bold|Audience and route.> This page assumes
+  basic probability and functional analysis, but no prior knowledge of
+  axiomatic quantum field theory. For the constructive dynamics, continue
+  with <notes-link|stochastic quantisation|stochastic-quantisation.tm> and
+  then <notes-link|Wilson--Ito diffusions|wilson-ito.tm>.>
 
-  <html-div-class|sf-wide-lede|Euclidean methods bring probability and
-  elliptic analysis into quantum field theory. For some bosonic models, the
-  field can be constructed as a random distribution. Recovering a quantum
-  theory requires more: reflection positivity and the remaining
-  reconstruction axioms connect Euclidean correlations to a Hilbert space and
-  positive-energy evolution. Spatial Markov properties and sewing describe a
-  related, but distinct, aspect of locality.>
+  <sf-wide-lede|Euclidean methods bring probability and elliptic analysis
+  into quantum field theory. For some bosonic models, the field can be
+  constructed as a random distribution. Recovering a quantum theory requires
+  more: reflection positivity and the remaining reconstruction axioms connect
+  Euclidean correlations to a Hilbert space and positive-energy evolution.
+  Spatial Markov properties and sewing describe a related, but distinct,
+  aspect of locality.>
 
-  <html-div-class|sf-slide-figure|<image|../../resources/qft-eqft/wick-os-bridge.svg|48em|||><html-div-class|sf-slide-caption|Two
+  <sf-slide-figure|<sf-image-source|<image|../../resources/qft-eqft/wick-os-bridge-artistic.png|48em|||>|<image|../../resources/qft-eqft/wick-os-bridge-artistic.svg|48em|||>><sf-slide-caption|Two
   descriptions of one theory. Analytic continuation sends suitable Lorentzian
   vacuum correlations to Euclidean Schwinger functions; Osterwalder--Schrader
   reconstruction returns a Hilbert-space theory when the Euclidean data
@@ -48,14 +48,14 @@
   evolution. The Euclidean picture is especially well suited to Gaussian
   measures, Gibbs perturbations, stochastic PDEs, and renormalisation.
 
-  <html-div-class|sf-message-grid|<html-div-class|sf-message-card|<html-div-class|sf-message-number|LORENTZIAN><with|font-series|bold|States
+  <sf-message-grid|<sf-message-card|<sf-message-number|LORENTZIAN><with|font-series|bold|States
   and observables><new-line>Probabilities arise from inner products in a
-  Hilbert space; time evolution is unitary.><html-div-class|sf-message-card|<html-div-class|sf-message-number|EUCLIDEAN><with|font-series|bold|Random
+  Hilbert space; time evolution is unitary.><sf-message-card|<sf-message-number|EUCLIDEAN><with|font-series|bold|Random
   fields and correlations><new-line>One studies a law on distributions and
-  expectations of products of smeared fields.><html-div-class|sf-message-card|<html-div-class|sf-message-number|THE
+  expectations of products of smeared fields.><sf-message-card|<sf-message-number|THE
   BRIDGE><with|font-series|bold|Analytic continuation><new-line>Ordered
   vacuum correlations continue to imaginary time and become Schwinger
-  functions.><html-div-class|sf-message-card|<html-div-class|sf-message-number|THE
+  functions.><sf-message-card|<sf-message-number|THE
   TEST><with|font-series|bold|Osterwalder--Schrader (OS)
   axioms><new-line>Euclidean invariance, symmetry, regularity, and reflection
   positivity make reconstruction possible.>>
@@ -91,7 +91,7 @@
   reflect it at the hyperplane <math|\<tau\>=0>. If <math|F> and <math|G>
   depend only on the field in the positive-time half-space, define
 
-  <html-div-class|sf-wide-equation|<\equation*>
+  <sf-wide-equation|<\equation*>
     <around|\<langle\>|F,G|\<rangle\>><rsub|OS>
     =\<bbb-E\><rsub|\<mu\>><around|[|<wide|F<around|(|\<theta\>\<varphi\>|)>|\<bar\>>
     G<around|(|\<varphi\>|)>|]>.
@@ -104,7 +104,7 @@
   <math|H\<geqslant\>0>; the constant observable gives the vacuum. Thus a
   reflected Euclidean expectation becomes a quantum inner product.
 
-  <html-div-class|sf-slide-figure|<image|../../resources/qft-eqft/os-positivity.svg|48em|||><html-div-class|sf-slide-caption|Reflection
+  <sf-slide-figure|<sf-image-source|<image|../../resources/qft-eqft/os-positivity-artistic.png|48em|||>|<image|../../resources/qft-eqft/os-positivity-artistic.svg|48em|||>><sf-slide-caption|Reflection
   turns a positive-time observable into its mirror partner. Positivity of the
   resulting pairing is exactly what allows Euclidean expectations to become
   quantum inner products.>>
@@ -125,7 +125,7 @@
   interior and exterior contain no further information about each other. One
   convenient form is
 
-  <html-div-class|sf-wide-equation|<\equation*>
+  <sf-wide-equation|<\equation*>
     \<bbb-E\><around|[|A\<mid\>\<cal-F\><around|(|U<rsup|c>|)>|]>
     =\<bbb-E\><around|[|A\<mid\>\<cal-F\><around|(|\<partial\>U|)>|]>,
     <space|1em>A\<in\>L<rsup|1><around|(|\<cal-F\><around|(|U|)>|)>.
@@ -144,7 +144,7 @@
 
   Conditional probability kernels make this regional description explicit:
 
-  <html-div-class|sf-wide-equation|<\equation*>
+  <sf-wide-equation|<\equation*>
     K<rsub|U><around|(|d*\<varphi\><rsub|U>\<mid\>\<psi\><rsub|\<partial\>U>|)>,
     <space|1em>\<mu\><around|(|d*\<varphi\><rsub|U>\<mid\>\<cal-F\><around|(|U<rsup|c>|)>|)>
     =K<rsub|U><around|(|d*\<varphi\><rsub|U>\<mid\>\<varphi\><rsub|\<partial\>U>|)>.
@@ -154,7 +154,7 @@
   the boundary datum is fixed. For a local Gibbs model it is suggested
   formally by
 
-  <html-div-class|sf-wide-equation|<\equation*>
+  <sf-wide-equation|<\equation*>
     K<rsub|U><around|(|d*\<varphi\><rsub|U>\<mid\>\<psi\>|)>
     \<propto\>exp<around|(|-S<rsub|U><around|(|\<varphi\><rsub|U>;\<psi\>|)>|)>
     \<cal-D\>\<varphi\><rsub|U>.
@@ -173,7 +173,7 @@
   boundary. This is related to sewing amplitudes, but is not supplied by the
   resampling identity alone.
 
-  <html-div-class|sf-slide-figure|<image|../../resources/qft-eqft/markov-specification.svg|48em|||><html-div-class|sf-slide-caption|A
+  <sf-slide-figure|<sf-image-source|<image|../../resources/qft-eqft/markov-specification-artistic.png|48em|||>|<image|../../resources/qft-eqft/markov-specification-artistic.svg|48em|||>><sf-slide-caption|A
   Markov field is not merely a measure with a locality slogan. It is a
   compatible system of conditional laws for all regions. Restriction,
   resampling, and gluing have to agree.>>
@@ -182,7 +182,7 @@
   local, such as <math|-\<Delta\>+m<rsup|2>>, then inside a domain it splits
   into
 
-  <html-div-class|sf-wide-equation|<\equation*>
+  <sf-wide-equation|<\equation*>
     \<varphi\><rsub|U>=\<varphi\><rsub|U><rsup|0> +<text|harmonic extension
     of the boundary data>,
   </equation*>>
@@ -206,7 +206,7 @@
   <math|\<cal-F\><rsub|0>>. If the two sides are conditionally independent
   given that information, the OS form becomes
 
-  <html-div-class|sf-wide-equation|<\equation*>
+  <sf-wide-equation|<\equation*>
     <around|\<langle\>|F,F|\<rangle\>><rsub|OS>
     =\<bbb-E\><around|[|<around*|\||\<bbb-E\><around|[|F\<mid\>\<cal-F\><rsub|0>|]>|\|><rsup|2>|]>
     \<geqslant\>0.
@@ -219,7 +219,7 @@
   reflection positivity under a reflection symmetry and sewing in two
   dimensions <cite|Dimock2004>.
 
-  <html-div-class|sf-slide-figure|<image|../../resources/qft-eqft/markov-segal-gluing.svg|48em|||><html-div-class|sf-slide-caption|The
+  <sf-slide-figure|<sf-image-source|<image|../../resources/qft-eqft/markov-segal-gluing-artistic.png|48em|||>|<image|../../resources/qft-eqft/markov-segal-gluing-artistic.svg|48em|||>><sf-slide-caption|The
   same cut has two readings. In probability, the boundary screens inside from
   outside. In Segal's geometric language, the boundary carries a state space
   and integration over boundary data composes amplitudes.>>
@@ -232,7 +232,7 @@
   amplitude or operator <math|Z<around|(|M|)>> to a Euclidean bordism
   <math|M>. If two bordisms are glued along their common boundary, then
 
-  <html-div-class|sf-wide-equation|<\equation*>
+  <sf-wide-equation|<\equation*>
     Z<around|(|M<rsub|2>\<circ\><rsub|\<Sigma\>>M<rsub|1>|)>
     =Z<around|(|M<rsub|2>|)>Z<around|(|M<rsub|1>|)>.
   </equation*>>
@@ -245,11 +245,11 @@
   Segal's formulation makes this composition law part of the theory's
   structure <cite|Segal1970|Segal2004>.
 
-  <html-div-class|sf-connection-grid|<html-div-class|sf-connection-card|<with|font-series|bold|Cut><new-line>Choose
-  a separating hypersurface <math|\<Sigma\>>.><html-div-class|sf-connection-card|<with|font-series|bold|Condition><new-line>The
-  boundary field is the interface variable.><html-div-class|sf-connection-card|<with|font-series|bold|Glue><new-line>Integrate
+  <sf-connection-grid|<sf-connection-card|<with|font-series|bold|Cut><new-line>Choose
+  a separating hypersurface <math|\<Sigma\>>.><sf-connection-card|<with|font-series|bold|Condition><new-line>The
+  boundary field is the interface variable.><sf-connection-card|<with|font-series|bold|Glue><new-line>Integrate
   the two conditional kernels over boundary
-  data.><html-div-class|sf-connection-card|<with|font-series|bold|Compose><new-line>The
+  data.><sf-connection-card|<with|font-series|bold|Compose><new-line>The
   resulting amplitudes multiply as operators.>>
 
   This is not a claim that an ordinary QFT is topological. The amplitude can
@@ -263,7 +263,7 @@
   with covariance <math|C=<around|(|-\<Delta\>+m<rsup|2>|)><rsup|-1>>. In
   Euclidean time its two-point function can be written
 
-  <html-div-class|sf-wide-equation|<\equation*>
+  <sf-wide-equation|<\equation*>
     C<around|(|\<tau\>,x|)>=<big|int><rsub|\<bbb-R\><rsup|d-1>>
     <frac|e<rsup|i*p\<cdot\>x>e<rsup|-\<omega\><rsub|p><around|\||\<tau\>|\|>>|2\<omega\><rsub|p>>
     <frac|d*p|<around|(|2\<pi\>|)><rsup|d-1>>,<space|1em>
@@ -289,19 +289,19 @@
   not mean that existing definitions are unsuccessful. Each isolates a
   different part of the structure with exceptional precision.
 
-  <html-div-class|sf-message-grid|<html-div-class|sf-message-card|<html-div-class|sf-message-number|WIGHTMAN
-  / OS><with|font-series|bold|Fields and correlators><new-line>Distributional
+  <sf-message-grid|<sf-message-card|<sf-message-number|WIGHTMAN /
+  OS><with|font-series|bold|Fields and correlators><new-line>Distributional
   fields, covariance, spectrum, locality, positivity, and analytic
   reconstruction. Strongest when pointlike fields and flat-space symmetries
-  are available.><html-div-class|sf-message-card|<html-div-class|sf-message-number|ALGEBRAIC
+  are available.><sf-message-card|<sf-message-number|ALGEBRAIC
   QFT><with|font-series|bold|Local observables><new-line>Nets of observable
   algebras foreground causal locality and can work without choosing fields or
   a vacuum first. Gauge and topological sectors motivate homotopical
-  refinements.><html-div-class|sf-message-card|<html-div-class|sf-message-number|SEGAL
-  / FUNCTORIAL><with|font-series|bold|Boundaries and composition><new-line>A
+  refinements.><sf-message-card|<sf-message-number|SEGAL /
+  FUNCTORIAL><with|font-series|bold|Boundaries and composition><new-line>A
   field theory assigns state spaces and amplitudes compatibly with bordism
   gluing. Non-compact slices, renormalisation ambiguities, corners, and
-  defects require extra care.><html-div-class|sf-message-card|<html-div-class|sf-message-number|FACTORIZATION
+  defects require extra care.><sf-message-card|<sf-message-number|FACTORIZATION
   / PERTURBATIVE><with|font-series|bold|Local observables and
   OPE><new-line>Local products, renormalisation, and gauge symmetry can be
   organised very effectively, often as formal or derived algebraic data
@@ -330,11 +330,11 @@
   general theories, the boundary may carry a graded algebra or a state space
   rather than an ordinary random field.
 
-  <html-div-class|sf-wide-principle|<html-div-class|sf-wide-principle-part|<html-div-class|sf-wide-principle-label|WHAT
-  IS LITERAL><with|font-series|bold|Positive bosonic Euclidean
+  <sf-wide-principle|<sf-wide-principle-part|<sf-wide-principle-label|WHAT IS
+  LITERAL><with|font-series|bold|Positive bosonic Euclidean
   models><new-line>A probability measure, boundary germ sigma-algebras,
   conditional independence, compatible local kernels, and -- when separately
-  verified -- reflection positivity.><html-div-class|sf-wide-principle-part|<html-div-class|sf-wide-principle-label|WHAT
+  verified -- reflection positivity.><sf-wide-principle-part|<sf-wide-principle-label|WHAT
   GENERALISES><with|font-series|bold|Broader quantum field
   theories><new-line>The durable content is locality through interfaces and
   coherent gluing. The interface may carry an algebra, a graded or derived
@@ -349,10 +349,10 @@
   and complex weights need their own algebraic or geometric treatment; they
   cannot simply be put into a positive scalar measure.
 
-  <html-div-class|sf-wide-closing|<with|font-series|bold|The distinction to
-  keep in view.> Constructing a Euclidean law, proving its locality, and
-  reconstructing a Lorentzian theory are separate achievements. Boundary data
-  help connect them, but no one step replaces the others.>
+  <sf-wide-closing|<with|font-series|bold|The distinction to keep in view.>
+  Constructing a Euclidean law, proving its locality, and reconstructing a
+  Lorentzian theory are separate achievements. Boundary data help connect
+  them, but no one step replaces the others.>
 
   <section*|A short reading path>
 

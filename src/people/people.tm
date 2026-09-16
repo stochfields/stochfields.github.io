@@ -1,6 +1,6 @@
 <TeXmacs|2.1.4>
 
-<style|<tuple|notes|notes-meta>>
+<style|<tuple|notes|stochfields|notes-meta>>
 
 <\body>
   <\hide-preamble>
@@ -22,7 +22,7 @@
 
   <notes-header>
 
-  <html-div-class|sf-wide-banner|<image|../../resources/stochfields-people-hero.png|48em|||>>
+  <sf-wide-banner|<image|../../resources/stochfields-people-hero.png|48em|||>>
 
   <chapter*|People and collaborations>
 
@@ -30,56 +30,35 @@
 
   <section|Students, researchers, and collaborators>
 
+    <subsection|Principal investigator>
+
+  <sf-pi-profile|<sf-pi-name|<hlink|Massimiliano Gubinelli|https://mgubi.github.io/docs/main.html>><sf-pi-role|Principal investigator; Wallis Professor of Mathematics at the University of Oxford and Fellow of St Anne's College.><sf-pi-bio|His research lies at the intersection of stochastic analysis, probability, analysis, and mathematical physics, with particular interest in random fields, quantum mechanics, and quantum field theory. StochFields develops this programme through new analytic and probabilistic approaches to Euclidean fields.>>
+
     <subsection|Current project researchers>
 
-  The following early-career researchers are currently working on StochFields.
-  Roles and starting dates refer to their current Oxford appointments or DPhil
-  programmes.
+  The following early-career researchers are working on StochFields or have a
+  confirmed incoming appointment. Roles and starting dates refer to their
+  Oxford appointments or DPhil programmes.
 
-  <\description>
-    <item*|<hlink|Sarah-Jean Meyer|https://www.maths.ox.ac.uk/people/sarah-jean.meyer>.>
-    <with|font-series|bold|DPhil student, Oxford
-    (from 2022).> Stochastic analysis, PDE, and renormalisation group at the
-    interface with QFT, including FBSDE constructions of sine--Gordon.
-    <hlink|related preprint|https://arxiv.org/abs/2401.13648>.
+  <\sf-people-grid>
+    <sf-person-card|<sf-person-photo|<image|../../resources/people/salvador-esquivel.jpg|6em|6em||>><sf-person-copy|<sf-person-name|<hlink|Salvador Esquivel|https://www.uni-muenster.de/AMM/show_perspage.shtml?id=1715>><sf-person-role|Incoming postdoctoral researcher, Oxford (from 2026).><sf-person-bio|Stochastic analysis and singular SPDEs, including stochastic quantisation and fractional <math|\<Phi\><rsup|4>> models. The appointment is funded through the <hlink|Simons Collaboration on Probabilistic Paths to Quantum Field Theory|https://www.simonsfoundation.org/mathematics-physical-sciences/probabilistic-paths-to-quantum-field-theory/>.>>>
 
-    <item*|<hlink|Peter Paulovics|https://www.maths.ox.ac.uk/people/peter.paulovics>.>
-    <with|font-series|bold|DPhil student, Oxford
-    (from 2023).> Composite observables and nonperturbative operator-product
-    expansion through stochastic analysis, including Wilsonian scale couplings
-    between free and interacting fields. <hlink|Oberwolfach
-    report|https://ems.press/content/serial-article-files/52248>.
+    <sf-person-card|<sf-person-photo|<image|../../resources/people/andreas-koller.jpg|6em|6em||>><sf-person-copy|<sf-person-name|<hlink|Andreas Koller|https://www.maths.ox.ac.uk/people/andreas.koller>><sf-person-role|Postdoctoral researcher, Oxford (from 2025), funded by StochFields.><sf-person-bio|Probability, statistical mechanics, and mathematical physics, including scaling limits of lattice gradient models.>>>
 
-    <item*|<hlink|Jaka Pelai£|https://www.maths.ox.ac.uk/people/jaka.pelaic>.>
-    <with|font-series|bold|DPhil student, Oxford
-    (from 2023).> Renormalisation group, especially Balaban-style methods, and
-    effective-field-theory perspectives on diffusion and random fields.
+    <sf-person-card|<sf-person-photo|<image|../../resources/people/giacomo-la-scala.jpg|6em|6em||>><sf-person-copy|<sf-person-name|<hlink|Giacomo La Scala|https://www.maths.ox.ac.uk/people/giacomo.lascala>><sf-person-role|DPhil student, Oxford (from 2025), funded by StochFields.><sf-person-bio|Stochastic analysis and quantum field theory, including stochastic quantisation, path integrals, symmetries, and scale flow.>>>
 
-    <item*|<hlink|Andrea Pitrone|https://www.maths.ox.ac.uk/people/andrea.pitrone>.>
-    <with|font-series|bold|DPhil student, Oxford
-    (from 2024).> Singular and critical SPDEs, with work on stochastic Burgers
-    and critical stochastic Keller--Segel-type equations.
+    <sf-person-card|<sf-person-photo|<image|../../resources/people/da-li.jpg|6em|6em||>><sf-person-copy|<sf-person-name|<hlink|Da Li|https://www.maths.ox.ac.uk/people/da.li>><sf-person-role|DPhil student, Random Systems CDT, Oxford (from 2024).><sf-person-bio|Stochastic analysis and random systems.>>>
 
-    <item*|<hlink|Da Li|https://www.maths.ox.ac.uk/people/da.li>.>
-    <with|font-series|bold|DPhil student, Random Systems CDT, Oxford (from
-    2024).> Stochastic analysis and random systems.
+    <sf-person-card|<sf-person-photo|<image|../../resources/people/sarah-jean-meyer.jpg|6em|6em||>><sf-person-copy|<sf-person-name|<hlink|Sarah-Jean Meyer|https://www.maths.ox.ac.uk/people/sarah-jean.meyer>><sf-person-role|DPhil student, Oxford (from 2022), funded by UKRI. From October 2026, postdoctoral researcher funded by StochFields.><sf-person-bio|Stochastic analysis, PDE, and renormalisation group at the interface with QFT, including FBSDE constructions of sine--Gordon. <hlink|Related preprint|https://arxiv.org/abs/2401.13648>.>>>
 
-    <item*|<hlink|Andreas Koller|https://www.maths.ox.ac.uk/people/andreas.koller>.>
-    <with|font-series|bold|Postdoctoral researcher,
-    Oxford (from 2025).> Probability, statistical mechanics, and mathematical
-    physics, including scaling limits of lattice gradient models.
+    <sf-person-card|<sf-person-photo|<image|../../resources/people/peter-paulovics.jpg|6em|6em||>><sf-person-copy|<sf-person-name|<hlink|Peter Paulovics|https://www.maths.ox.ac.uk/people/peter.paulovics>><sf-person-role|DPhil student, Oxford (from 2023).><sf-person-bio|Composite observables and nonperturbative operator-product expansion through stochastic analysis, including Wilsonian scale couplings between free and interacting fields. <hlink|Oberwolfach report|https://ems.press/content/serial-article-files/52248>.>>>
 
-    <item*|<hlink|Martin Peev|https://www.maths.ox.ac.uk/people/martin.peev>.>
-    <with|font-series|bold|Postdoctoral researcher, Oxford
-    (from 2025).> Fermionic and mixed Euclidean fields, noncommutative singular
-    SPDEs, and regularity structures. <hlink|Recent
-    preprint|https://arxiv.org/abs/2509.07948>.
+    <sf-person-card|<sf-person-photo|<image|../../resources/people/martin-peev-card.png|6em|6em||>><sf-person-copy|<sf-person-name|<hlink|Martin Peev|https://www.maths.ox.ac.uk/people/martin.peev>><sf-person-role|Postdoctoral researcher, Oxford (from 2025), funded by StochFields.><sf-person-bio|Fermionic and mixed Euclidean fields, noncommutative singular SPDEs, and regularity structures. <hlink|Recent preprint|https://arxiv.org/abs/2509.07948>.>>>
 
-    <item*|<hlink|Giacomo La Scala|https://www.maths.ox.ac.uk/people/giacomo.lascala>.>
-    <with|font-series|bold|DPhil student, Oxford
-    (from 2025).> Stochastic analysis and quantum field theory, including
-    stochastic quantisation, path integrals, symmetries, and scale flow.
-  </description>
+    <sf-person-card|<sf-person-photo|<image|../../resources/people/jaka-pelaic.jpg|6em|6em||>><sf-person-copy|<sf-person-name|<hlink|Jaka Pelai£|https://www.maths.ox.ac.uk/people/jaka.pelaic>><sf-person-role|DPhil student, Oxford (from 2023).><sf-person-bio|Renormalisation group, especially Balaban-style methods, and effective-field-theory perspectives on diffusion and random fields.>>>
+
+    <sf-person-card|<sf-person-photo|<image|../../resources/people/andrea-pitrone.jpg|6em|6em||>><sf-person-copy|<sf-person-name|<hlink|Andrea Pitrone|https://www.maths.ox.ac.uk/people/andrea.pitrone>><sf-person-role|DPhil student, Oxford (from 2024).><sf-person-bio|Singular and critical SPDEs, with work on stochastic Burgers and critical stochastic Keller--Segel-type equations.>>>
+  </sf-people-grid>
 
   <subsection|Core collaborators>
 
@@ -156,18 +135,6 @@
 
   </itemize>
 
-  <new-page>
-
-  <section*|Scope and currency>
-
-  Literature metadata and claims were checked against the linked arXiv
-  abstracts or journal pages through 14 September 2026. The
-  stochastic-quantisation bibliography is complete relative to the stated
-  inclusion rule; the wider probabilistic-QFT selection is a curated map of
-  major recent advances, not an exhaustive census. People information is drawn
-  from the current project roster, with role and research details cross-checked
-  against public professional pages. The annotations are original summaries,
-  not quoted abstracts.
 </body>
 
 <\initial>

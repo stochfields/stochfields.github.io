@@ -1,6 +1,6 @@
 <TeXmacs|2.1.4>
 
-<style|<tuple|notes|notes-meta>>
+<style|<tuple|notes|stochfields|notes-meta>>
 
 <\body>
   <\hide-preamble>
@@ -21,7 +21,7 @@
 
   <notes-header>
 
-  <html-div-class|sf-wide-banner|<image|../../resources/stochfields-probabilistic-qft-hero.png|48em|||>>
+  <sf-wide-banner|<image|../../resources/stochfields-probabilistic-qft-hero.png|48em|||>>
 
   <chapter*|Probabilistic QFT>
 
@@ -29,11 +29,11 @@
   CFT, Toda theory, Liouville quantum gravity, conformal welding, and
   model-specific four-dimensional triviality results.>
 
-  <html-div-class|sf-callout|<with|font-series|bold|Audience and
-  abbreviations.> This annotated map is aimed at readers familiar with
-  probability and basic conformal field theory (CFT). GFF means Gaussian free
-  field; GMC, Gaussian multiplicative chaos; LQG, Liouville quantum gravity;
-  LCFT, Liouville CFT; DOZZ, Dorn--Otto--Zamolodchikov--Zamolodchikov; BPZ,
+  <sf-callout|<with|font-series|bold|Audience and abbreviations.> This
+  annotated map is aimed at readers familiar with probability and basic
+  conformal field theory (CFT). GFF means Gaussian free field; GMC, Gaussian
+  multiplicative chaos; LQG, Liouville quantum gravity; LCFT, Liouville CFT;
+  DOZZ, Dorn--Otto--Zamolodchikov--Zamolodchikov; BPZ,
   Belavin--Polyakov--Zamolodchikov; SLE, Schramm--Loewner evolution; and CLE,
   conformal loop ensemble. Each entry states both what a paper proves and
   what remains outside its scope.>

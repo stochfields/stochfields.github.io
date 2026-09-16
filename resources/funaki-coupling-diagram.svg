@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" role="img" aria-labelledby="title description">
   <title id="title">Separated regions in Funaki's stochastic-quantisation coupling</title>
   <desc id="description">Two inner regions A1 and A2 lie inside larger regions B1 and B2, separated by distance d.</desc>
   <defs>

@@ -1,6 +1,6 @@
 <TeXmacs|2.1.4>
 
-<style|<tuple|notes|notes-meta>>
+<style|<tuple|notes|stochfields|notes-meta>>
 
 <\body>
   <\hide-preamble>
@@ -13,15 +13,15 @@
     <assign|paperreview|<\macro|title|reference|findings|assessment>
       <subsubsection*|<arg|title> <htab|0pt><small|<arg|reference>>>
 
-      <html-div-class|sf-paper-findings|<arg|findings>>
+      <sf-paper-findings|<arg|findings>>
 
-      <html-div-class|sf-paper-outlook|<arg|assessment>>
+      <sf-paper-outlook|<arg|assessment>>
     </macro>>
   </hide-preamble>
 
   <notes-header>
 
-  <html-div-class|sf-wide-banner|<image|../../resources/stochfields-stochastic-quantisation-literature-hero.png|48em|||>>
+  <sf-wide-banner|<image|../../resources/stochfields-stochastic-quantisation-literature-hero.png|48em|||>>
 
   <chapter*|Annotated review of recent stochastic quantisation>
 
@@ -33,12 +33,11 @@
 
   <label|sq-annotated>
 
-  <html-div-class|sf-callout|<with|font-series|bold|Audience and method.>
-  This companion review is intended for readers familiar with Euclidean
-  fields and singular SPDEs. Each entry states the principal result, then
-  discusses what it makes possible and which assumptions limit its scope.
-  Entries are grouped by model and method so related constructions can be
-  compared.>
+  <sf-callout|<with|font-series|bold|Audience and method.> This companion
+  review is intended for readers familiar with Euclidean fields and singular
+  SPDEs. Each entry states the principal result, then discusses what it makes
+  possible and which assumptions limit its scope. Entries are grouped by
+  model and method so related constructions can be compared.>
 
   Here \Precent\Q means 2016 onward. Older foundations are covered on the
   <notes-link|foundations and techniques page|stochastic-quantisation.tm> and

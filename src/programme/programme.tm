@@ -1,6 +1,6 @@
 <TeXmacs|2.1.4>
 
-<style|<tuple|notes|notes-meta>>
+<style|<tuple|notes|stochfields|notes-meta>>
 
 <\body>
   <\hide-preamble>
@@ -22,7 +22,7 @@
 
   <notes-header>
 
-  <html-div-class|sf-wide-banner|<image|../../resources/stochfields-programme-hero.png|48em|||>>
+  <sf-wide-banner|<image|../../resources/stochfields-programme-hero.png|48em|||>>
 
   <chapter*|The StochFields programme>
 
@@ -34,21 +34,20 @@
   This page is the programme hub. It gives the common scientific framework
   below and leads to the more detailed topic pages.
 
-  <html-div-class|sf-grid|<html-div-class|sf-card|<with|font-series|bold|QFT
-  and Euclidean QFT><new-line>Wick rotation, Osterwalder--Schrader
-  positivity, Markov fields, and Segal's sewing
-  viewpoint.<new-line><notes-link|Read the QFT/EQFT
-  overview|qft-euclidean-qft.tm>><html-div-class|sf-card|<with|font-series|bold|Stochastic
+  <sf-grid|<sf-card|<with|font-series|bold|QFT and Euclidean
+  QFT><new-line>Wick rotation, Osterwalder--Schrader positivity, Markov
+  fields, and Segal's sewing viewpoint.<new-line><notes-link|Read the
+  QFT/EQFT overview|qft-euclidean-qft.tm>><sf-card|<with|font-series|bold|Stochastic
   quantisation><new-line>Foundations, constructions, analytic methods, and an
   annotated survey of recent developments.<new-line><notes-link|Read the
   foundations|stochastic-quantisation.tm> \<cdot\> <notes-link|Browse the
-  literature review|stochastic-quantisation-literature.tm>><html-div-class|sf-card|<with|font-series|bold|Wilson--Ito
+  literature review|stochastic-quantisation-literature.tm>><sf-card|<with|font-series|bold|Wilson--Ito
   diffusions><new-line>Observables as martingales in resolution and
   renormalisation as stochastic compensation.<new-line><notes-link|Discover
-  the approach|wilson-ito.tm>><html-div-class|sf-card|<with|font-series|bold|Probabilistic
+  the approach|wilson-ito.tm>><sf-card|<with|font-series|bold|Probabilistic
   QFT><new-line>Liouville and Toda conformal field theory, random geometry,
   welding, and continuum-limit results.<new-line><notes-link|See the wider
-  field|probabilistic-qft.tm>><html-div-class|sf-card|<with|font-series|bold|Bibliography><new-line>The
+  field|probabilistic-qft.tm>><sf-card|<with|font-series|bold|Bibliography><new-line>The
   shared source base supporting the programme and all thematic
   reviews.<new-line><notes-link|Browse references|bibliography.tm>>>
 
@@ -70,13 +69,11 @@
 
   <section*|Programme at a glance>
 
-  <\html-div-class|sf-slide-gallery>
-    <html-div-class|sf-slide-figure|<image|../../resources/stochfields-research-landscape-no-formula.png|42em|||>>
+  <\sf-slide-gallery>
+    <sf-slide-figure|<image|../../resources/stochfields-research-landscape-no-formula.png|42em|||>>
 
-    <html-div-class|sf-slide-figure|<image|../../resources/stochfields-ito-map-final.png|42em|||>>
-
-    <html-div-class|sf-slide-figure|<image|../../resources/stochfields-programme-timeline.svg|42em|||>>
-  </html-div-class>
+    <sf-slide-figure|<image|../../resources/stochfields-ito-map-final.png|42em|||>>
+  </sf-slide-gallery>
 
   <section|The StochFields programme>
 

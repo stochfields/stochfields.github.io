@@ -12,32 +12,32 @@
 
   <hrule>
 
+  <notes-entry|programme/programme.tm|The StochFields programme|A general
+  introduction to the programme, its open research directions, and the
+  thematic reviews that develop each topic.|Wed Sep 16 14:46:08 2026 UTC>
+
+  <notes-entry|programme/bibliography.tm|Bibliography|Primary papers, books,
+  preprints, and foundational references supporting the programme
+  introduction and literature reviews.|Wed Sep 16 14:44:50 2026 UTC>
+
   <notes-entry|programme/complex-langevin-thimbles.tm|Complex Langevin and
   Lefschetz thimbles|Two ways of using complexified field space to confront
   the sign problem: the stochastic dynamics of complex Langevin and the
   contour geometry of Lefschetz thimbles, with an annotated review through
-  September 2026.|Wed Sep 16 14:23:55 2026 UTC>
-
-  <notes-entry|programme/stochastic-quantisation-literature.tm|Annotated
-  review of recent stochastic quantisation|A structured review of forty-four
-  works from 2016 to September 2026 across scalar, elliptic, gauge,
-  fermionic, hyperbolic, large-N, complex-Langevin, and computational
-  directions.|Wed Sep 16 14:17:48 2026 UTC>
-
-  <notes-entry|programme/programme.tm|The StochFields programme|A general
-  introduction to the programme, its research strands, and the thematic
-  reviews that develop each topic.|Wed Sep 16 14:17:48 2026 UTC>
+  September 2026.|Wed Sep 16 14:38:57 2026 UTC>
 
   <notes-entry|programme/variational-method.tm|The Barashkov--Gubinelli
   variational method|Stochastic control along a scale decomposition of the
   Gaussian free field: the Boué--Dupuis formula, renormalisation, weak
   forward--backward equations, large deviations, and recent applications to
   singular Gibbs fields, dispersive invariant measures, quasi-invariance, and
-  thermodynamic asymptotics.|Wed Sep 16 14:17:14 2026 UTC>
+  thermodynamic asymptotics.|Wed Sep 16 14:28:02 2026 UTC>
 
-  <notes-entry|programme/bibliography.tm|Bibliography|Primary papers, books,
-  preprints, and foundational references supporting the programme
-  introduction and literature reviews.|Wed Sep 16 14:17:11 2026 UTC>
+  <notes-entry|programme/stochastic-quantisation-literature.tm|Annotated
+  review of recent stochastic quantisation|A structured review of forty-four
+  works from 2016 to September 2026 across scalar, elliptic, gauge,
+  fermionic, hyperbolic, large-N, complex-Langevin, and computational
+  directions.|Wed Sep 16 14:28:02 2026 UTC>
 
   <notes-entry|programme/wilson-ito.tm|Stochastic observables and Wilson--Itô
   diffusions|An introduction to stochastic observables: martingales indexed

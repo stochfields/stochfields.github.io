@@ -394,16 +394,6 @@
   computations combine analytic control, several diagnostics, and comparison
   with an independent method in a regime where the two overlap.>
 
-  <section*|Scope and currency>
-
-  This selective review was checked against public primary sources through 16
-  September 2026. It emphasises conceptual and methodological work by Aarts
-  and collaborators, Seiler, Sexty, Mandl, and the modern thimble literature;
-  it is not a complete catalogue of finite-density or real-time applications.
-  For the surrounding stochastic-quantisation programme, see the
-  <notes-link|foundations|stochastic-quantisation.tm> and the
-  <notes-link|broader literature review|stochastic-quantisation-literature.tm>.
-
   <bibliography|bib|tm-publist|stochfields-review.bib|<\bib-list|23>
     <bibitem*|1><bib-year-section|2025><label|bib-MandlEtAl2025>M.<nbsp>Mandl,
     E.<nbsp>Seiler<localize|, and >D.<nbsp>Sexty. <newblock>Necessary and

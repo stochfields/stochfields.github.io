@@ -5,9 +5,10 @@
 <\body>
   <notes-header>
 
-  <sf-home-hero|UKRI Horizon Europe Guarantee award \<cdot\> <hlink|UKRI
-  research record: EP/Z534328/1|https://gtr.ukri.org/projects?ref=EP/Z534328/1>
-  \<cdot\> April 2025 \U April 2030|Stochastic analysis of quantum
+  <sf-home-hero|Supported by <hlink|UKRI Horizon Europe Guarantee award
+  EP/Z534328/1|https://gtr.ukri.org/projects?ref=EP/Z534328/1> \<cdot\>
+  <hlink|Simons Collaboration on Probabilistic Paths to Quantum Field
+  Theory|https://probabilistic-qft.org/>|Stochastic analysis of quantum
   fields|StochFields develops a pathwise language for interacting random
   fields: constructing, comparing, characterising, and computing quantum and
   statistical fields through stochastic
@@ -28,6 +29,30 @@
   and collaborations><new-line>Current project researchers, core
   collaborators, and links to their public profiles.<new-line><notes-link|Meet
   the network|people/people.tm>>>
+
+  <section*|Support and wider collaboration>
+
+  StochFields is developed through two complementary funding frameworks.
+
+  <sf-home-grid|<sf-home-card|<with|font-series|bold|UKRI Horizon Europe
+  Guarantee><new-line>The award <with|font-shape|italic|Stochastic analysis of
+  quantum fields> (EP/Z534328/1, April 2025--April 2030) supports the focused
+  Oxford programme described on these pages.<new-line><hlink|View the UKRI
+  research record|https://gtr.ukri.org/projects?ref=EP/Z534328/1>>|<sf-home-card|<with|font-series|bold|Probabilistic
+  Paths to Quantum Field Theory><new-line>The Simons Collaboration brings
+  together probability, analysis, and mathematical physics to develop a
+  unified probabilistic foundation for Euclidean QFT and its non-perturbative
+  problems.<new-line><hlink|Visit the collaboration
+  website|https://probabilistic-qft.org/>>>
+
+  Massimiliano Gubinelli is a principal investigator in the Simons
+  Collaboration. Within it he contributes especially to the construction of
+  Euclidean fields through stochastic analysis and renormalisation: singular
+  SPDEs and stochastic quantisation, large-field estimates, stochastic and
+  continuous renormalisation-group flows, coupling, and variational methods.
+  These themes overlap directly with StochFields, while the wider
+  collaboration connects them to random geometry, conformal field theory,
+  Yang--Mills theory, and structural approaches to QFT.
 
   <section*|From measures to pathwise fields>
 
@@ -105,7 +130,8 @@
     These pages are written in <hlink|GNU TeXmacs|https://www.texmacs.org>
     and published as static HTML from their native TeXmacs sources.
 
-    Source material and literature were checked through 14 September 2026.
+    Source material and public information were checked through 16 September
+    2026.
   </small>
 </body>
 

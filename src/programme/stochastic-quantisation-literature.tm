@@ -33,11 +33,10 @@
 
   <label|sq-annotated>
 
-  <sf-callout|<with|font-series|bold|Audience and method.> This companion
-  review is intended for readers familiar with Euclidean fields and singular
-  SPDEs. Each entry states the principal result, then discusses what it makes
-  possible and which assumptions limit its scope. Entries are grouped by
-  model and method so related constructions can be compared.>
+  <sf-callout|<with|font-series|bold|Organisation.> Each entry states the
+  principal result, then discusses what it makes possible and which
+  assumptions limit its scope. Entries are grouped by model and method so
+  related constructions can be compared.>
 
   Here \Precent\Q means 2016 onward. Older foundations are covered on the
   <notes-link|foundations and techniques page|stochastic-quantisation.tm> and
@@ -551,11 +550,6 @@
   the intended theory. Across these directions, local solvability, global
   dynamics, invariant-law identification, and uniqueness are distinct
   achievements, each requiring its own argument.
-
-  Readers interested in the conceptual background should return to
-  <notes-link|QFT and Euclidean QFT|qft-euclidean-qft.tm>; for a
-  scale-indexed formulation of observables and renormalisation, continue with
-  <notes-link|Wilson--Ito diffusions|wilson-ito.tm>.
 
   <new-page>
 

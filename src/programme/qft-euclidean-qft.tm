@@ -13,12 +13,6 @@
   fields: analytic continuation, reflection positivity, spatial Markov
   properties, and the geometry of cutting and gluing.>
 
-  <sf-callout|<with|font-series|bold|Audience and route.> This page assumes
-  basic probability and functional analysis, but no prior knowledge of
-  axiomatic quantum field theory. For the constructive dynamics, continue
-  with <notes-link|stochastic quantisation|stochastic-quantisation.tm> and
-  then <notes-link|Wilson--Ito diffusions|wilson-ito.tm>.>
-
   <sf-wide-lede|Euclidean methods bring probability and elliptic analysis
   into quantum field theory. For some bosonic models, the field can be
   constructed as a random distribution. Recovering a quantum theory requires
@@ -353,25 +347,6 @@
   Constructing a Euclidean law, proving its locality, and reconstructing a
   Lorentzian theory are separate achievements. Boundary data help connect
   them, but no one step replaces the others.>
-
-  <section*|A short reading path>
-
-  Start with the two Osterwalder--Schrader papers for reconstruction
-  <cite|OsterwalderSchrader1973|OsterwalderSchrader1975>. Read Nelson's two
-  1973 papers for the Markov-field formulation
-  <cite|NelsonConstruction1973|NelsonFree1973>, then Dimock for the clean
-  passage from Markov property to reflection positivity and sewing on
-  manifolds <cite|Dimock2004>. Segal provides the geometric language of
-  boundary state spaces and composition <cite|Segal2004>. Simon and
-  Glimm--Jaffe are broad constructive references
-  <cite|Simon1974|GlimmJaffe1987>. Dedushenko's survey is a concise map of
-  Wightman and OS axioms, constructive and algebraic QFT, factorization
-  algebras, functorial field theory, and the reasons no single framework yet
-  counts as a universal definition <cite|Dedushenko2023>.
-
-  For the way these structures enter the StochFields programme, continue with
-  the <notes-link|stochastic-quantisation review|stochastic-quantisation.tm>
-  and the <notes-link|Wilson--Ito guide|wilson-ito.tm>.
 
   <bibliography|bib|tm-publist|stochfields-review.bib|<\bib-list|11>
     <bibitem*|1><bib-year-section|2023><label|bib-Dedushenko2023>M.<nbsp>Dedushenko.

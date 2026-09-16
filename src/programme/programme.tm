@@ -51,22 +51,6 @@
   shared source base supporting the programme and all thematic
   reviews.<new-line><notes-link|Browse references|bibliography.tm>>>
 
-  <section|How to read the reviews>
-
-  The reviews follow the programme from basic principles to individual
-  results. The QFT page explains Euclidean fields and reconstruction; the
-  stochastic-quantisation pages develop equation-based constructions; the
-  Wilson--Ito guide introduces stochastic observables. The probabilistic-QFT
-  review places these methods alongside conformal field theory and random
-  geometry.
-
-  The annotated selections concentrate on work from 2016 to September 2026,
-  with earlier references for the foundations. They are organised by model
-  and mathematical question, not intended as exhaustive bibliographies. Each
-  annotation distinguishes the result from its hypotheses and possible
-  extensions. The model panorama on the foundations page retains its explicit
-  May 2024 reference date.
-
   <section*|Programme at a glance>
 
   <\sf-slide-gallery>

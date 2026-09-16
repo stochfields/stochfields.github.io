@@ -17,17 +17,13 @@
   indexed by resolution, their local products, and the scale diffusions
   proposed to construct them.>
 
-  <sf-callout|<with|font-series|bold|Audience and notation.> This advanced
-  guide assumes conditional expectation, stochastic calculus, and the
-  Gaussian free field. A <WIDE> is abbreviated WIDE; RG means renormalisation
-  group; and FBSDE means forward--backward stochastic differential equation.
-  Resolution <math|a> increases from coarse to fine, <math|\<cal-F\><rsub|a>>
-  is the corresponding filtration, <math|\<bbb-E\><rsub|a><around|[|\<cdot\>|]>>
-  means conditional expectation given <math|\<cal-F\><rsub|a>>, and
-  <math|A<rsub|a>> is the local averaging family. Readers new to the
-  Euclidean setting may begin with <notes-link|QFT and Euclidean
-  QFT|qft-euclidean-qft.tm> and <notes-link|stochastic
-  quantisation|stochastic-quantisation.tm>.>
+  <sf-callout|<with|font-series|bold|Notation.> A <WIDE> is abbreviated WIDE;
+  RG means renormalisation group; and FBSDE means forward--backward
+  stochastic differential equation. Resolution <math|a> increases from coarse
+  to fine, <math|\<cal-F\><rsub|a>> is the corresponding filtration,
+  <math|\<bbb-E\><rsub|a><around|[|\<cdot\>|]>> means conditional expectation
+  given <math|\<cal-F\><rsub|a>>, and <math|A<rsub|a>> is the local averaging
+  family.>
 
   <sf-wide-lede|Wilson's scale-by-scale description of a field meets
   It\<#00F4\>'s calculus of drift and fluctuation. Rather than starting only

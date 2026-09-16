@@ -30,21 +30,11 @@
   develops the foundations, constructions, and analytic techniques; a
   companion page gives an annotated review of forty-four recent works.>
 
-  <sf-callout|<with|font-series|bold|Audience and notation.> This page is
-  written for readers with graduate probability, functional analysis, and
-  partial differential equations. EQFT means Euclidean quantum field theory;
-  GFF, Gaussian free field; SPDE, stochastic partial differential equation;
-  UV and IR, ultraviolet and infrared; DPD, the Da Prato--Debussche
-  decomposition; RG, renormalisation group; and FBSDE, forward--backward
-  stochastic differential equation. For the reconstruction background, begin
-  with <notes-link|QFT and Euclidean QFT|qft-euclidean-qft.tm>.>
-
-  <sf-callout|<with|font-series|bold|Reading routes.> Read this page for
-  foundations and techniques, or go directly to the <notes-link|annotated
-  review of recent work|stochastic-quantisation-literature.tm>. The model
-  panorama retains its May 2024 reference point; the companion review records
-  literature updates through September 2026. The foundations and historical
-  account were revised in September 2026.>
+  <sf-callout|<with|font-series|bold|Notation.> EQFT means Euclidean quantum
+  field theory; GFF, Gaussian free field; SPDE, stochastic partial
+  differential equation; UV and IR, ultraviolet and infrared; DPD, the Da
+  Prato--Debussche decomposition; RG, renormalisation group; and FBSDE,
+  forward--backward stochastic differential equation.>
 
   <section|Part I: Foundations, constructions, and techniques>
 

@@ -29,11 +29,10 @@
   CFT, Toda theory, Liouville quantum gravity, conformal welding, and
   model-specific four-dimensional triviality results.>
 
-  <sf-callout|<with|font-series|bold|Audience and abbreviations.> This
-  annotated map is aimed at readers familiar with probability and basic
-  conformal field theory (CFT). GFF means Gaussian free field; GMC, Gaussian
-  multiplicative chaos; LQG, Liouville quantum gravity; LCFT, Liouville CFT;
-  DOZZ, Dorn--Otto--Zamolodchikov--Zamolodchikov; BPZ,
+  <sf-callout|<with|font-series|bold|Abbreviations and method.> GFF means
+  Gaussian free field; GMC, Gaussian multiplicative chaos; LQG, Liouville
+  quantum gravity; LCFT, Liouville CFT; DOZZ,
+  Dorn--Otto--Zamolodchikov--Zamolodchikov; BPZ,
   Belavin--Polyakov--Zamolodchikov; SLE, Schramm--Loewner evolution; and CLE,
   conformal loop ensemble. Each entry states both what a paper proves and
   what remains outside its scope.>
@@ -263,12 +262,6 @@
   microscopic scaling limit. Their connections are a major part of the
   subject. Keeping each theorem's output and assumptions explicit makes those
   connections easier to assess.
-
-  For reconstruction and locality, see <notes-link|QFT and Euclidean
-  QFT|qft-euclidean-qft.tm>. For equation-based constructions, continue with
-  the <notes-link|stochastic-quantisation
-  foundations|stochastic-quantisation.tm> and its <notes-link|annotated
-  recent literature|stochastic-quantisation-literature.tm>.
 
   <new-page>
 

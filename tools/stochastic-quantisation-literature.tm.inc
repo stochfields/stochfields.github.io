@@ -5,8 +5,8 @@
 <html-div-class|sf-callout|<with|font-series|bold|Audience and method.>
 This companion review is a paper-by-paper map for readers already familiar
 with the basic language of Euclidean fields and singular SPDEs. Each item
-records the principal result, then separates its significance from its
-hypotheses, limitations, and open questions.>
+uses a coral result marker for the principal result and a blue forward
+marker for its significance, limitations, and open questions.>
 
 Here \Precent\Q means 2016 onward. Older foundations are covered on the
 <notes-link|foundations and techniques page|stochastic-quantisation.tm> and

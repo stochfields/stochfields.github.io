@@ -185,10 +185,9 @@ COMMON_PREAMBLE = r"""  <\hide-preamble>
     <assign|paperreview|<\macro|title|reference|findings|assessment>
       <subsubsection*|<arg|title> <htab|0pt><small|<arg|reference>>>
 
-      <with|font-series|bold|Major findings.> <arg|findings>
+      <html-div-class|sf-paper-findings|<arg|findings>>
 
-      <with|font-series|bold|Why it matters; limits and next questions.>
-      <arg|assessment>
+      <html-div-class|sf-paper-outlook|<arg|assessment>>
     </macro>>
   </hide-preamble>"""
 

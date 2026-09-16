@@ -79,9 +79,9 @@
 
   <section*|Programme at a glance>
 
-  <html-div-class|sf-slide-gallery|<html-div-class|sf-slide-figure|<image|../../resources/stochfields-research-landscape.svg|42em|||><html-div-class|sf-slide-caption|The
+  <html-div-class|sf-slide-gallery|<html-div-class|sf-slide-figure|<image|../../resources/stochfields-research-landscape-no-formula.png|42em|||><html-div-class|sf-slide-caption|The
   research landscape around stochastic analysis of Euclidean quantum
-  fields.>><html-div-class|sf-slide-figure|<image|../../resources/stochfields-ito-map.svg|42em|||><html-div-class|sf-slide-caption|Itô's
+  fields.>><html-div-class|sf-slide-figure|<image|../../resources/stochfields-ito-map-final.png|42em|||><html-div-class|sf-slide-caption|Itô's
   stochastic-analysis paradigm: a universal source of noise mapped to a
   diffusion process.>><html-div-class|sf-slide-figure|<image|../../resources/stochfields-programme-timeline.svg|42em|||><html-div-class|sf-slide-caption|The
   programme strands and their original five-year research timeline.>>>

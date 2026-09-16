@@ -532,6 +532,44 @@ a:active, a:focus, a:hover {
     padding: 1rem 1.25rem;
 }
 
+.sf-paper-findings,
+.sf-paper-outlook {
+    margin: 0.65rem 0;
+    padding: 0.05rem 0 0.05rem 1.75rem;
+    position: relative;
+}
+
+.sf-paper-findings::before,
+.sf-paper-outlook::before {
+    left: 0.35rem;
+    position: absolute;
+}
+
+.sf-paper-findings::before {
+    background: #cf725e;
+    border: 2px solid #f8d8c8;
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px #cf725e;
+    content: "";
+    height: 0.46rem;
+    top: 0.52rem;
+    width: 0.46rem;
+}
+
+.sf-paper-outlook {
+    color: #334155;
+}
+
+.sf-paper-outlook::before {
+    color: var(--color-link);
+    content: "↗";
+    font-family: var(--title-family);
+    font-size: 1.1rem;
+    font-weight: 700;
+    line-height: 1;
+    top: 0.18rem;
+}
+
 @media screen and (max-width: 720px) {
     body {
         border: 0;

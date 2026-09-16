@@ -12,9 +12,13 @@
 
   <hrule>
 
+  <notes-entry|people/people.tm|People and collaborations|Current StochFields
+  researchers, together with the wider collaboration network.|Wed Sep 16
+  15:30:15 2026 UTC>
+
   <notes-entry|programme/programme.tm|The StochFields programme|A general
   introduction to the programme, its open research directions, and the
-  thematic reviews that develop each topic.|Wed Sep 16 15:01:37 2026 UTC>
+  thematic reviews that develop each topic.|Wed Sep 16 15:07:29 2026 UTC>
 
   <notes-entry|programme/complex-langevin-thimbles.tm|Complex Langevin and
   Lefschetz thimbles|Two ways of using complexified field space to confront
@@ -59,10 +63,6 @@
   map beyond stochastic quantisation: Liouville CFT, Toda theory, Liouville
   quantum gravity, conformal welding, and model-specific four-dimensional
   triviality results.|Wed Sep 16 11:04:26 2026 UTC>
-
-  <notes-entry|people/people.tm|People and collaborations|Current StochFields
-  researchers, together with the wider collaboration network.|Wed Sep 16
-  10:57:54 2026 UTC>
 
   <hrule>
 </body>

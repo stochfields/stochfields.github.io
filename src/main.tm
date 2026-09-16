@@ -9,10 +9,9 @@
   EP/Z534328/1|https://gtr.ukri.org/projects?ref=EP/Z534328/1> \<cdot\>
   <hlink|Simons Collaboration on Probabilistic Paths to Quantum Field
   Theory|https://probabilistic-qft.org/>|Stochastic analysis of quantum
-  fields|StochFields develops a pathwise language for interacting random
-  fields: constructing, comparing, characterising, and computing quantum and
-  statistical fields through stochastic
-  equations.|<image|../resources/stochfields-logo-gradient-v4.png|18em|||>>
+  fields|StochFields explores stochastic analysis as a language for
+  interacting fields: constructing their laws, understanding their
+  observables, and connecting their behaviour across scales.|<image|../resources/stochfields-logo-gradient-v4.png|18em|||>>
 
   <notes-abstract|A research programme connecting singular stochastic PDEs,
   constructive quantum field theory, renormalisation, geometry,
@@ -23,8 +22,9 @@
   renormalised solution map, with (S)PDE theory providing analytic control.>
 
   <sf-home-grid|<sf-home-card|<with|font-series|bold|Programme and research
-  topics><new-line>The programme overview, six connected research strands, and
-  gateways to the thematic reviews and bibliography.<new-line><notes-link|Explore
+  topics><new-line>Open research directions connecting fields, observables,
+  geometry, and computation, with thematic reviews and a shared
+  bibliography.<new-line><notes-link|Explore
   the programme and topics|programme/programme.tm>>|<sf-home-card|<with|font-series|bold|People
   and collaborations><new-line>Current project researchers, core
   collaborators, and links to their public profiles.<new-line><notes-link|Meet
@@ -58,7 +58,7 @@
 
   Classical constructive field theory often starts from a Gaussian free
   field and defines an interacting law through a renormalised Gibbs weight.
-  StochFields develops a complementary horizontal viewpoint. We seek a
+  StochFields explores a complementary pathwise viewpoint. We seek a
   measurable solution map <math|\<cal-I\>> such that
 
   <\equation*>
@@ -66,51 +66,61 @@
   </equation*>
 
   where the source <math|\<xi\>> is Gaussian noise and <math|\<mu\>> is the
-  interacting field. This remains meaningful even when the target and its
-  Gaussian reference are mutually singular. The equation becomes at once a
-  construction, a coupling, and a way to expose symmetry, locality,
-  coercivity, martingales, and observables.
+  law of the interacting field. Such a representation remains meaningful
+  even when the target law and its Gaussian reference are mutually singular.
+  It opens a route to couplings, estimates, and a calculus of observables.
+  Constructing the map is only part of the task: locality, symmetry, and the
+  properties needed for quantum reconstruction must also be established.
 
-  <section*|Six connected research strands>
+  <section*|Open research directions>
+
+  The programme is organised around connected questions rather than separate
+  work packages. Their answers depend on the model, dimension, and
+  parameters; they are research goals, not a list of completed constructions.
 
   <\description>
-    <item*|Constructive stochastic quantisation (CSQ).> Scalar, gauge, and
-    elliptic models; global dynamics, invariant laws, correlations, and phase
-    structure.
+    <item*|An intrinsic calculus of fields and observables.> Which identities
+    characterise a continuum field, and how can its local observables be
+    compared across resolutions? Connecting stochastic calculus with
+    short-distance operator products is part of this question.
 
-    <item*|Variational methods and renormalisation group (VAR).> Stochastic
-    control, forward\Ubackward equations, Hamilton\UJacobi\UBellman flows, and
-    Wilsonian scale dynamics.
+    <item*|Scale, geometry, and universality.> How can stochastic methods and
+    renormalisation explain common continuum limits while preserving
+    nonlinear symmetries? Gauge fields and manifold-valued models motivate
+    extensions beyond scalar theories.
 
-    <item*|Kolmogorov operators (KOL).> Intrinsic characterisation through
-    singular generators, integration by parts, and Dyson\USchwinger
-    identities.
+    <item*|From local constructions to large-distance physics.> Which
+    estimates survive cutoff removal, increasing volume, and long stochastic
+    times? The aim is to connect constructions to phases, correlation decay,
+    and mass generation, drawing on exact information where available.
 
-    <item*|Fermionic quantisation (FER).> Grassmann variables,
-    noncommutative probability, and mixed boson\Ufermion models.
+    <item*|Beyond classical probability measures.> What calculus is needed
+    for fermionic, operator-valued, or complex fields? Each setting brings
+    its own questions of positivity, correctness, and quantum reconstruction.
 
-    <item*|Complex Langevin (CL).> Stability and correctness beyond positive
-    Gibbs weights, with mathematically informed diagnostics and computation.
-
-    <item*|Noncommutative differential equations (NDE).> Operator-valued
-    distributions, noncommutative PDEs, quantum spin limits, and routes
-    towards Minkowski fields.
+    <item*|Quantitative bridges between analysis and computation.> Can
+    controlled approximations and rigorous error bounds turn simulations and
+    renormalisation calculations into reliable information about fields and
+    critical behaviour?
   </description>
 
-  <section*|A shared methodological stack>
+  The <notes-link|programme overview|programme/programme.tm> develops these
+  questions, their connections, and the methods available to address them.
+  Its thematic reviews separate established results from longer-term goals.
 
-  Local singular analysis controls renormalised products and stable solution
-  maps. Coercive estimates and energy methods address the large-field
-  problem. Scale dynamics connect stochastic control to renormalisation.
-  Geometry and algebra preserve gauge, supersymmetric, and fermionic
-  structures. Integration-by-parts identities and couplings turn existence
-  into information about the law, while lattice and mollified models connect
-  analysis to universality and computation.
+  <section*|A shared approach>
 
-  <sf-home-callout|The programme is organised around shared outputs,
-  not equations alone: approximation and symmetry class, renormalised
-  solution map, global cutoff-uniform estimates, law identification,
-  intrinsic identities, quantitative observables, and universality.>
+  Singular SPDEs, stochastic control, and renormalisation offer complementary
+  ways to construct fields and follow their observables across scales.
+  Nonlinear PDE estimates address large fields and global behaviour;
+  geometry and noncommutative probability guide extensions beyond scalar
+  models. The challenge is to connect these tools without losing the
+  locality, symmetry, or quantitative control that each problem requires.
+
+  <sf-home-callout|A common aim: connect a construction of the field with a
+  calculus of its observables and an understanding of its behaviour across
+  scales. A robust estimate, an intrinsic characterisation, or a controlled
+  approximation can be as important a step as a new model.>
 
   <section*|Research network>
 

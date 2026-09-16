@@ -46,8 +46,10 @@
   </active*>
 
   <assign|sf-home-hero|<\macro|kicker|title|lead|logo>
+    <small|<arg|kicker>>
+
     <\wide-tabular>
-      <tformat|<cwith|1|1|1|-1|cell-valign|c>|<cwith|1|1|2|2|cell-halign|r>|<table|<row|<cell|<small|<arg|kicker>><new-line><with|font-series|bold|font-size|1.68|<arg|title>><new-line><arg|lead>>|<cell|<arg|logo>>>>>
+      <tformat|<cwith|1|1|1|-1|cell-valign|c>|<cwith|1|1|2|2|cell-halign|r>|<table|<row|<cell|<with|font-series|bold|font-size|1.68|<arg|title>><new-line><arg|lead>>|<cell|<arg|logo>>>>>
     </wide-tabular>
   </macro>>
 
@@ -69,9 +71,9 @@
 
   <assign|tmhtml-sf-home-hero|<\macro|kicker|title|lead|logo>
     <\html-div-class|sf-hero>
-      <\html-div-class|sf-hero-copy>
-        <html-div-class|sf-kicker|<arg|kicker>>
+      <html-div-class|sf-kicker|<arg|kicker>>
 
+      <\html-div-class|sf-hero-copy>
         <html-div-class|sf-title|<arg|title>>
 
         <html-div-class|sf-lead|<arg|lead>>

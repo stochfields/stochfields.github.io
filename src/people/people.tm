@@ -30,20 +30,28 @@
 
   <section|Students, researchers, and collaborators>
 
-    <subsection|Principal investigator>
+  <subsection|Researchers>
 
-  <sf-pi-profile|<sf-pi-name|<hlink|Massimiliano Gubinelli|https://mgubi.github.io/docs/main.html>><sf-pi-role|Principal investigator; Wallis Professor of Mathematics at the University of Oxford and Fellow of St Anne's College.><sf-pi-bio|His research lies at the intersection of stochastic analysis, probability, analysis, and mathematical physics, with particular interest in random fields, quantum mechanics, and quantum field theory. StochFields develops this programme through new analytic and probabilistic approaches to Euclidean fields.>>
-
-    <subsection|Current project researchers>
-
-  The following early-career researchers are working on StochFields or have a
-  confirmed incoming appointment. Roles and starting dates refer to their
-  Oxford appointments or DPhil programmes.
+  The principal investigator and the current or incoming postdoctoral
+  researchers working on StochFields are listed below. Roles and starting
+  dates refer to their Oxford appointments.
 
   <\sf-people-grid>
     <sf-person-card|<sf-person-photo|<image|../../resources/people/salvador-esquivel.jpg|6em|6em||>><sf-person-copy|<sf-person-name|<hlink|Salvador Esquivel|https://www.uni-muenster.de/AMM/show_perspage.shtml?id=1715>><sf-person-role|Incoming postdoctoral researcher, Oxford (from 2026).><sf-person-bio|Stochastic analysis and singular SPDEs, including stochastic quantisation and fractional <math|\<Phi\><rsup|4>> models. The appointment is funded through the <hlink|Simons Collaboration on Probabilistic Paths to Quantum Field Theory|https://www.simonsfoundation.org/mathematics-physical-sciences/probabilistic-paths-to-quantum-field-theory/>.>>>
 
+    <sf-person-card|<sf-person-photo|<image|../../resources/people/massimiliano-gubinelli.jpg|6em|6em||>><sf-person-copy|<sf-person-name|<hlink|Massimiliano Gubinelli|https://mgubi.github.io/docs/main.html>><sf-person-role|Principal investigator; Wallis Professor of Mathematics at the University of Oxford and Fellow of St Anne's College.><sf-person-bio|Stochastic analysis, probability, analysis, and mathematical physics, with particular interest in random fields, quantum mechanics, and quantum field theory. StochFields develops this programme through new analytic and probabilistic approaches to Euclidean fields.>>>
+
     <sf-person-card|<sf-person-photo|<image|../../resources/people/andreas-koller.jpg|6em|6em||>><sf-person-copy|<sf-person-name|<hlink|Andreas Koller|https://www.maths.ox.ac.uk/people/andreas.koller>><sf-person-role|Postdoctoral researcher, Oxford (from 2025), funded by StochFields.><sf-person-bio|Probability, statistical mechanics, and mathematical physics, including scaling limits of lattice gradient models.>>>
+
+    <sf-person-card|<sf-person-photo|<image|../../resources/people/ilya-losev.jpg|6em|6em||>><sf-person-copy|<sf-person-name|<hlink|Ilya Losev|https://ilya-losev.github.io/>><sf-person-role|Titchmarsh Research Fellow, Oxford (from 2025).><sf-person-bio|Probability, statistical physics, and quantum field theory, including probabilistic constructions and correlation functions for Schwarzian field theory.>>>
+
+    <sf-person-card|<sf-person-photo|<image|../../resources/people/martin-peev-card.png|6em|6em||>><sf-person-copy|<sf-person-name|<hlink|Martin Peev|https://www.maths.ox.ac.uk/people/martin.peev>><sf-person-role|Postdoctoral researcher, Oxford (from 2025), funded by StochFields.><sf-person-bio|Fermionic and mixed Euclidean fields, noncommutative singular SPDEs, and regularity structures. <hlink|Recent preprint|https://arxiv.org/abs/2509.07948>.>>>
+  </sf-people-grid>
+
+  <subsection|DPhil students>
+
+  <\sf-people-grid>
+    <sf-person-card|<sf-person-photo|<image|../../resources/people/moritz-hauschulz.jpg|6em|6em||>><sf-person-copy|<sf-person-name|<hlink|Moritz Hauschulz|https://moritzhauschulz.github.io/>><sf-person-role|DPhil student, Intelligent Earth CDT, Oxford (from 2025).><sf-person-bio|Machine learning, dynamical systems, and randomness, including generative diffusion processes and data-driven models of weather and climate.>>>
 
     <sf-person-card|<sf-person-photo|<image|../../resources/people/giacomo-la-scala.jpg|6em|6em||>><sf-person-copy|<sf-person-name|<hlink|Giacomo La Scala|https://www.maths.ox.ac.uk/people/giacomo.lascala>><sf-person-role|DPhil student, Oxford (from 2025), funded by StochFields.><sf-person-bio|Stochastic analysis and quantum field theory, including stochastic quantisation, path integrals, symmetries, and scale flow.>>>
 
@@ -52,8 +60,6 @@
     <sf-person-card|<sf-person-photo|<image|../../resources/people/sarah-jean-meyer.jpg|6em|6em||>><sf-person-copy|<sf-person-name|<hlink|Sarah-Jean Meyer|https://www.maths.ox.ac.uk/people/sarah-jean.meyer>><sf-person-role|DPhil student, Oxford (from 2022), funded by UKRI. From October 2026, postdoctoral researcher funded by StochFields.><sf-person-bio|Stochastic analysis, PDE, and renormalisation group at the interface with QFT, including FBSDE constructions of sine--Gordon. <hlink|Related preprint|https://arxiv.org/abs/2401.13648>.>>>
 
     <sf-person-card|<sf-person-photo|<image|../../resources/people/peter-paulovics.jpg|6em|6em||>><sf-person-copy|<sf-person-name|<hlink|Peter Paulovics|https://www.maths.ox.ac.uk/people/peter.paulovics>><sf-person-role|DPhil student, Oxford (from 2023).><sf-person-bio|Composite observables and nonperturbative operator-product expansion through stochastic analysis, including Wilsonian scale couplings between free and interacting fields. <hlink|Oberwolfach report|https://ems.press/content/serial-article-files/52248>.>>>
-
-    <sf-person-card|<sf-person-photo|<image|../../resources/people/martin-peev-card.png|6em|6em||>><sf-person-copy|<sf-person-name|<hlink|Martin Peev|https://www.maths.ox.ac.uk/people/martin.peev>><sf-person-role|Postdoctoral researcher, Oxford (from 2025), funded by StochFields.><sf-person-bio|Fermionic and mixed Euclidean fields, noncommutative singular SPDEs, and regularity structures. <hlink|Recent preprint|https://arxiv.org/abs/2509.07948>.>>>
 
     <sf-person-card|<sf-person-photo|<image|../../resources/people/jaka-pelaic.jpg|6em|6em||>><sf-person-copy|<sf-person-name|<hlink|Jaka Pelai£|https://www.maths.ox.ac.uk/people/jaka.pelaic>><sf-person-role|DPhil student, Oxford (from 2023).><sf-person-bio|Renormalisation group, especially Balaban-style methods, and effective-field-theory perspectives on diffusion and random fields.>>>
 

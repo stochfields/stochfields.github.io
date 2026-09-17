@@ -16,22 +16,22 @@
   theory|A historical and mathematical introduction to constructive QFT: how
   interacting models are defined nonperturbatively, what has been proved
   about them, which examples matter, and where the major open problems
-  remain.|Wed Sep 16 22:41:39 2026 UTC>
-
-  <notes-entry|programme/bibliography.tm|Bibliography|Primary papers, books,
-  preprints, and foundational references supporting the programme
-  introduction and literature reviews.|Wed Sep 16 22:41:38 2026 UTC>
+  remain.|Wed Sep 16 23:04:55 2026 UTC>
 
   <notes-entry|programme/stochastic-quantisation.tm|Stochastic quantisation|A
   two-part review of stochastic quantisation. This page develops the
   foundations, constructions, and analytic techniques; a companion page gives
-  an annotated review of forty-four recent works.|Wed Sep 16 22:25:15 2026
+  an annotated review of forty-four recent works.|Wed Sep 16 22:47:43 2026
   UTC>
 
   <notes-entry|programme/probabilistic-qft.tm|Probabilistic QFT|A selective
   map beyond stochastic quantisation: Liouville CFT, Toda theory, Liouville
   quantum gravity, conformal welding, and model-specific four-dimensional
-  triviality results.|Wed Sep 16 22:25:12 2026 UTC>
+  triviality results.|Wed Sep 16 22:47:43 2026 UTC>
+
+  <notes-entry|programme/bibliography.tm|Bibliography|Primary papers, books,
+  preprints, and foundational references supporting the programme
+  introduction and literature reviews.|Wed Sep 16 22:47:43 2026 UTC>
 
   <notes-entry|programme/wilson-ito.tm|Stochastic observables and Wilson--Itô
   diffusions|An introduction to stochastic observables: martingales indexed

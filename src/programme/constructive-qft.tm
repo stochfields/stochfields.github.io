@@ -458,12 +458,15 @@
 
   Dimock's <with|font-shape|italic|Ultraviolet stability for QED in
   <math|d=3>> (2022; arXiv 2020) applies this approach to a gauge field
-  coupled to fermions. At sufficiently weak coupling and fixed finite volume,
-  the renormalisation flow is controlled and the modulus of the partition
-  function relative to the free one is bounded above and away from zero,
-  uniformly in lattice spacing <cite|Dimock2022QEDStability>. Gauge fixing,
-  gauge-covariant block averaging, and fermionic integration make this a
-  further application, not just a change of notation in the scalar proof.
+  coupled to fermions. At sufficiently weak coupling, fixed finite volume,
+  and fixed positive bare fermion mass, the renormalisation flow is
+  controlled and the modulus of the partition function relative to the free
+  one is bounded above and away from zero, uniformly in lattice spacing. The
+  proof of Lemma 22 uses the nonzero mass; the estimates are not established
+  uniformly as the mass tends to zero, so this result does not cover massless
+  QED <cite|Dimock2022QEDStability>. Gauge fixing, gauge-covariant block
+  averaging, and fermionic integration make this a further application, not
+  just a change of notation in the scalar proof.
 
   His companion <with|font-shape|italic|Stability for QED in <math|d=3>: an
   overview> (2022) explains the strategy and explicitly separates this
@@ -1021,8 +1024,8 @@
     <cite|Dimock2013BalabanI|Dimock2013BalabanII|Dimock2014BalabanIII|Dimock2022QEDStability|Dimock2022QEDOverview>.>
     The three-part scalar exposition separates small fields, large fields,
     and convergence. The later QED papers prove and explain a weak-coupling,
-    fixed-volume ultraviolet-stability bound; they do not claim a full
-    continuum QED construction.
+    fixed-volume ultraviolet-stability bound at fixed positive bare fermion
+    mass; they do not claim a full continuum QED construction.
 
     <item*|Lechner (2008), <with|font-shape|italic|Construction of quantum
     field theories with factorizing <math|S>-matrices> <cite|Lechner2008>.> A

@@ -31,6 +31,8 @@
 
   <assign|html-title|StochFields>
 
+  <assign|html-css|/resources/notes-base.css?v=20260918-topic-cards-2>
+
   <assign|notes-header-name|StochFields>
 
   <assign|notes-header-links|<macro|[<hlink|home|main.tm>]
@@ -68,7 +70,19 @@
 
   <assign|sf-home-card|<macro|body|<with|par-left|1fn|par-right|1fn|<arg|body>>>>
 
-  <assign|sf-research-directions|<macro|body|<arg|body>>>
+  <assign|sf-home-topics|<macro|body|<arg|body>>>
+
+  <assign|sf-home-topic|<\macro|artwork|title|target|body>
+    <\surround|<vspace*|0.75fn>|<vspace|0.75fn>>
+      <\sf-native-panel>
+        <sf-native-centered|<arg|artwork>>
+
+        <with|font-series|bold|font-size|1.15|<notes-link|<arg|title>|<arg|target>>>
+
+        <arg|body>
+      </sf-native-panel>
+    </surround>
+  </macro>>
 
   <assign|tmhtml-sf-home-hero|<\macro|kicker|title|lead|logo>
     <\html-div-class|sf-hero>
@@ -90,7 +104,9 @@
 
   <assign|tmhtml-sf-home-card|<macro|body|<html-div-class|sf-card|<arg|body>>>>
 
-  <assign|tmhtml-sf-research-directions|<macro|body|<html-div-class|sf-research-directions|<arg|body>>>>
+  <assign|tmhtml-sf-home-topics|<macro|body|<html-div-class|sf-home-topics|<arg|body>>>>
+
+  <assign|tmhtml-sf-home-topic|<macro|artwork|title|target|body|<html-div-class|sf-topic-card|<html-div-class|sf-topic-artwork|<arg|artwork>><html-div-class|sf-topic-copy|<html-tag|h2|<notes-link|<arg|title>|<arg|target>>><html-div-class|sf-topic-description|<arg|body>>>>>>
 
   <\active*>
     <\src-comment>

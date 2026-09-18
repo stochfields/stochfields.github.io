@@ -10,6 +10,25 @@ PAGES = {'main', 'list-articles', 'programme/programme',
 
 
 class ProjectScopeTests(unittest.TestCase):
+    def test_open_research_directions_belong_on_the_programme_page(self):
+        home = (ROOT / 'src/main.tm').read_bytes()
+        programme = (ROOT / 'src/programme/programme.tm').read_bytes()
+        self.assertNotIn(b'<section*|Open research directions>', home)
+        self.assertNotIn(b'sf-research-directions', home)
+        self.assertIn(b'programme/programme.tm', home)
+        self.assertIn(b'<subsection|Open research directions>', programme)
+        for title in (
+            b'An intrinsic calculus of fields and observables.',
+            b'Scale, geometry, and universality.',
+            b'From local constructions to large-distance physics.',
+            b'Beyond classical probability measures.',
+            b'Quantitative bridges between analysis and computation.',
+        ):
+            self.assertNotIn(title, home)
+            self.assertIn(b'<subsubsection*|' + title + b'>', programme)
+        html = (ROOT / 'docs/main.html').read_text()
+        self.assertNotRegex(html, r'<h[1-6][^>]*>Open research directions')
+
     def test_only_project_pages_are_exported(self):
         for directory, extension in [('src', '.tm'), ('docs', '.html')]:
             base = ROOT / directory

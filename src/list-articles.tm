@@ -14,7 +14,7 @@
 
   <notes-entry|programme/publications.tm|Papers and preprints|Papers and
   preprints by members of the StochFields group, including project-supported
-  research and related foundational work.|Fri Sep 18 17:54:22 2026 UTC>
+  research and related foundational work.|Fri Sep 18 18:10:52 2026 UTC>
 
   <notes-entry|programme/programme.tm|The StochFields programme|A general
   introduction to the programme, its open research directions, and the

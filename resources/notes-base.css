@@ -465,6 +465,100 @@ a:active, a:focus, a:hover {
     margin: 2rem 0 3rem;
 }
 
+.sf-home-topics {
+    display: grid;
+    gap: 1.1rem;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin: 2rem 0 3rem;
+}
+
+.sf-topic-card {
+    background: #fbfaf7;
+    border: 1px solid #ddd7df;
+    border-radius: 0.55rem;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.sf-topic-artwork {
+    aspect-ratio: 1;
+    background: #f5efe3;
+    border-radius: 0.35rem;
+    margin: 1rem auto 0;
+    overflow: hidden;
+    width: 50%;
+}
+
+.sf-topic-artwork img {
+    display: block;
+    height: 100%;
+    object-fit: cover;
+    width: 100%;
+}
+
+.sf-topic-copy {
+    padding: 1rem 1.1rem 1.2rem;
+}
+
+.sf-topic-copy h2 {
+    font-size: 1.18rem;
+    line-height: 1.22;
+    margin: 0 0 0.65rem;
+    min-height: 2.44em;
+}
+
+.sf-topic-copy h2 a {
+    text-decoration: underline;
+    text-decoration-color: #a9bdc6;
+    text-underline-offset: 0.18em;
+    text-decoration-thickness: 1px;
+}
+
+.sf-topic-copy h2 a:hover {
+    text-decoration-color: currentColor;
+}
+
+.sf-topic-copy h2 a:focus-visible {
+    outline: 2px solid var(--color-link);
+    outline-offset: 4px;
+}
+
+.sf-topic-description {
+    color: #44505f;
+    font-size: 0.94rem;
+    line-height: 1.5;
+}
+
+.sf-topic-card p {
+    margin: 0;
+}
+
+@media screen and (max-width: 820px) {
+    .sf-home-topics {
+        grid-template-columns: 1fr;
+    }
+
+    .sf-topic-card {
+        display: grid;
+        grid-template-columns: 9rem minmax(0, 1fr);
+        align-items: center;
+    }
+
+    .sf-topic-artwork {
+        margin: 1rem auto;
+    }
+
+    .sf-topic-copy h2 {
+        min-height: 0;
+    }
+}
+
+@media screen and (max-width: 520px) {
+    .sf-topic-card {
+        display: block;
+    }
+}
+
 .sf-card {
     background: var(--color-pale);
     border-left: 3px solid var(--color-link);
@@ -476,17 +570,6 @@ a:active, a:focus, a:hover {
 
 .sf-grid .sf-card:last-child:nth-child(odd) {
     grid-column: 1 / -1;
-}
-
-.sf-research-directions dt {
-    border-left: 3px solid #d9b36d;
-    color: var(--color-link);
-    font-family: var(--title-family);
-    font-size: 1.16rem;
-    font-weight: 700;
-    letter-spacing: 0.005em;
-    margin: 0.85rem 0 0.25rem;
-    padding-left: 0.75rem;
 }
 
 .sf-card > p:first-child,

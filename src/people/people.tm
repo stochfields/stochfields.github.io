@@ -3,23 +3,6 @@
 <style|<tuple|notes|stochfields|notes-meta>>
 
 <\body>
-  <\hide-preamble>
-    <assign|SQ|<macro|stochastic quantisation>>
-
-    <assign|EQFT|<macro|Euclidean quantum field theory>>
-
-    <assign|PhiFourThree|<macro|<math|\<Phi\><rsup|4><rsub|3>>>>
-
-    <assign|paperreview|<\macro|title|reference|findings|assessment>
-      <subsubsection*|<arg|title> <htab|0pt><small|<arg|reference>>>
-
-      <with|font-series|bold|Major findings.> <arg|findings>
-
-      <with|font-series|bold|Why it matters; limits and next questions.>
-      <arg|assessment>
-    </macro>>
-  </hide-preamble>
-
   <notes-header>
 
   <sf-wide-banner|<sf-accessible-image||<image|../../resources/stochfields-people-hero.png|48em|||>>>

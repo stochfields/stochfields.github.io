@@ -23,12 +23,19 @@
 
   <sf-home-grid|<sf-home-card|<with|font-series|bold|Programme and research
   topics><new-line>Open research directions connecting fields, observables,
-  geometry, and computation, with thematic reviews and a shared
-  bibliography.<new-line><notes-link|Explore
+  geometry, and computation, with the programme's scientific aims
+  and methods.<new-line><notes-link|Explore
   the programme and topics|programme/programme.tm>>|<sf-home-card|<with|font-series|bold|People
   and collaborations><new-line>Current project researchers, core
   collaborators, and links to their public profiles.<new-line><notes-link|Meet
   the network|people/people.tm>>>
+
+  <section*|Papers and preprints>
+
+  Explore <notes-link|project papers and related
+  research|programme/publications.tm>, with short descriptions, publication
+  details, and links to the papers. StochFields and Simons acknowledgements
+  are distinguished from related work without verified project support.
 
   <section*|Support and wider collaboration>
 
@@ -102,7 +109,6 @@
 
   The <notes-link|programme overview|programme/programme.tm> develops these
   questions, their connections, and the methods available to address them.
-  Its thematic reviews separate established results from longer-term goals.
 
   <section*|Research network>
 

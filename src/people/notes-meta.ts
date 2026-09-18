@@ -18,6 +18,8 @@
   <assign|notes-meta-name|people>
 
   <assign|notes-header-links|<macro|[<hlink|home|<merge|<notes-main-dir>|/main.tm>>]
+  [<hlink|programme|../programme/programme.tm>]
+  [<hlink|publications|../programme/publications.tm>]
   [<hlink|people|./people.tm>]>>
 </body>
 

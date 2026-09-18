@@ -3,23 +3,6 @@
 <style|<tuple|notes|stochfields|notes-meta>>
 
 <\body>
-  <\hide-preamble>
-    <assign|SQ|<macro|stochastic quantisation>>
-
-    <assign|EQFT|<macro|Euclidean quantum field theory>>
-
-    <assign|PhiFourThree|<macro|<math|\<Phi\><rsup|4><rsub|3>>>>
-
-    <assign|paperreview|<\macro|title|reference|findings|assessment>
-      <subsubsection*|<arg|title> <htab|0pt><small|<arg|reference>>>
-
-      <with|font-series|bold|Major findings.> <arg|findings>
-
-      <with|font-series|bold|Why it matters; limits and next questions.>
-      <arg|assessment>
-    </macro>>
-  </hide-preamble>
-
   <notes-header>
 
   <sf-wide-banner|<sf-accessible-image||<image|../../resources/stochfields-research-landscape-no-formula.png|48em|||>>>
@@ -27,40 +10,7 @@
   <chapter*|The StochFields programme>
 
   <notes-abstract|A general introduction to the programme, its open research
-  directions, and the thematic reviews that develop each topic.>
-
-  <section*|Research topics>
-
-  This page is the programme hub. It gives the common scientific framework
-  below and leads to the more detailed topic pages.
-
-  <sf-grid|<sf-card|<with|font-series|bold|QFT and Euclidean
-  QFT><new-line>Wick rotation, Osterwalder--Schrader positivity, Markov
-  fields, and Segal's sewing viewpoint.<new-line><notes-link|Read the
-  QFT/EQFT overview|qft-euclidean-qft.tm>><sf-card|<with|font-series|bold|Constructive
-  QFT><new-line>History, exact constructions, landmark achievements, and a
-  map of representative models.<new-line><notes-link|Survey constructive
-  QFT|constructive-qft.tm>><sf-card|<with|font-series|bold|Stochastic
-  quantisation><new-line>Foundations, constructions, analytic methods, and an
-  annotated survey of recent developments.<new-line><notes-link|Read the
-  foundations|stochastic-quantisation.tm> \<cdot\> <notes-link|Browse the
-  literature review|stochastic-quantisation-literature.tm>><sf-card|<with|font-series|bold|Complex
-  Langevin and thimbles><new-line>Complex stochastic dynamics, correctness
-  diagnostics, contour deformation, and the geometry of the sign
-  problem.<new-line><notes-link|Compare the
-  approaches|complex-langevin-thimbles.tm>><sf-card|<with|font-series|bold|Wilson--Itô
-  diffusions><new-line>Observables as martingales in resolution and
-  renormalisation as stochastic compensation.<new-line><notes-link|Discover
-  the approach|wilson-ito.tm>><sf-card|<with|font-series|bold|Variational
-  method><new-line>Stochastic control in scale, weak FBSDEs, large
-  deviations, focusing measures, and the Markov
-  property.<new-line><notes-link|Explore the method and
-  applications|variational-method.tm>><sf-card|<with|font-series|bold|Probabilistic
-  QFT><new-line>Liouville and Toda conformal field theory, random geometry,
-  welding, and continuum-limit results.<new-line><notes-link|See the wider
-  field|probabilistic-qft.tm>><sf-card|<with|font-series|bold|Bibliography><new-line>The
-  shared source base supporting the programme and all thematic
-  reviews.<new-line><notes-link|Browse references|bibliography.tm>>>
+  directions, and the methods connecting its research themes.>
 
   <section|The StochFields programme>
 
@@ -134,14 +84,14 @@
   relations.
 
   The corresponding calculus should also describe composite observables and
-  their compatibility across resolutions. The <notes-link|stochastic
-  observable viewpoint|wilson-ito.tm> asks for more than conditional
-  expectations: locality and integrability must be proved. A further question
-  is how pathwise descriptions of singular products can lead to an operator
-  product expansion (OPE), expressing short-distance products through local
-  fields <cite|HollandsWaldOPE2025>. Relating these two kinds of expansion,
-  and establishing the consistency identities needed for a bootstrap
-  description, requires additional analysis.
+  their compatibility across resolutions. The stochastic observable viewpoint
+  asks for more than conditional expectations: locality and integrability
+  must be proved. A further question is how pathwise descriptions of singular
+  products can lead to an operator product expansion (OPE), expressing
+  short-distance products through local fields <cite|HollandsWaldOPE2025>.
+  Relating these two kinds of expansion, and establishing the consistency
+  identities needed for a bootstrap description, requires additional
+  analysis.
 
   <subsubsection*|Scale, geometry, and universality.> How can stochastic
   constructions and the renormalisation group be combined beyond the
@@ -159,28 +109,26 @@
   bounds survive removal of the ultraviolet cutoff, increasing volume, and
   long stochastic times? These are distinct limits: convergence of a sampling
   dynamics does not by itself settle the spatial infrared problem. Nonlinear
-  PDE estimates, couplings, and <notes-link|variational
-  representations|variational-method.tm> could connect local constructions to
-  phase selection, correlation decay, and dynamical mass generation.
-  Integrable two-dimensional theories, including sine-Gordon and Liouville
-  theory in appropriate regimes, offer a meeting point between stochastic
-  constructions and exact information. The broader question is which
-  mechanisms and estimates remain useful when integrability is absent.
+  PDE estimates, couplings, and variational representations could connect
+  local constructions to phase selection, correlation decay, and dynamical
+  mass generation. Integrable two-dimensional theories, including sine-Gordon
+  and Liouville theory in appropriate regimes, offer a meeting point between
+  stochastic constructions and exact information. The broader question is
+  which mechanisms and estimates remain useful when integrability is absent.
 
   <subsubsection*|Beyond classical probability measures.> What should replace
   the scalar probabilistic calculus for fermionic, operator-valued, or
   complex fields? Grassmann and mixed boson--fermion models call for graded
   stochastic equations and nonperturbative bounds; noncommutative equations
   raise questions about singular field operators and continuum limits of
-  quantum systems. For complex weights, <notes-link|complex Langevin and
-  contour methods|complex-langevin-thimbles.tm> must address correctness, not
-  merely convergence to a stationary process. These are different
-  mathematical settings, with different notions of expectation and
-  positivity. Connecting them to quantum field theory also requires the
-  appropriate reconstruction: in the Euclidean approach, reflection
-  positivity, symmetry, and the remaining reconstruction hypotheses must be
-  checked. An auxiliary stochastic or hyperbolic evolution is not
-  automatically physical quantum time.
+  quantum systems. For complex weights, complex Langevin and contour methods
+  must address correctness, not merely convergence to a stationary process.
+  These are different mathematical settings, with different notions of
+  expectation and positivity. Connecting them to quantum field theory also
+  requires the appropriate reconstruction: in the Euclidean approach,
+  reflection positivity, symmetry, and the remaining reconstruction
+  hypotheses must be checked. An auxiliary stochastic or hyperbolic evolution
+  is not automatically physical quantum time.
 
   <subsubsection*|Quantitative bridges between analysis and computation.> Can
   finite approximations retain enough locality, symmetry, and stability to
@@ -198,8 +146,8 @@
   field with a calculus of its observables and a description of its behaviour
   across scales. Progress may take the form of a robust estimate, an
   intrinsic characterisation, or a controlled approximation, as well as a new
-  model. The thematic reviews distinguish such intermediate results from
-  complete constructions and identify the assumptions each requires.
+  model. Each result must be distinguished from a complete construction, with
+  its assumptions and remaining limitations stated explicitly.
 
   <subsection|Methods and their roles>
 
@@ -245,9 +193,8 @@
   establish different parts of one field theory. Related random-geometry
   constructions add area, distance, and welding. These achievements do not
   follow from a single existence theorem, and their connections require
-  additional work. The <notes-link|probabilistic-QFT
-  review|probabilistic-qft.tm> explains the distinctions and the developments
-  in higher-rank Toda theory.
+  additional work. Higher-rank Toda theory provides another setting in which
+  these connections can be studied.
 
   The same distinction guides StochFields. For each model, the useful
   questions are what has been constructed, which cutoffs have been removed,
@@ -255,7 +202,7 @@
   This makes different stochastic representations comparable without treating
   them as interchangeable.
 
-  <bibliography|bib|tm-publist|stochfields-review.bib|<\bib-list|7>
+  <bibliography|bib|tm-publist|stochfields-programme.bib|<\bib-list|7>
     <bibitem*|1><bib-year-section|2025><label|bib-HollandsWaldOPE2025>S.<nbsp>Hollands<localize|
     and >R.<nbsp>M.<nbsp>Wald. <newblock>The operator product expansion in
     quantum field theory. <newblock><localize|In

@@ -310,17 +310,6 @@ a:active, a:focus, a:hover {
     text-transform: uppercase;
 }
 
-.sf-contents {
-  margin: 1.25rem 0;
-  padding: 0.8rem 1rem;
-  border-left: 3px solid #7b719d;
-  background: #f5f3f8;
-  font-size: 0.9em;
-  line-height: 1.8;
-}
-
-.sf-contents a { white-space: normal; }
-
 .sf-title {
     margin: 0;
     color: var(--color-title);
@@ -340,12 +329,6 @@ a:active, a:focus, a:hover {
     max-width: 42rem;
 }
 
-.sf-slide-gallery {
-    display: grid;
-    gap: 1.5rem;
-    margin: 1.75rem 0 2.75rem;
-}
-
 .sf-slide-figure {
     background: #f2f2f2;
     border: 1px solid #d8d2df;
@@ -353,10 +336,6 @@ a:active, a:focus, a:hover {
     box-sizing: border-box;
     margin: 1.75rem 0 2.5rem;
     padding: clamp(0.65rem, 2vw, 1.15rem);
-}
-
-.sf-slide-gallery .sf-slide-figure {
-    margin: 0;
 }
 
 .sf-slide-figure img {
@@ -401,160 +380,6 @@ a:active, a:focus, a:hover {
     line-height: 1.55;
     margin: 1.8rem 0 1.35rem;
     padding: 0.15rem 0 0.15rem 1.25rem;
-}
-
-.sf-message-grid,
-.sf-connection-grid,
-.sf-status-grid,
-.sf-figure-pair,
-.sf-wide-principle {
-    display: grid;
-    gap: 1rem;
-}
-
-.sf-message-grid,
-.sf-connection-grid,
-.sf-status-grid,
-.sf-figure-pair {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    margin: 2rem 0 2.75rem;
-}
-
-.sf-message-card {
-    background: linear-gradient(145deg, #f8fafc, #edf4f6);
-    border: 1px solid #d4e0e5;
-    border-radius: 0.5rem;
-    min-height: 7.4rem;
-    padding: 1.05rem 1.2rem;
-}
-
-.sf-message-number {
-    color: var(--color-accent);
-    font-family: var(--title-family);
-    font-size: 0.72rem;
-    font-weight: 700;
-    letter-spacing: 0.14em;
-    margin-bottom: 0.35rem;
-}
-
-.sf-wide-equation {
-    background: linear-gradient(135deg, #f3f6f9, #f6f1f6);
-    border: 1px solid #d8d2df;
-    border-left: 4px solid var(--color-link);
-    border-radius: 0.4rem;
-    margin: 1.25rem 0 1.5rem;
-    overflow-x: auto;
-    padding: 0.85rem 1rem;
-}
-
-.sf-wide-equation center {
-    min-width: max-content;
-}
-
-.sf-wide-principle {
-    background: linear-gradient(120deg, #eaf2f5, #f3ecf4);
-    border: 1px solid #d5dbe1;
-    border-radius: 0.6rem;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    margin: 2rem 0 2.75rem;
-    padding: 1.15rem;
-}
-
-.sf-wide-principle-part {
-    padding: 0.35rem 0.7rem;
-}
-
-.sf-wide-principle-part + .sf-wide-principle-part {
-    border-left: 1px solid #c6d1d8;
-}
-
-.sf-wide-principle-label,
-.sf-status-label {
-    color: var(--color-accent);
-    font-family: var(--title-family);
-    font-size: 0.72rem;
-    font-weight: 700;
-    letter-spacing: 0.14em;
-    margin-bottom: 0.45rem;
-    text-transform: uppercase;
-}
-
-.sf-connection-card {
-    background: #f8fafc;
-    border-top: 3px solid var(--color-link);
-    border-radius: 0 0 0.4rem 0.4rem;
-    padding: 1rem 1.15rem;
-}
-
-.sf-figure-pair {
-    align-items: stretch;
-}
-
-.sf-figure-pair .sf-slide-figure {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    margin: 0;
-}
-
-.sf-status-card {
-    border: 1px solid var(--color-rule);
-    border-radius: 0.5rem;
-    padding: 1.1rem 1.25rem;
-}
-
-.sf-status-rigorous {
-    background: #edf7f4;
-    border-top: 4px solid #2b7a78;
-}
-
-.sf-status-programmatic {
-    background: #faf3e8;
-    border-top: 4px solid var(--color-accent);
-}
-
-.sf-status-card ul {
-    padding-left: 1.15rem;
-}
-
-.sf-wide-closing {
-    background: linear-gradient(120deg, #243a54, #51425d);
-    border-radius: 0.55rem;
-    color: #fff;
-    font-size: 1.12rem;
-    line-height: 1.55;
-    margin: 2.25rem 0;
-    padding: 1.25rem 1.4rem;
-}
-
-.sf-pi-profile {
-    background: linear-gradient(135deg, #f8f4ed, #eef3f7);
-    border: 1px solid #d9d2dc;
-    border-left: 0.3rem solid var(--color-accent);
-    border-radius: 0.55rem;
-    box-shadow: 0 0.4rem 1.2rem rgba(42, 48, 61, 0.06);
-    margin: 1.2rem 0 2.5rem;
-    padding: 1.1rem 1.3rem;
-}
-
-.sf-pi-name {
-    font-family: var(--title-family);
-    font-size: 1.28rem;
-    font-weight: 700;
-    line-height: 1.25;
-    margin-bottom: 0.25rem;
-}
-
-.sf-pi-role {
-    color: #334155;
-    font-weight: 700;
-    line-height: 1.45;
-    margin-bottom: 0.45rem;
-}
-
-.sf-pi-bio {
-    color: #44505f;
-    line-height: 1.55;
 }
 
 .sf-people-grid {
@@ -671,53 +496,6 @@ a:active, a:focus, a:hover {
     font-size: 1.08rem;
 }
 
-.sf-callout {
-    background: #f8fafc;
-    border: 1px solid var(--color-rule);
-    border-radius: 0.4rem;
-    color: #334155;
-    margin: 1.75rem 0;
-    padding: 1rem 1.25rem;
-}
-
-.sf-paper-findings,
-.sf-paper-outlook {
-    margin: 0.65rem 0;
-    padding: 0.05rem 0 0.05rem 1.75rem;
-    position: relative;
-}
-
-.sf-paper-findings::before,
-.sf-paper-outlook::before {
-    left: 0.35rem;
-    position: absolute;
-}
-
-.sf-paper-findings::before {
-    background: #cf725e;
-    border: 2px solid #f8d8c8;
-    border-radius: 50%;
-    box-shadow: 0 0 0 1px #cf725e;
-    content: "";
-    height: 0.46rem;
-    top: 0.52rem;
-    width: 0.46rem;
-}
-
-.sf-paper-outlook {
-    color: #334155;
-}
-
-.sf-paper-outlook::before {
-    color: var(--color-link);
-    content: "↗";
-    font-family: var(--title-family);
-    font-size: 1.1rem;
-    font-weight: 700;
-    line-height: 1;
-    top: 0.18rem;
-}
-
 @media screen and (max-width: 720px) {
     body {
         border: 0;
@@ -758,20 +536,6 @@ a:active, a:focus, a:hover {
         padding: 0 0.35rem 0.35rem;
     }
 
-    .sf-message-grid,
-    .sf-connection-grid,
-    .sf-status-grid,
-    .sf-figure-pair,
-    .sf-wide-principle {
-        grid-template-columns: 1fr;
-    }
-
-    .sf-wide-principle-part + .sf-wide-principle-part {
-        border-left: 0;
-        border-top: 1px solid #c6d1d8;
-        padding-top: 1rem;
-    }
-
     .sf-wide-banner .sf-slide-caption {
         padding: 0.7rem 0.85rem 0.85rem;
     }
@@ -780,7 +544,6 @@ a:active, a:focus, a:hover {
         padding-left: 0.9rem;
     }
 }
-
 
 .tmweb-pad-below {
     padding-bottom: 20px;
@@ -1263,7 +1026,6 @@ code {
     color: #4040C0;
     font-family: var(--title-family);
 }
-
 
 .tmweb-entry-date {
     font-size: 70%;

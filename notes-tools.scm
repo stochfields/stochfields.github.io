@@ -12,7 +12,7 @@
 
 ;;(texmacs-module (notes-tools))
 
-(use-modules (ice-9 popen)) ;; for open-input-pipe
+(use-modules (ice-9 popen)) ;; for open-pipe*
 (use-modules (ice-9 rdelim)) ;; for read-line
 (use-modules (text text-drd)) ;; list-tag registration during batch style loading
 (use-modules (bibtex publist))
@@ -26,8 +26,8 @@
         styles
         (append styles '("tm-publist")))))
 
-;; TODO:
-;; * improve conversion of strings (spurious <concat> elements in atom output)
+;; Feed date tracking, stable entry IDs, and plain-text metadata adapted from
+;; mgubi/mgubi.github.io, commit 6d119d80cb1942c5f1d5de143aafd828dbf0030b.
 
 (define notes-url "https://stochfields.github.io/")
 
@@ -40,43 +40,90 @@
 ;; Match TeXmacs documents recursively.  The source directory is also the
 ;; site hierarchy, so root-only wildcards would omit branch pages from the
 ;; article index, Atom feed, and bibliography compilation pass.
+;; Walk one directory at a time instead of relying on recursive URL wildcard
+;; completion. Skip hidden entries and symlinks: they may contain scratch data,
+;; escape the source tree, duplicate pages, or create directory cycles.
+(define (notes-directory-entries dir)
+  (let ((port (opendir dir)))
+    (dynamic-wind
+      (lambda () #t)
+      (lambda ()
+        (let loop ((names '()))
+          (let ((name (readdir port)))
+            (cond ((eof-object? name) (sort names string<?))
+                  ((char=? (string-ref name 0) #\.)
+                   (loop names))
+                  (else (loop (cons name names)))))))
+      (lambda () (closedir port)))))
+
+(define (notes-texmacs-paths dir)
+  (append-map
+    (lambda (name)
+      (let* ((path (string-append dir "/" name))
+             (kind (stat:type (lstat path))))
+        (cond ((eq? kind 'directory) (notes-texmacs-paths path))
+              ((and (eq? kind 'regular) (string-suffix? ".tm" name))
+               (list path))
+              (else '()))))
+    (notes-directory-entries dir)))
+
 (define (notes-texmacs-files dir)
-  (url->list
-    (url-expand
-      (url-complete
-        (url-append (url-append dir (url-any)) (url-wildcard "*.tm"))
-        "fr"))))
+  (map system->url (notes-texmacs-paths (url->system dir))))
 
-;; git does not preserve modification time for files so we need to retrieve it from the 
-;; commit log. Note we need the "author time", not the "commit time" (in git parlance)
-;; However there is a problem: if the file is not yet commited we get a wrong answer.
-;; To avoid this we will use the filesystem modification time if newer.
-;;
-;; If the file is not in the git log then we get the date from the filesystem.
+;; A checkout, copy, or restore changes filesystem timestamps without changing
+;; content. Use Git author dates for clean tracked pages; consult mtime only
+;; for dirty/new pages. Unix ctime is not a publication date.
+(define (read-lines port)
+  (let loop ((lines '()))
+    (let ((line (read-line port)))
+      (if (eof-object? line)
+          (reverse lines)
+          (loop (cons line lines))))))
 
-(define (git-date fname)
-  (let* ((port  (open-input-pipe (string-append "cd $NOTES; git log -1 --pretty=%at " fname )))
-         (str   (read-line port))
-         (fdate (stat:mtime (stat fname)))       
-         (gdate (if (and (equal? 0 (close-pipe port)) (not (eof-object? str)))
-                    (string->number str)
-                    fdate)))
-  (display* (string-append "cd $NOTES; git log -1 --pretty=%at " fname "\n"))                  
-  (if (> fdate gdate ) fdate gdate)))
+(define (command-lines program . args)
+  (let* ((port (apply open-pipe* (append (list OPEN_READ program) args)))
+         (lines (read-lines port))
+         (status (close-pipe port)))
+    (if (equal? status 0) lines '())))
+
+(define (git-lines . args)
+  (apply command-lines
+         (append (list "git" "-C" (getenv "NOTES")) args)))
+
+(define (numeric-lines lines)
+  (filter number? (map string->number lines)))
+
+(define (git-dirty? repo-file)
+  (not (null? (git-lines "status" "--porcelain=v1"
+                         "--untracked-files=normal" "--" repo-file))))
+
+(define (article-dates fname repo-file)
+  (let* ((fdate (stat:mtime (stat fname)))
+         (history (numeric-lines
+                    (git-lines "log" "--follow" "--format=%at"
+                               "--" repo-file))))
+    (if (null? history)
+        ;; New pages and source archives without Git history use mtime.
+        `(,fdate ,fdate)
+        (let* ((last-committed (car history))
+               (first-committed (apply min history))
+               (updated (if (git-dirty? repo-file)
+                            (max fdate last-committed)
+                            last-committed)))
+          `(,updated ,first-committed)))))
 
 (define (collect-articles dir)
-  (map 
-    (lambda (furl)       
+  (map
+    (lambda (furl)
         (let* ((fname (url->system furl))
-            (doc (tmfile-extract (tree-import fname "texmacs") 'body))
-            (title (select doc '(:* chapter* :%1)))  
-            (abs (select doc '(:* notes-abstract :%1)))
-            (mdate (stat:mtime (stat fname))) ;; not used
-            (gdate (git-date fname)) 
-            (cdate (stat:ctime (stat fname)))) ;; not used
-        `(,gdate ,cdate 
-            ,(url->string (url-delta (url-append dir "./") furl)) 
-            ,title ,abs)))
+               (file (url->string
+                       (url-delta (url-append dir "./") furl)))
+               (repo-file (string-append "src/" file))
+               (dates (article-dates fname repo-file))
+               (doc (tmfile-extract (tree-import fname "texmacs") 'body))
+               (title (select doc '(:* chapter* :%1)))
+               (abs (select doc '(:* notes-abstract :%1))))
+          `(,(car dates) ,(second dates) ,file ,title ,abs)))
   (filter 
     (lambda (furl)
         (let ((fname (url->string (url-delta (url-append dir "./") furl)))) 
@@ -94,13 +141,11 @@
 ;;(car (collect-articles "/Users/mgubi/t/git-notes/src"))
 
 (define (make-article-list dir)
-    (let* ((material (sort 
-             (collect-articles dir) 
-             (lambda (x y) (>= (car x) (car y)))))
-           (material2 (filter 
-             (lambda (x) (not (member (second x) '("list-articles.tm" "main.tm")))) 
-             material)))
-    material2))
+  (sort (collect-articles dir)
+        (lambda (x y)
+          (if (= (car x) (car y))
+              (string<? (third x) (third y))
+              (> (car x) (car y))))))
 
 (define (output-article-list-doc articles)
     (tree-export (tm->tree 
@@ -117,27 +162,48 @@
                 (hrule))))) 
         (string-append src-dir "/list-articles.tm") "texmacs"))
 
+;; Convert content, not the serialized XML: TeXmacs structural control bytes
+;; are not Cork text. Verbatim export flattens formatting and math in metadata.
+;; serialize-tmml writes text verbatim, so escape XML metacharacters ourselves.
+(define (feed-xml-escape text)
+  (apply string-append
+    (map (lambda (c)
+           (case c
+             ((#\&) "&amp;")
+             ((#\<) "&lt;")
+             ((#\>) "&gt;")
+             (else (string c))))
+         (string->list text))))
+
+(define (feed-text selection fallback)
+  (if (null? selection)
+      fallback
+      (let ((content (car selection)))
+        (cork->utf8
+          (if (string? content)
+              content
+              (convert (stree->tree content) "texmacs-tree" "verbatim-snippet"
+                       (cons "texmacs->verbatim:encoding" "cork")))))))
+
 (define (make-atom-entry mdate cdate file title abs)
     `(entry 
         (!document 
-            ;; Metadata strings come from TeXmacs documents and therefore use
-            ;; Cork encoding.  Convert only those strings: serialize-tmml also
-            ;; emits structural control bytes which must be left untouched.
-            (title ,(cork->utf8
-                      (if (null? title) "(no title)" (car title))))
+            (title ,(feed-xml-escape (feed-text title "(no title)")))
             (link (@ (rel "alternate") (type "text/html") (hreflang "en") (href 
                 ,(string-append notes-url "docs/" 
                                 (string-drop-right file 3) ".html" ))))
-            (id ,(string-append "stochfields.github.io/" file ":"
-                                (strftime "%Y-%m-%dT%H:%M:%SZ"  (localtime mdate "UTC"))))
-            (updated   ,(strftime "%Y-%m-%dT%H:%M:%SZ"  (localtime mdate "UTC")))
-            (published ,(strftime "%Y-%m-%dT%H:%M:%SZ"  (localtime cdate "UTC")))
+            (id ,(string-append "tag:stochfields.github.io,2026:" file))
+            (updated   ,(strftime "%Y-%m-%dT%H:%M:%SZ" (gmtime mdate)))
+            (published ,(strftime "%Y-%m-%dT%H:%M:%SZ" (gmtime cdate)))
             ,@(if (null? abs) '()
-                  `((summary ,(cork->utf8 (car abs)))))
+                  `((summary ,(feed-xml-escape (feed-text abs "")))))
             )))
 
 (define (output-article-feed articles)
-    (string-save (serialize-tmml
+    (let ((feed-date (if (null? articles)
+                         (current-time)
+                         (apply max (map car articles)))))
+      (string-save (serialize-tmml
         `(*TOP* (!document 
             (*PI* xml "version=\"1.0\" encoding=\"utf-8\"") 
             (feed (@ (xmlns "http://www.w3.org/2005/Atom") (xml:lang "en")) (!document
@@ -146,14 +212,14 @@
                          (href ,notes-url)))
                 (link (@ (rel "self") (type "application/atom+xml") 
                          (href ,(string-append notes-url "docs/notes.atom"))))
-                (updated ,(strftime "%Y-%m-%dT%H:%M:%SZ"  (gmtime (current-time))))
+                (updated ,(strftime "%Y-%m-%dT%H:%M:%SZ" (gmtime feed-date)))
                 (author (!document
                     (name "StochFields")
                     (uri ,notes-url)))
-                (id "stochfields.github.io/notes,2026,1")
+                (id "tag:stochfields.github.io,2026:notes")
                 (icon ,(string-append notes-url "resources/favicon-32x32.png"))
                 ,@(map (lambda (entry) (apply make-atom-entry entry)) articles))))))
-        (string-append dest-dir "/notes.atom")))
+        (string-append dest-dir "/notes.atom"))))
 
 ;; Compile bibliographies with TeXmacs' native database and bibliography
 ;; tools.  This keeps the source pages self-contained enough for batch HTML

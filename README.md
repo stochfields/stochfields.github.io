@@ -119,6 +119,35 @@ including sources and generated output. Do not publish without approval.
 
 ## Generated files and local scratch work
 
+### Atom feed
+
+The feed generator incorporates the date and metadata improvements from
+[mgubi.github.io, commit 6d119d8](https://github.com/mgubi/mgubi.github.io/commit/6d119d80cb1942c5f1d5de143aafd828dbf0030b).
+Clean pages use their latest Git author date; publication dates use the
+earliest author date found by following renames. Dirty or new pages use
+their modification time (never earlier than the latest commit for tracked
+pages). Source archives without history fall back to modification time.
+Use a full Git history when preparing a release.
+
+Page enumeration explicitly traverses every source subdirectory and preserves
+the complete relative path. Hidden files/directories, non-document files,
+backups, and symbolic links are excluded; links cannot create loops or pull
+material from outside the source tree into the feed or bibliography pass.
+
+Entry IDs are stable across edits, and the feed's update time is the newest
+article update, not the build time. Formatted TeXmacs titles and abstracts
+are flattened to plain text, converted from Cork to UTF-8, and XML-escaped.
+The build launcher also checks successful completion before reporting success.
+The change
+from timestamped IDs is a one-time migration: readers may show existing
+articles once more, but subsequent edits retain their identity.
+
+The regular test suite validates the generated feed. When standalone
+Guile and Git are available, it also exercises the production date helpers
+with clean, dirty, staged, new, renamed, and history-free fixture pages.
+
+### Generated output
+
 Commit the canonical sources and their generated `docs/` output together.
 The test suite checks the page inventory, bibliography scope, local links,
 native component definitions, and project CSS as well as export regressions.

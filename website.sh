@@ -1,15 +1,22 @@
 #!/bin/zsh
-# build or update the website
-# pass 'build' or 'update' as first argument
-# 'update' is default
+# Build or update the website. Pass "build" or "update" as the first
+# argument; "update" is the default.
 
-# Use the UTF-8 C locale so dates remain uniform while Qt receives the UTF-8
-# locale it requires.  On macOS the offscreen backend avoids GUI teardown
-# failures after an otherwise successful batch export.
+set -eu
 
-op=${1:='update'}
+repo_root=${0:A:h}
+cd "$repo_root"
 
-if [[ -n "$TEXMACS_BIN" && -x "$TEXMACS_BIN" ]]; then
+op=${1:-update}
+case "$op" in
+    build|update) ;;
+    *)
+        echo "Usage: ./website.sh [build|update]" >&2
+        exit 2
+        ;;
+esac
+
+if [[ -n "${TEXMACS_BIN:-}" && -x "$TEXMACS_BIN" ]]; then
     tm_bin="$TEXMACS_BIN"
     tm_path="${TEXMACS_PATH:-/Applications/TeXmacs.app/Contents/Resources/share/TeXmacs}"
 elif [[ -x "$HOME/t/svn-src/TeXmacs/bin/texmacs.bin" ]]; then
@@ -27,12 +34,34 @@ cmd='(begin (display* "$LC_ALL :" (getenv "LC_ALL") "\n" "$PWD    :" (getenv "PW
             (load (url->unix "$PWD/notes-tools.scm")) \
             (style-clear-cache) \
             (notes-'$op') \
-            (quit))'
+            (string-save "done" (getenv "NOTES_BUILD_MARKER")))'
 
-echo "I'm going to perform : "$op
+echo "I'm going to perform: $op"
 if [[ "$OSTYPE" == darwin* ]]; then
     export QT_QPA_PLATFORM="${QT_QPA_PLATFORM:-offscreen}"
     export QT_LOGGING_RULES="${QT_LOGGING_RULES:-qt.qpa.*=false}"
 fi
 
-LC_ALL=C.UTF-8 TEXMACS_HOME_PATH="$PWD" TEXMACS_PATH="$tm_path" "$tm_bin" -x "$cmd"
+build_marker=$(mktemp /tmp/notes-build.XXXXXX)
+trap 'rm -f "$build_marker"' EXIT HUP INT TERM
+
+set +e
+LC_ALL=C.UTF-8 \
+NOTES="$repo_root" \
+TEXMACS_HOME_PATH="$repo_root" \
+TEXMACS_PATH="$tm_path" \
+NOTES_BUILD_MARKER="$build_marker" \
+"$tm_bin" -x "$cmd" -q
+texmacs_status=$?
+set -e
+
+if [[ "$texmacs_status" -ne 0 ]]; then
+    echo "TeXmacs failed with exit status $texmacs_status." >&2
+    exit "$texmacs_status"
+fi
+
+if ! grep -qx 'done' "$build_marker"; then
+    echo "TeXmacs exited before the website generator completed." >&2
+    echo "Close other TeXmacs instances and retry, or check its startup output." >&2
+    exit 1
+fi

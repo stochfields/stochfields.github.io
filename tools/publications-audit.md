@@ -1,11 +1,17 @@
 # StochFields publication audit
 
-Checked on **18 September 2026**. The StochFields sections require an explicit
-acknowledgement of StochFields or **EP/Z534328/1**. The separate Simons section
-requires an explicit acknowledgement of the **Simons Collaboration on
-Probabilistic Paths to Quantum Field Theory**. Neither inclusion rule can be
-replaced by a matching author, affiliation, topic, institutional grant association,
-or funding from a different Simons programme. At the user's request, a separate
+Checked on **18 September 2026**. All included papers must have at least one
+author among the researchers or DPhil students on the StochFields people page.
+The wider Core collaborators list and Simons collaboration membership do not
+establish group authorship. All six retained papers include Massimiliano
+Gubinelli; the sine-Gordon paper also includes Sarah-Jean Meyer.
+
+The StochFields sections additionally require an explicit acknowledgement of
+StochFields or **EP/Z534328/1**. Simons-supported papers are eligible only with
+a group author and an explicit acknowledgement of the **Simons Collaboration
+on Probabilistic Paths to Quantum Field Theory**. Authorship, affiliation,
+topic, institutional grant association, or funding from a different Simons
+programme cannot substitute for the funding evidence. At the user's request, a separate
 **Related work** section includes foundational papers without a verified
 acknowledgement of either project; these are not counted as funded outputs.
 Bibliographic records
@@ -31,13 +37,15 @@ the sine-Gordon summary does not imply correlation decay or all reconstruction
 properties at every coupling. The modulated-KdV summary says explicitly that
 the necessary irregularity depends on the Sobolev index.
 
-## Included Simons Collaboration works
+## Simons candidates excluded by group-authorship scope
 
-The [collaboration's official site](https://probabilistic-qft.org/) and
-[collaborator list](https://probabilistic-qft.org/collaborators/) establish the
-identity of the programme. The acknowledgements below, not membership alone,
-establish each paper's inclusion. These five additions are **not labelled UKRI
-StochFields outputs**. The list covers the wider collaboration, not only Oxford.
+Removed on **18 September 2026** at the user's request to restrict the list to
+work by group members. None of the authors of the following five papers appears
+among the researchers or DPhil students on the people page (roster dated
+16 September 2026). Their verified Simons acknowledgements do not satisfy this
+authorship requirement. The papers and their bibliography records have been
+removed from the website, along with the now-empty Simons section. The evidence
+below is retained only as an exclusion audit, not as a list of included outputs.
 
 | BibTeX key | Verified acknowledgement | Status evidence |
 | --- | --- | --- |
@@ -54,15 +62,15 @@ and distinguish equivalence of probability measures from their equality.
 
 The Simons search used the collaboration's full name and its shorter
 “Probabilistic Paths to QFT” form, recent papers by its collaborators, and
-primary arXiv/publisher records. This is a verified selection, not a complete
-collaboration-wide bibliography. The PDFs already checked for the StochFields
+primary arXiv/publisher records. This historical wider search does not override
+the group-authorship requirement. The PDFs already checked for the StochFields
 search were also searched for Simons acknowledgements; none justified a
 dual-support label for the four listed StochFields works.
 
 ## Related work requested by the project maintainer
 
 Added on **18 September 2026**. These entries have a scientific connection to
-the programme, but are not placed in either funding-acknowledgement section.
+the programme and have a group author, but are not counted as funded outputs.
 
 | BibTeX key | Checked public version and funding evidence | Status and scope |
 | --- | --- | --- |
@@ -112,6 +120,9 @@ checked again. These works are not counted as project-acknowledging outputs.
 
 ## Maintenance
 
+- First verify that at least one author is a group researcher or DPhil student
+  listed on the people page. Do not add wider-Simons papers without a group
+  author, even if their collaboration acknowledgement has been verified.
 - Check full manuscripts, not just search snippets or arXiv HTML: the HTML
   versions examined here omitted some acknowledgements present in the PDFs.
 - Check extraction quality before drawing a negative conclusion from text

@@ -3,7 +3,7 @@
   <title>StochFields</title>
   <link rel="alternate" type="text/html" href="https://stochfields.github.io/"/>
   <link rel="self" type="application/atom+xml" href="https://stochfields.github.io/docs/notes.atom"/>
-  <updated>2026-09-18T10:31:43Z</updated>
+  <updated>2026-09-18T10:51:24Z</updated>
   <author>
     <name>StochFields</name>
     <uri>https://stochfields.github.io/</uri>
@@ -11,10 +11,20 @@
   <id>stochfields.github.io/notes,2026,1</id>
   <icon>https://stochfields.github.io/resources/favicon-32x32.png</icon>
   <entry>
+    <title>Papers and preprints</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/publications.html"/>
+    <id>stochfields.github.io/programme/publications.tm:2026-09-18T10:49:16Z</id>
+    <updated>2026-09-18T10:49:16Z</updated>
+    <published>2026-09-18T10:49:22Z</published>
+    <summary>Papers and preprints by members of the StochFields group,
+    including project-supported research and related foundational
+    work.</summary>
+  </entry>
+  <entry>
     <title>The StochFields programme</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/programme.html"/>
-    <id>stochfields.github.io/programme/programme.tm:2026-09-18T10:28:30Z</id>
-    <updated>2026-09-18T10:28:30Z</updated>
+    <id>stochfields.github.io/programme/programme.tm:2026-09-18T10:43:53Z</id>
+    <updated>2026-09-18T10:43:53Z</updated>
     <published>2026-09-18T10:28:36Z</published>
     <summary>A general introduction to the programme, its open research
     directions, and the methods connecting its research themes.</summary>
@@ -22,20 +32,10 @@
   <entry>
     <title>People and collaborations</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/people/people.html"/>
-    <id>stochfields.github.io/people/people.tm:2026-09-18T10:28:30Z</id>
-    <updated>2026-09-18T10:28:30Z</updated>
+    <id>stochfields.github.io/people/people.tm:2026-09-18T10:43:53Z</id>
+    <updated>2026-09-18T10:43:53Z</updated>
     <published>2026-09-18T10:28:36Z</published>
     <summary>Current StochFields researchers, together with the wider
     collaboration network.</summary>
-  </entry>
-  <entry>
-    <title>Papers and preprints</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://stochfields.github.io/docs/programme/publications.html"/>
-    <id>stochfields.github.io/programme/publications.tm:2026-09-18T10:21:15Z</id>
-    <updated>2026-09-18T10:21:15Z</updated>
-    <published>2026-09-18T10:21:20Z</published>
-    <summary>Papers and preprints acknowledging StochFields or the Simons
-    Collaboration on Probabilistic Paths to Quantum Field Theory, together
-    with related work underpinning the programme.</summary>
   </entry>
 </feed>

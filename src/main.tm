@@ -32,10 +32,10 @@
 
   <section*|Papers and preprints>
 
-  Explore <notes-link|project papers and related
-  research|programme/publications.tm>, with short descriptions, publication
-  details, and links to the papers. StochFields and Simons acknowledgements
-  are distinguished from related work without verified project support.
+  Explore <notes-link|papers by members of the
+  group|programme/publications.tm>, with short descriptions, publication
+  details, and links to the papers. Verified StochFields outputs are
+  distinguished from related work without verified project support.
 
   <section*|Support and wider collaboration>
 

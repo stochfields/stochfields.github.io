@@ -71,12 +71,15 @@ The bibliography contains only sources cited on the project site. The full
 literature database belongs to FieldsWiki. Native `<cite>`/`<nocite>` tags
 use `tm-publist`; DOI-only display is intentional when a DOI is available.
 
-The publications page separately lists verified acknowledgements of StochFields
-(EP/Z534328/1) and of the Simons Collaboration on Probabilistic Paths to Quantum
-Field Theory, not every paper by their members. A separate "Related work"
-section includes selected foundational papers without a verified project
-acknowledgement. Version-specific evidence and the search scope are recorded
-in [the publication audit](tools/publications-audit.md).
+The publications page is limited to papers with at least one author among the
+group's researchers or DPhil students on the people page. StochFields outputs
+require a verified acknowledgement of the project or EP/Z534328/1. Papers
+supported by the Simons Collaboration on Probabilistic Paths to Quantum Field
+Theory must also have a group author; wider collaboration membership alone
+does not qualify. A separate "Related work" section includes selected
+foundational papers without a verified project acknowledgement. Version-specific
+evidence, exclusions, and the search scope are recorded in
+[the publication audit](tools/publications-audit.md).
 
 ## Editing and contributing
 

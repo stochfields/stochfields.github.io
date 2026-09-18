@@ -12,18 +12,17 @@
 
   <hrule>
 
+  <notes-entry|programme/publications.tm|Papers and preprints|Papers and
+  preprints by members of the StochFields group, including project-supported
+  research and related foundational work.|Fri Sep 18 10:49:16 2026 UTC>
+
   <notes-entry|programme/programme.tm|The StochFields programme|A general
   introduction to the programme, its open research directions, and the
-  methods connecting its research themes.|Fri Sep 18 10:28:30 2026 UTC>
+  methods connecting its research themes.|Fri Sep 18 10:43:53 2026 UTC>
 
   <notes-entry|people/people.tm|People and collaborations|Current StochFields
   researchers, together with the wider collaboration network.|Fri Sep 18
-  10:28:30 2026 UTC>
-
-  <notes-entry|programme/publications.tm|Papers and preprints|Papers and
-  preprints acknowledging StochFields or the Simons Collaboration on
-  Probabilistic Paths to Quantum Field Theory, together with related work
-  underpinning the programme.|Fri Sep 18 10:21:15 2026 UTC>
+  10:43:53 2026 UTC>
 
   <hrule>
 </body>

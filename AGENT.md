@@ -169,13 +169,17 @@ maintained in FieldsWiki. The two websites must build independently.
   timeless fact.
 - Preserve the main-page StochFields logo and the programme illustrations in
   `resources/` unless a task explicitly replaces them.
-- The publications page has separate StochFields and Simons sections. The
-  former requires an explicit StochFields or EP/Z534328/1 acknowledgement;
-  the latter requires an explicit acknowledgement of the Simons Collaboration
-  on Probabilistic Paths to Quantum Field Theory. Verify the public manuscript
-  or article. Authorship, affiliation, topic, or unrelated Simons support is
-  not sufficient. Do not attribute Simons-only works to the UKRI project;
-  identify which author(s) the acknowledgement supports where stated.
+- Every paper on the publications page must have at least one StochFields
+  group author: use the researchers and DPhil students on the people page,
+  not the wider Core collaborators list or Simons collaboration membership.
+  StochFields-funded outputs additionally require an explicit StochFields or
+  EP/Z534328/1 acknowledgement in the public manuscript or article. Simons
+  outputs are eligible only with a group author and an explicit acknowledgement
+  of the Simons Collaboration on Probabilistic Paths to Quantum Field Theory;
+  do not add an empty section when none qualify. Authorship, affiliation,
+  topic, or unrelated Simons support is not evidence of project funding.
+  Do not attribute Simons-only works to the UKRI project; identify which
+  author(s) the acknowledgement supports where stated.
   Record the exact version and acknowledgement location in
   `tools/publications-audit.md`; date publication-status checks and distinguish
   published articles, accepted papers, and preprints. Inspect the full PDF

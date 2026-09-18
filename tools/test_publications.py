@@ -13,14 +13,9 @@ UKRI_EVIDENCE = {
     'GrecoGubinelliLiuOh2026': '2607.09023v1#page=23',
     'ChevyrevGubinelli2025': '2510.20716v2#page=67',
 }
-SIMONS_EVIDENCE = {
-    'Bernard2026': 'https://arxiv.org/pdf/2608.11106v1#page=16',
-    'DeCesareRychkov2026':
-        'https://academic.oup.com/ptep/article/2026/7/073B02/8698472',
-    'FelderVeselovNekrasov2026':
-        'https://link.springer.com/article/10.1007/s00220-025-05522-z',
-    'XiaoXie2025': 'https://arxiv.org/pdf/2511.11269v1#page=8',
-    'CoeHairerTolomeo2025': 'https://arxiv.org/pdf/2510.13460v1#page=5',
+EXCLUDED_SIMONS_WORKS = {
+    'Bernard2026', 'DeCesareRychkov2026', 'FelderVeselovNekrasov2026',
+    'XiaoXie2025', 'CoeHairerTolomeo2025',
 }
 RELATED_EVIDENCE = {
     'BailleulChevyrevGubinelli2023': 'https://arxiv.org/pdf/2307.11580v1',
@@ -29,8 +24,17 @@ RELATED_EVIDENCE = {
 EVIDENCE = {
     **{key: 'https://arxiv.org/pdf/' + value
        for key, value in UKRI_EVIDENCE.items()},
-    **SIMONS_EVIDENCE,
     **RELATED_EVIDENCE,
+}
+# Checked group-author evidence, separate from funding evidence. These spellings
+# are ASCII in both native TeXmacs and BibTeX; verify any new names in both formats.
+GROUP_AUTHOR_EVIDENCE = {
+    'GubinelliLiLiOh2026': ('Massimiliano Gubinelli', 'Gubinelli, Massimiliano'),
+    'GubinelliMeyer2026': ('Sarah-Jean Meyer', 'Meyer, Sarah-Jean'),
+    'GrecoGubinelliLiuOh2026': ('Massimiliano Gubinelli', 'Gubinelli, Massimiliano'),
+    'ChevyrevGubinelli2025': ('Massimiliano Gubinelli', 'Gubinelli, Massimiliano'),
+    'BailleulChevyrevGubinelli2023': ('Massimiliano Gubinelli', 'Gubinelli, Massimiliano'),
+    'DuchGubinelliRinaldi2023': ('Massimiliano Gubinelli', 'Gubinelli, Massimiliano'),
 }
 
 
@@ -59,12 +63,7 @@ class PublicationTests(unittest.TestCase):
         self.assertIn('Accepted for publication', html)
         self.assertIn('StochFields: preprints', html)
         self.assertIn('https://doi.org/10.1007/s42543-026-00123-8', page.links)
-        self.assertIn('https://doi.org/10.1093/ptep/ptag101', page.links)
-        self.assertIn('https://doi.org/10.1007/s00220-025-05522-z', page.links)
-        self.assertIn('Article 073B02.', html)
-        self.assertNotIn('2026(7):73', html)
         for arxiv_id in ('2401.13648', '2607.09023', '2510.20716',
-                         '2608.11106', '2511.11269', '2510.13460',
                          '2307.11580', '2303.18112'):
             self.assertIn('https://doi.org/10.48550/arXiv.' + arxiv_id, page.links)
         self.assertNotIn('[?]', html)
@@ -73,25 +72,43 @@ class PublicationTests(unittest.TestCase):
     def test_funding_scopes_remain_separate(self):
         source = (ROOT / 'src/programme/publications.tm').read_bytes()
         ukri, rest = source.split(b'<section*|Related work>', 1)
-        related, simons = rest.split(b'<section*|Simons Collaboration>', 1)
-        # The bibliography following the Simons section naturally contains both.
-        simons = simons.split(b'<bibliography|', 1)[0]
+        related = rest.split(b'<bibliography|', 1)[0]
         for key in UKRI_EVIDENCE:
             self.assertIn(b'<cite|' + key.encode() + b'>', ukri)
-            self.assertNotIn(b'<cite|' + key.encode() + b'>', simons)
-            self.assertNotIn(b'<cite|' + key.encode() + b'>', related)
-        for key in SIMONS_EVIDENCE:
-            self.assertIn(b'<cite|' + key.encode() + b'>', simons)
-            self.assertNotIn(b'<cite|' + key.encode() + b'>', ukri)
             self.assertNotIn(b'<cite|' + key.encode() + b'>', related)
         for key in RELATED_EVIDENCE:
             self.assertIn(b'<cite|' + key.encode() + b'>', related)
             self.assertNotIn(b'<cite|' + key.encode() + b'>', ukri)
-            self.assertNotIn(b'<cite|' + key.encode() + b'>', simons)
         page = Page(ROOT / 'docs/programme/publications.html')
-        self.assertIn('simons-collaboration', page.ids)
-        self.assertIn('https://probabilistic-qft.org/', page.links)
         self.assertIn('related-work', page.ids)
+
+    def test_every_listed_work_has_a_verified_group_author(self):
+        self.assertEqual(set(GROUP_AUTHOR_EVIDENCE), set(EVIDENCE))
+        people = (ROOT / 'src/people/people.tm').read_bytes()
+        group = people.split(b'<section|Core collaborators>', 1)[0]
+        names = set(re.findall(rb'<sf-person-name\|<hlink\|([^|]+)\|', group))
+        bibliography = (ROOT / 'src/programme/stochfields-programme.bib').read_text()
+        records = dict(re.findall(r'@\w+\{([^,]+),(.*?)(?=\n@|\Z)',
+                                  bibliography, re.S))
+        for key, (native_name, bib_name) in GROUP_AUTHOR_EVIDENCE.items():
+            with self.subTest(key=key):
+                self.assertIn(native_name.encode('ascii'), names)
+                author_field = re.search(r'author\s*=\s*\{(.*?)\},',
+                                         records[key], re.S).group(1)
+                self.assertIn(bib_name, author_field.split(' and '))
+
+    def test_wider_simons_works_are_excluded(self):
+        for relative in ('src/programme/publications.tm',
+                         'docs/programme/publications.html',
+                         'src/programme/stochfields-programme.bib',
+                         'docs/programme/stochfields-programme.bib'):
+            content = (ROOT / relative).read_bytes()
+            for key in EXCLUDED_SIMONS_WORKS:
+                with self.subTest(path=relative, key=key):
+                    self.assertNotIn(key.encode('ascii'), content)
+        page = Page(ROOT / 'docs/programme/publications.html')
+        self.assertNotIn('simons-collaboration', page.ids)
+        self.assertIn('../people/people.html', page.links)
 
     def test_requested_papers_are_unique_and_preserve_native_names(self):
         source = (ROOT / 'src/programme/publications.tm').read_bytes()

@@ -83,6 +83,16 @@ evidence, exclusions, and the search scope are recorded in
 
 ## Editing and contributing
 
+### Art-direction booklet
+
+The [art-direction booklet](design/stochfields-website-art-direction.pdf)
+is a nine-page snapshot dated 18 September 2026, including all four website
+pages, the updated publications hero, and an appendix with the original logos
+and vector diagrams. It is a design handoff, not an automatically updated
+website export.
+
+### Source conventions
+
 Read [AGENTS.md](AGENTS.md) and [AGENT.md](AGENT.md) first. Edit canonical
 sources, never generated HTML. Native `.tm`, `.ts`, and `.tm.inc` documents
 use **TeXmacs universal encoding (Cork-based), not UTF-8**. Use TeXmacs or

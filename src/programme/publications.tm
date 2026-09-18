@@ -5,6 +5,8 @@
 <\body>
   <notes-header>
 
+  <sf-wide-banner|<sf-accessible-image||<image|../../resources/stochfields-publications-hero.png|48em|||>>>
+
   <chapter*|Papers and preprints>
 
   <notes-abstract|Papers and preprints by members of the StochFields group,

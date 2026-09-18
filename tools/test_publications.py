@@ -39,6 +39,19 @@ GROUP_AUTHOR_EVIDENCE = {
 
 
 class PublicationTests(unittest.TestCase):
+    def test_publications_hero_uses_the_shared_banner(self):
+        source = (ROOT / 'src/programme/publications.tm').read_bytes()
+        hero = b'stochfields-publications-hero.png'
+        self.assertEqual(source.count(hero), 1)
+        self.assertIn(b'<sf-wide-banner|<sf-accessible-image||<image|', source)
+        self.assertLess(source.index(hero), source.index(b'<chapter*|'))
+        page = Page(ROOT / 'docs/programme/publications.html')
+        images = [image for image in page.images
+                  if image.get('src', '').endswith(hero.decode('ascii'))]
+        self.assertEqual(len(images), 1)
+        self.assertEqual(images[0]['alt'], '')  # Decorative, not scientific data.
+        self.assertTrue((ROOT / 'resources' / hero.decode('ascii')).is_file())
+
     def test_every_listed_work_has_version_specific_evidence(self):
         source = (ROOT / 'src/programme/publications.tm').read_bytes()
         cited = set(re.findall(rb'<cite\|([^<>]+)>', source))

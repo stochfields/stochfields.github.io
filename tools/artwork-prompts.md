@@ -59,9 +59,12 @@ Text: none. No letters, numbers, equations, labels, logos, watermark, arrows, fl
 - Papers asset: `resources/stochfields-publications-square.png`, newly generated
   for the homepage. The separate publications-page panoramic hero is unchanged.
 - Programme asset: `resources/stochfields-programme-square.png`, unchanged.
-- All three homepage illustrations are now shown at half their previous width
+- All three homepage illustrations were initially shown at half their previous width
   and height, in centred square frames. Native TeXmacs widths change from 12em
   to 6em; web frames use 50% of their previous containing column.
+- A subsequent sizing adjustment enlarges those compact illustrations by 1.25:
+  the current native width is 7.5em and the web frame is 62.5% of its column.
+  The square artwork files themselves are unchanged.
 - The project style supplies a versioned stylesheet URL so existing previews
   also load the new card sizes instead of retaining cached CSS.
 

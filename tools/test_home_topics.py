@@ -75,7 +75,7 @@ class HomeTopicTests(unittest.TestCase):
             self.assertEqual(len(card['images']), 1)
             self.assertEqual(card['images'][0]['src'], '../resources/' + artwork)
             self.assertEqual(card['images'][0]['alt'], '')
-            self.assertEqual(card['images'][0]['width'], '96')
+            self.assertEqual(card['images'][0]['width'], '120')
 
     def test_new_topic_artwork_is_square(self):
         for name in ('stochfields-programme-square.png',
@@ -94,12 +94,12 @@ class HomeTopicTests(unittest.TestCase):
         self.assertNotIn(b'<html-class|', source)
         self.assertNotIn(b'Meet\n  the network', source)
         self.assertNotIn(b'<section*|Papers and preprints>', source)
-        self.assertEqual(source.count(b'|6em|||'), 3)
+        self.assertEqual(source.count(b'|7.5em|||'), 3)
 
-    def test_topic_images_use_half_width_square_frames(self):
+    def test_topic_images_use_enlarged_square_frames(self):
         css = (ROOT / 'resources/notes-base.css').read_text()
         frame = css.split('.sf-topic-artwork {', 1)[1].split('}', 1)[0]
-        self.assertIn('width: 50%;', frame)
+        self.assertIn('width: 62.5%;', frame)
         self.assertIn('aspect-ratio: 1;', frame)
 
 

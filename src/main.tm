@@ -34,16 +34,16 @@
   stochastic control, and renormalisation.
 
   <\sf-home-topics>
-    <sf-home-topic|<sf-accessible-image||<image|../resources/stochfields-programme-square.png|6em|||>>|Programme
+    <sf-home-topic|<sf-accessible-image||<image|../resources/stochfields-programme-square.png|7.5em|||>>|Programme
     and research topics|programme/programme.tm|Open research directions
     connecting fields, observables, geometry, and computation, with the
     programme's scientific aims and methods.>
 
-    <sf-home-topic|<sf-accessible-image||<image|../resources/stochfields-people-square-stylised.png|6em|||>>|People
+    <sf-home-topic|<sf-accessible-image||<image|../resources/stochfields-people-square-stylised.png|7.5em|||>>|People
     and collaborations|people/people.tm|Current project researchers, core
     collaborators, and links to their public profiles.>
 
-    <sf-home-topic|<sf-accessible-image||<image|../resources/stochfields-publications-square.png|6em|||>>|Papers
+    <sf-home-topic|<sf-accessible-image||<image|../resources/stochfields-publications-square.png|7.5em|||>>|Papers
     and preprints|programme/publications.tm|Papers by members of the group,
     with short descriptions, publication details, and links. Verified
     StochFields outputs are distinguished from related work without verified

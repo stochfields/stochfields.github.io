@@ -31,7 +31,7 @@
 
   <assign|html-title|StochFields>
 
-  <assign|html-css|/resources/notes-base.css?v=20260918-topic-cards-2>
+  <assign|html-css|/resources/notes-base.css?v=20260918-topic-cards-3>
 
   <assign|notes-header-name|StochFields>
 

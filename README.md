@@ -87,9 +87,9 @@ evidence, exclusions, and the search scope are recorded in
 
 The [art-direction booklet](design/stochfields-website-art-direction.pdf)
 is a nine-page snapshot dated 18 September 2026, including all four website
-pages, the updated publications hero, and an appendix with the original logos
-and vector diagrams. It is a design handoff, not an automatically updated
-website export.
+pages, the latest homepage layout and square topic artwork, the publications
+hero, and an appendix with the original logos and vector diagrams. It is a
+design handoff, not an automatically updated website export.
 
 ### Source conventions
 

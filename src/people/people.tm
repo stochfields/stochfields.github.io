@@ -26,7 +26,7 @@
 
     <sf-person-card|<sf-person-photo|<sf-accessible-image||<image|../../resources/people/ilya-losev.jpg|6em|6em||>>><sf-person-copy|<sf-person-name|<hlink|Ilya Losev|https://ilya-losev.github.io/>><sf-person-role|Titchmarsh Research Fellow, Oxford (from 2025).><sf-person-bio|Probability, statistical physics, and quantum field theory, including probabilistic constructions and correlation functions for Schwarzian field theory.>>>
 
-    <sf-person-card|<sf-person-photo|<sf-accessible-image||<image|../../resources/people/martin-peev-card.png|6em|6em||>>><sf-person-copy|<sf-person-name|<hlink|Martin Peev|https://www.maths.ox.ac.uk/people/martin.peev>><sf-person-role|Postdoctoral researcher, Oxford (from 2025), funded by StochFields.><sf-person-bio|Fermionic and mixed Euclidean fields, noncommutative singular SPDEs, and regularity structures. <hlink|Recent preprint|https://arxiv.org/abs/2509.07948>.>>>
+    <sf-person-card|<sf-person-photo|<sf-accessible-image||<image|../../resources/people/martin-peev.png|6em|6em||>>><sf-person-copy|<sf-person-name|<hlink|Martin Peev|https://www.maths.ox.ac.uk/people/martin.peev>><sf-person-role|Postdoctoral researcher, Oxford (from 2025), funded by StochFields.><sf-person-bio|Fermionic and mixed Euclidean fields, noncommutative singular SPDEs, and regularity structures. <hlink|Recent preprint|https://arxiv.org/abs/2509.07948>.>>>
   </sf-people-grid>
 
   <section|DPhil students>

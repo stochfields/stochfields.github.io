@@ -14,7 +14,7 @@
 
   <notes-entry|people/people.tm|People and collaborations|Current StochFields
   researchers, together with the wider collaboration network.|Mon Dec 14
-  17:19:18 2026 UTC>
+  17:22:02 2026 UTC>
 
   <notes-entry|programme/publications.tm|Papers and preprints|Papers and
   preprints by members of the StochFields group, including project-supported

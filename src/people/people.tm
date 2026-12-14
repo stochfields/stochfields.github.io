@@ -38,6 +38,8 @@
 
     <sf-person-card|<sf-person-photo|<sf-accessible-image||<image|../../resources/people/da-li.jpg|6em|6em||>>><sf-person-copy|<sf-person-name|<hlink|Da Li|https://www.maths.ox.ac.uk/people/da.li>><sf-person-role|DPhil student, Random Systems CDT, Oxford (from 2024).><sf-person-bio|Stochastic analysis and random systems.>>>
 
+    <sf-person-card|<sf-person-photo|><sf-person-copy|<sf-person-name|Mothibi Mathiva><sf-person-role|DPhil student, Oxford (from 2025).>>>
+
     <sf-person-card|<sf-person-photo|<sf-accessible-image||<image|../../resources/people/sarah-jean-meyer.jpg|6em|6em||>>><sf-person-copy|<sf-person-name|<hlink|Sarah-Jean Meyer|https://www.maths.ox.ac.uk/people/sarah-jean.meyer>><sf-person-role|DPhil student, Oxford (from 2022), funded by UKRI. From October 2026, postdoctoral researcher funded by StochFields.><sf-person-bio|Stochastic analysis, PDE, and renormalisation group at the interface with QFT, including FBSDE constructions of sine--Gordon. <hlink|Related preprint|https://arxiv.org/abs/2401.13648>.>>>
 
     <sf-person-card|<sf-person-photo|<sf-accessible-image||<image|../../resources/people/peter-paulovics.jpg|6em|6em||>>><sf-person-copy|<sf-person-name|<hlink|Peter Paulovics|https://www.maths.ox.ac.uk/people/peter.paulovics>><sf-person-role|DPhil student, Oxford (from 2023).><sf-person-bio|Composite observables and nonperturbative operator-product expansion through stochastic analysis, including Wilsonian scale couplings between free and interacting fields. <hlink|Oberwolfach report|https://ems.press/content/serial-article-files/52248>.>>>

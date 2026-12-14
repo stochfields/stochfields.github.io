@@ -142,8 +142,9 @@ The change
 from timestamped IDs is a one-time migration: readers may show existing
 articles once more, but subsequent edits retain their identity.
 
-The regular test suite validates the generated feed. When standalone
-Guile and Git are available, it also exercises the production date helpers
+The regular test suite validates the generated feed. When a standalone
+Guile 1.8 (the version TeXmacs embeds, e.g. Homebrew's `guile@1.8`) and Git
+are available, it also exercises the production date helpers
 with clean, dirty, staged, new, renamed, and history-free fixture pages.
 
 ### Generated output

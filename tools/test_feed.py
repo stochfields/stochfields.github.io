@@ -1,7 +1,9 @@
 """Atom regressions using production Scheme enumeration and date helpers.
 
 Guile is optional for Scheme fixtures; generated-feed checks use only Python.
-The production generator runs inside TeXmacs (whose embedded Guile is separate).
+The production generator runs inside TeXmacs, whose embedded Guile is 1.8, so
+the fixtures target a standalone Guile 1.8 and supply the TeXmacs boot macros
+the helpers rely on.
 """
 import json
 import os
@@ -18,11 +20,29 @@ NS = {'a': 'http://www.w3.org/2005/Atom'}
 GUILE = shutil.which('guile')
 HELPERS = ('(read-lines command-lines git-lines numeric-lines git-dirty? '
            'article-dates feed-xml-escape notes-directory-entries notes-texmacs-paths)')
+# Mirrors progs/kernel/boot/abbrevs.scm, which TeXmacs loads before any plugin.
+TEXMACS_PRELUDE = """
+(define-macro (when cond? . body) `(if ,cond? (begin ,@body)))
+(define-macro (unless cond? . body) `(if (not ,cond?) (begin ,@body)))
+(define-macro (with var val . body)
+  (if (or (pair? var) (null? var))
+      `(apply (lambda ,var ,@body) ,val)
+      `(let ((,var ,val)) ,@body)))
+"""
 FIRST, LAST, DIRTY = 1600000000, 1610000000, 1620000000
+
+def guile_env(**extra):
+    """Let Guile 1.8 find its SRFI shared libraries outside the default path."""
+    env = dict(os.environ, **extra)
+    lib = str(Path(GUILE).resolve().parents[1] / 'lib')
+    env['LTDL_LIBRARY_PATH'] = os.pathsep.join(
+        filter(None, (lib, env.get('LTDL_LIBRARY_PATH'))))
+    return env
+
 
 def run_scheme(expression, repo):
     """Evaluate the real filesystem/date helpers without TeXmacs-only APIs."""
-    script = f"""
+    script = TEXMACS_PRELUDE + f"""
 (use-modules (ice-9 popen) (ice-9 rdelim) (srfi srfi-1) (srfi srfi-13))
 (call-with-input-file {json.dumps(str(ROOT / 'notes-tools.scm'))}
   (lambda (port)
@@ -34,8 +54,8 @@ def run_scheme(expression, repo):
         (loop (read port))))))
 (write {expression})
 """
-    result = subprocess.run([GUILE, '--no-auto-compile', '-c', script],
-                            env=dict(os.environ, NOTES=str(repo)),
+    result = subprocess.run([GUILE, '-c', script],
+                            env=guile_env(NOTES=str(repo)),
                             check=True, capture_output=True, text=True,
                             timeout=15)
     return result.stdout.strip()
@@ -59,7 +79,8 @@ class FileEnumerationTests(unittest.TestCase):
     def paths(self):
         expression = (f'(string-join (notes-texmacs-paths '
                       f'{json.dumps(str(self.source))}) "\\n")')
-        result = json.loads(run_scheme(expression, self.repo))
+        # Guile 1.8 writes newlines inside strings literally; JSON must allow them.
+        result = json.loads(run_scheme(expression, self.repo), strict=False)
         return [str(Path(path).relative_to(self.source))
                 for path in result.splitlines()]
 
